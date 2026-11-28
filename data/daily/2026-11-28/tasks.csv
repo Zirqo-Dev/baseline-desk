@@ -1837,3 +1837,13 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-11-28T17:13:15Z,desk,VERIFY,sdegen,0xe23b502d9f734b2037b819430101465d7dd08c1c,SKIP,real_depth,goplus=skipped until=2026-11-29T17:13:15Z
 2026-11-28T17:13:15Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-11-28T17:13:15Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=3 checked=3 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=1 requests=12 secs=2.9 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=18 labels_done=18 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-11-28T17:18:17Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,
+2026-11-28T17:18:17Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
+2026-11-28T17:18:17Z,desk,VERIFY,BITCOINU,0x921ab95cfd59b64bd827cd3ec6b62b6efb442b6e,WATCH,goplus_not_ready,"first_seen=2026-11-28T15:13:15Z checks=8 pending=honeypot,lp_locked_pct b1=67 s1=34 b24=148 s24=76 liq=39576 dex=uniswap:v4 qliq=19773 pair_age=128 token_age=128"
+2026-11-28T17:18:17Z,desk,VERIFY,AMDAI,0x518ce964eddb089cabdfe0e47f74c8914e8f37f0,SKIP,real_depth,first_seen=2026-11-28T16:38:20Z checks=3 goplus=skipped until=2026-11-29T17:18:17Z
+2026-11-28T17:18:17Z,desk,VERIFY,TRUMP2028,0xa39178f7c1d0a74bf7dae3609eafa8f23a4d10ad,WATCH,goplus_not_ready,"first_seen=2026-11-28T17:03:16Z checks=2 pending=honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct b1=37 s1=1 b24=37 s24=1 liq=150652 dex=uniswap:v2 qliq=74855 pair_age=19 token_age=19"
+2026-11-28T17:18:17Z,desk,VERIFY,LAPTOP,0x2fd2dc130e7005eb20f02dee5db6d117d619995f,SKIP,real_depth,goplus=skipped until=2026-11-29T17:18:17Z
+2026-11-28T17:18:17Z,desk,VERIFY,FIREBALL,0xe32ac953fc6d62802ffaae0b91a3f756cf17223f,SKIP,missing:liq_usd,goplus=skipped until=2026-11-29T17:18:17Z
+2026-11-28T17:18:17Z,desk,VERIFY,MAVEN,0x439a9c5de951155a62aa908c4263ea61bc96e430,SKIP,real_depth,goplus=skipped until=2026-11-29T17:18:17Z
+2026-11-28T17:18:17Z,baseline,EXECUTE,TRUMP2028,0xa39178f7c1d0a74bf7dae3609eafa8f23a4d10ad,SKIP,size,"seed=202611281718 eligible=2 pick=1 pool=921ab9,a39178 desk=WATCH launchpad=other"
+2026-11-28T17:18:17Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=3 new=3 checked=6 passed=0 bought=0 held=0 deferred=0 dex_only=4 goplus=2 requests=16 secs=5.3 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=19 labels_done=19 labels_calls=1 live=ok alerts=none alerts_sent=0
