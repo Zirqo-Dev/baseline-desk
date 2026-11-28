@@ -1656,3 +1656,12 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-11-28T15:33:16Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
 2026-11-28T15:33:16Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-11-28T15:33:16Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=0 checked=0 passed=0 bought=0 held=0 deferred=0 dex_only=0 goplus=0 requests=7 secs=1.9 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=none labels_due=0 labels_done=0 labels_calls=0 live=ok alerts=none alerts_sent=0
+2026-11-28T15:38:18Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,
+2026-11-28T15:38:18Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
+2026-11-28T15:38:18Z,desk,VERIFY,UBR,0x3ad791ea41102d3662d0d27088aaadea56fcb393,WATCH,goplus_not_ready,"first_seen=2026-11-28T13:33:18Z checks=8 pending=honeypot,buy_tax_pct,sell_tax_pct,lp_locked_pct b1=5 s1=1 b24=25 s24=6 liq=236359 dex=uniswap:v4 qliq=235840 pair_age=129 token_age=129"
+2026-11-28T15:38:18Z,desk,VERIFY,JPG,0xb2000000000000000000008ded3775658764036f,SKIP,real_depth,goplus=skipped until=2026-11-29T15:38:18Z
+2026-11-28T15:38:18Z,desk,VERIFY,ARGM,0x86aba091c99ed4159b9ed6cbb095f9d04501bba3,SKIP,missing:liq_usd,goplus=skipped until=2026-11-29T15:38:18Z
+2026-11-28T15:38:18Z,desk,VERIFY,SPCX,0xaafa08e86331680f9104244504e58f83af22c2fd,SKIP,real_depth,goplus=skipped until=2026-11-29T15:38:18Z
+2026-11-28T15:38:18Z,desk,VERIFY,CAPIT,0xd822ad9834e48e8e15fe800e8607b611ff0a8ba3,SKIP,real_depth,goplus=skipped until=2026-11-29T15:38:18Z
+2026-11-28T15:38:18Z,baseline,EXECUTE,UBR,0x3ad791ea41102d3662d0d27088aaadea56fcb393,SKIP,size,seed=202611281538 eligible=1 pick=0 pool=3ad791 desk=WATCH launchpad=other
+2026-11-28T15:38:18Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=1 new=4 checked=5 passed=0 bought=0 held=0 deferred=0 dex_only=4 goplus=1 requests=14 secs=3.7 bl_positions=2 bl_due=1 bl_eligible=1 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=8 labels_done=8 labels_calls=1 live=ok alerts=none alerts_sent=0
