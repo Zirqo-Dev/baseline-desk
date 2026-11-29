@@ -1263,3 +1263,13 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-11-29T10:53:16Z,desk,VERIFY,UOF,0xccd7a1a6e4d7f46253b00bd59a09eec6e8e87bf1,SKIP,real_depth,goplus=skipped until=2026-11-30T10:53:16Z b1=3 s1=0 b24=3 s24=0 liq=77277 dex=uniswap:v4 qliq=1 pair_age=13 token_age=13
 2026-11-29T10:53:16Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-11-29T10:53:16Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=1 checked=1 passed=0 bought=0 held=0 deferred=0 dex_only=1 goplus=0 requests=9 secs=2.3 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=2 labels_done=2 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-11-29T10:58:17Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,
+2026-11-29T10:58:17Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
+2026-11-29T10:58:17Z,desk,VERIFY,ABR,0x660e71a642e77ac15c318b05caadbeea1e39974b,WATCH,goplus_not_ready,"first_seen=2026-11-29T10:38:18Z checks=2 pending=honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct b1=20 s1=6 b24=20 s24=6 liq=618326 dex=uniswap:v4 qliq=241560 pair_age=24 token_age=24"
+2026-11-29T10:58:17Z,desk,VERIFY,Basecat,0xc6fb18bbe0536f5e0a9cdbed5ab835c3cab187d7,WATCH,goplus_not_ready,"first_seen=2026-11-29T10:38:18Z checks=2 pending=mint_open,freeze_or_blacklist,honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct,risk_flags b1=41 s1=1 b24=41 s24=1 liq=151866 dex=uniswap:v2 qliq=75938 pair_age=23 token_age=23"
+2026-11-29T10:58:17Z,desk,VERIFY,ANTHROPIC,0xfd9f98bd9c599b76ed23b39fdc6da22f373bfa00,SKIP,real_depth,goplus=skipped until=2026-11-30T10:58:17Z
+2026-11-29T10:58:17Z,desk,VERIFY,LAPTOP,0x1da3c1d5318c129484376883c02780b1a2da995a,SKIP,real_depth,goplus=skipped until=2026-11-30T10:58:17Z
+2026-11-29T10:58:17Z,desk,VERIFY,PARTI,0xb200000000000000000000de4e3bfd0fda889f01,SKIP,real_depth,goplus=skipped until=2026-11-30T10:58:17Z
+2026-11-29T10:58:17Z,desk,VERIFY,SHELL,0x4dff28f62f0392c7b796cd7a3e1cdb83a6b1b643,SKIP,missing:price,goplus=skipped until=2026-11-30T10:58:17Z
+2026-11-29T10:58:17Z,baseline,EXECUTE,ABR,0x660e71a642e77ac15c318b05caadbeea1e39974b,SKIP,size,"seed=202611291058 eligible=2 pick=0 pool=660e71,c6fb18 desk=WATCH launchpad=other"
+2026-11-29T10:58:17Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=19 rechecks=2 new=4 checked=6 passed=0 bought=0 held=0 deferred=0 dex_only=4 goplus=2 requests=16 secs=5.1 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=20 labels_done=20 labels_calls=1 live=ok alerts=none alerts_sent=0
