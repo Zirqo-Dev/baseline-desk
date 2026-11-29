@@ -469,3 +469,14 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-11-29T04:03:15Z,desk,VERIFY,SASH,0x2198f047c30cd76f55b00186aecd9d11598e76bd,SKIP,real_depth,goplus=skipped until=2026-11-30T04:03:15Z
 2026-11-29T04:03:15Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-11-29T04:03:15Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=21 rechecks=0 new=4 checked=4 passed=0 bought=0 held=0 deferred=0 dex_only=4 goplus=0 requests=12 secs=2.7 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=5 labels_done=5 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-11-29T04:08:17Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,
+2026-11-29T04:08:17Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
+2026-11-29T04:08:17Z,desk,VERIFY,Paper,0x23c512c35b1fd611b34b38132239d7688145ec2d,WATCH,goplus_not_ready,"first_seen=2026-11-29T02:08:16Z checks=8 pending=honeypot,buy_tax_pct b1=518 s1=516 b24=1415 s24=1367 liq=10292108 dex=aerodrome qliq=190032 pair_age=131 token_age=131"
+2026-11-29T04:08:17Z,desk,VERIFY,SVAG,0x0682af70af8387f79a016907048ad40b30216e8e,WATCH,goplus_not_ready,"first_seen=2026-11-29T03:03:15Z checks=5 pending=mint_open,freeze_or_blacklist,honeypot,top10_pct,risk_flags b1=130 s1=95 b24=227 s24=132 liq=48894 dex=uniswap:v4 qliq=20192 pair_age=68 token_age=68"
+2026-11-29T04:08:17Z,desk,VERIFY,AERO,0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee,WATCH,goplus_not_ready,"first_seen=2026-11-29T03:38:15Z checks=3 pending=honeypot,buy_tax_pct,sell_tax_pct,lp_locked_pct b1=370 s1=776 b24=9992 s24=17428 liq=2518072 dex=aero qliq=820481 pair_age=54797 token_age=55230"
+2026-11-29T04:08:17Z,desk,VERIFY,CC,0xe1d565b9bb213933a2baf9faa4a971da978828d8,WATCH,goplus_not_ready,"first_seen=2026-11-29T03:53:15Z checks=2 pending=honeypot,buy_tax_pct,sell_tax_pct,top10_pct,lp_locked_pct b1=17 s1=0 b24=17 s24=0 liq=54409 dex=uniswap:v2 qliq=27211 pair_age=17 token_age=17"
+2026-11-29T04:08:17Z,desk,VERIFY,SPACEX,0xcec78c70fc0aaad10d33ae20bbf7efa4f0407cd3,SKIP,real_depth,goplus=skipped until=2026-11-30T04:08:17Z
+2026-11-29T04:08:17Z,desk,VERIFY,FSTMNY,0xafd9f95b8350c7535cfcb0a9fd0cacd6c5193ba3,SKIP,missing:liq_usd,goplus=skipped until=2026-11-30T04:08:17Z
+2026-11-29T04:08:17Z,desk,VERIFY,wxbt,0x14e108572f76e704f780909dc1537af237651962,SKIP,missing:liq_usd,goplus=skipped until=2026-11-30T04:08:17Z
+2026-11-29T04:08:17Z,baseline,EXECUTE,Paper,0x23c512c35b1fd611b34b38132239d7688145ec2d,SKIP,size,"seed=202611290408 eligible=2 pick=1 pool=0682af,23c512 desk=WATCH launchpad=other"
+2026-11-29T04:08:17Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=21 rechecks=4 new=3 checked=7 passed=0 bought=0 held=0 deferred=0 dex_only=3 goplus=4 requests=20 secs=9.6 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=none labels_due=0 labels_done=0 labels_calls=0 live=ok alerts=none alerts_sent=0
