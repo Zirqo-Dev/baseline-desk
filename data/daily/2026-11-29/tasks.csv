@@ -598,3 +598,12 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-11-29T04:58:17Z,desk,VERIFY,USOD,0x9f6a75312e79e9dead4fd47957fa7d465cceb84b,WATCH,goplus_not_ready,"first_seen=2026-11-29T04:38:17Z checks=2 pending=honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct b1=12 s1=5 b24=12 s24=5 liq=34033 dex=uniswap:v4 qliq=16620 pair_age=27 token_age=27"
 2026-11-29T04:58:17Z,baseline,EXECUTE,NOTF,0x1345d1079acf27302a74cdc9b0705ffe20678fe1,SKIP,size,"seed=202611290458 eligible=3 pick=0 pool=1345d1,2f7d85,9f6a75 desk=WATCH launchpad=other"
 2026-11-29T04:58:17Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=3 new=0 checked=3 passed=0 bought=0 held=0 deferred=0 dex_only=0 goplus=3 requests=14 secs=6.5 bl_positions=2 bl_due=1 bl_eligible=3 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=18 labels_done=18 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-11-29T05:03:16Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,
+2026-11-29T05:03:16Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
+2026-11-29T05:03:16Z,desk,VERIFY,CHUBBY,0x3ac12f6828cb08e247340c7f110841e0ebb9235f,SKIP,real_depth,goplus=skipped until=2026-11-30T05:03:16Z
+2026-11-29T05:03:16Z,desk,VERIFY,ATX,0x0cd2fc0a24b3483b81290b0bc60bba6ad3e90480,SKIP,missing:liq_usd,goplus=skipped until=2026-11-30T05:03:16Z
+2026-11-29T05:03:16Z,desk,VERIFY,BANANACAT,0xb20000000000000000000067991113c324972d14,SKIP,real_depth,goplus=skipped until=2026-11-30T05:03:16Z
+2026-11-29T05:03:16Z,desk,VERIFY,FSX,0xb2000000000000000000009679e301b84e52bda2,SKIP,real_depth,goplus=skipped until=2026-11-30T05:03:16Z
+2026-11-29T05:03:16Z,desk,VERIFY,SPCX,0x02b876809be425b01a199afe1be0d2952fd6c3bb,SKIP,real_depth,goplus=skipped until=2026-11-30T05:03:16Z
+2026-11-29T05:03:16Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
+2026-11-29T05:03:16Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=5 checked=5 passed=0 bought=0 held=0 deferred=0 dex_only=5 goplus=0 requests=13 secs=3.3 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=3 labels_done=3 labels_calls=1 live=ok alerts=none alerts_sent=0
