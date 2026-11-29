@@ -1398,3 +1398,10 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-11-29T11:48:18Z,desk,VERIFY,unisweap,0x6213f49a88d1b4d826e537bb1c7caa019ef7a8a5,SKIP,real_depth,goplus=skipped until=2026-11-30T11:48:18Z
 2026-11-29T11:48:18Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-11-29T11:48:18Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=19 checked=19 passed=0 bought=0 held=0 deferred=0 dex_only=19 goplus=0 requests=27 secs=6.0 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=5 labels_done=5 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-11-29T11:53:17Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,
+2026-11-29T11:53:17Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
+2026-11-29T11:53:17Z,desk,VERIFY,ABR,0x660e71a642e77ac15c318b05caadbeea1e39974b,WATCH,goplus_not_ready,"first_seen=2026-11-29T10:38:18Z checks=5 pending=honeypot,buy_tax_pct,sell_tax_pct,top10_pct,lp_locked_pct b1=28 s1=11 b24=43 s24=17 liq=626713 dex=uniswap:v4 qliq=244837 pair_age=79 token_age=79"
+2026-11-29T11:53:17Z,desk,VERIFY,CLAUDIA,0x2f7f55735cb52bdd36d23c01f39d1328259e4e59,WATCH,goplus_not_ready,first_seen=2026-11-29T11:23:16Z checks=3 pending=top10_pct b1=55 s1=1 b24=55 s24=1 liq=155701 dex=uniswap:v2 qliq=77874 pair_age=30 token_age=30
+2026-11-29T11:53:17Z,desk,VERIFY,ANTHROPIC,0x82e1ac1e7e224e879ff89c71e985770c27222e4d,SKIP,real_depth,goplus=skipped until=2026-11-30T11:53:17Z
+2026-11-29T11:53:17Z,baseline,EXECUTE,CLAUDIA,0x2f7f55735cb52bdd36d23c01f39d1328259e4e59,SKIP,size,"seed=202611291153 eligible=2 pick=0 pool=2f7f55,660e71 desk=WATCH launchpad=other"
+2026-11-29T11:53:17Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=2 new=1 checked=3 passed=0 bought=0 held=0 deferred=0 dex_only=1 goplus=2 requests=13 secs=4.5 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=2 labels_done=2 labels_calls=1 live=ok alerts=none alerts_sent=0
