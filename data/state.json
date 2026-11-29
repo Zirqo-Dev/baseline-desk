@@ -61,7 +61,7 @@
     },
     "refill_week": "2026-W48",
     "refills_usd": 106.05022822478631,
-    "ticks_since_buy": 1345
+    "ticks_since_buy": 1346
   },
   "desk": {
     "cash": 50.0,
@@ -5304,6 +5304,14 @@
         "sight_qliq": 1,
         "symbol": "UFO"
       },
+      "0x6c0bd8c2fd7f0bc0f8c344fb02bc10a463dc3291": {
+        "done": [],
+        "first_price": 0.0001261,
+        "first_seen": "2026-11-29T18:43:17Z",
+        "sight_pair": "0x34f8de866059a9def8f95cbab42044b8d72fc6998c2b809e5c0d62223f8793ff",
+        "sight_qliq": 2,
+        "symbol": "USOILF"
+      },
       "0x6d500bdc2ea276483145eb1e136468dad11165fd": {
         "done": [
           1,
@@ -5530,6 +5538,14 @@
         "sight_pair": "0xb845f2690b01dfe959b7c03023f17fd8b2d8730e67f1d476ea9c8f06c0ea6651",
         "sight_qliq": 1,
         "symbol": "ABR"
+      },
+      "0x8f7c8af046e1b59baf153a64ca25f900c2b8a9c1": {
+        "done": [],
+        "first_price": 4.775e-06,
+        "first_seen": "2026-11-29T18:43:17Z",
+        "sight_pair": "0xb2b53ec7eff8e39cbfeb3c1af1496ad05d78f78f",
+        "sight_qliq": 25860,
+        "symbol": "TAG"
       },
       "0x908d37e4de969c1ba70e014b256dbb1c96159537": {
         "done": [
@@ -6225,7 +6241,9 @@
         "symbol": "FOTF"
       },
       "0xddd387c01d192adae67424cb9f80a0cee9fc0cc3": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 8.856e-06,
         "first_seen": "2026-11-29T17:43:16Z",
         "sight_pair": "0xc5a22463736b883ff150fd0b53a6570625943b4c",
@@ -10541,6 +10559,12 @@
         "symbol": "UFO",
         "until": "2026-11-30T06:13:16Z"
       },
+      "0x6c0bd8c2fd7f0bc0f8c344fb02bc10a463dc3291": {
+        "at": "2026-11-29T18:43:17Z",
+        "reason": "real_depth",
+        "symbol": "USOILF",
+        "until": "2026-11-30T18:43:17Z"
+      },
       "0x6c4406e419e8d730049710ab8408de80b81d521b": {
         "at": "2026-11-29T11:23:16Z",
         "reason": "real_depth",
@@ -11957,6 +11981,12 @@
         "symbol": "BURN",
         "until": "2026-11-30T10:23:17Z"
       },
+      "0xb20000000000000000000062fc29b197448bed54": {
+        "at": "2026-11-29T18:43:17Z",
+        "reason": "missing:liq_usd",
+        "symbol": "ABR",
+        "until": "2026-11-30T18:43:17Z"
+      },
       "0xb20000000000000000000064769a6d39fe342008": {
         "at": "2026-11-29T04:33:16Z",
         "reason": "real_depth",
@@ -12586,12 +12616,6 @@
         "reason": "real_depth",
         "symbol": "ADAPAD",
         "until": "2026-11-30T11:38:17Z"
-      },
-      "0xb70fd2dfeb828e799ff1f5e0993e626870459c63": {
-        "at": "2026-11-28T18:43:14Z",
-        "reason": "missing:liq_usd",
-        "symbol": "WSL",
-        "until": "2026-11-29T18:43:14Z"
       },
       "0xb752a8af43d9473398dd602f312ae1c82e320b07": {
         "at": "2026-11-29T04:53:15Z",
@@ -13289,6 +13313,12 @@
         "symbol": "CHUBBY",
         "until": "2026-11-30T14:23:16Z"
       },
+      "0xe903c52c9f96e3d03a4a4500d572135aa43ba433": {
+        "at": "2026-11-29T18:43:17Z",
+        "reason": "real_depth",
+        "symbol": "CLAUDIA",
+        "until": "2026-11-30T18:43:17Z"
+      },
       "0xe925f0c671639d7a043433289f4d82a1dc7a598a": {
         "at": "2026-11-29T09:33:16Z",
         "reason": "real_depth",
@@ -13622,9 +13652,9 @@
         "symbol": "ABR"
       },
       "0x5a86327a4459ca3a0975fcd6f88d009b0bfd9b61": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-11-29T18:13:15Z",
-        "last_check": "2026-11-29T18:28:16Z",
+        "last_check": "2026-11-29T18:43:17Z",
         "symbol": "ABR"
       },
       "0x64f2d119c5696b32ca176d13da5e21d8d4f5815f": {
@@ -13633,17 +13663,17 @@
         "last_check": "2026-11-29T18:38:17Z",
         "symbol": "SI"
       },
+      "0x8f7c8af046e1b59baf153a64ca25f900c2b8a9c1": {
+        "checks": 1,
+        "first_seen": "2026-11-29T18:43:17Z",
+        "last_check": "2026-11-29T18:43:17Z",
+        "symbol": "TAG"
+      },
       "0xb60b0153f177b43214cf1fa5b8811c3e8c23484b": {
         "checks": 5,
         "first_seen": "2026-11-29T17:23:16Z",
         "last_check": "2026-11-29T18:38:17Z",
         "symbol": "ABR"
-      },
-      "0xe903c52c9f96e3d03a4a4500d572135aa43ba433": {
-        "checks": 2,
-        "first_seen": "2026-11-29T18:08:17Z",
-        "last_check": "2026-11-29T18:28:16Z",
-        "symbol": "CLAUDIA"
       }
     }
   },
