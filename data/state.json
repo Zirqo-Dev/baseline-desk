@@ -61,7 +61,7 @@
     },
     "refill_week": "2026-W48",
     "refills_usd": 106.05022822478631,
-    "ticks_since_buy": 1280
+    "ticks_since_buy": 1281
   },
   "desk": {
     "cash": 50.0,
@@ -2209,7 +2209,9 @@
         "symbol": "CMC20"
       },
       "0x1e5fe5883fdd5e01b1d3226e77184f43c0308aa0": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.07614,
         "first_seen": "2026-11-29T12:13:16Z",
         "sight_pair": "0x52ba15e5a683223fcca1947a2c09c3d62a0746f53d25bbcc80a28155a672f628",
@@ -3890,7 +3892,9 @@
         "symbol": "XST"
       },
       "0x34e40e0cc41064a1f2334f3111d6ce2978aac92b": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 1.43,
         "first_seen": "2026-11-29T12:13:16Z",
         "sight_pair": "0x4420e7de469a094641508bb3cbb0d470fd0047cd550f447faf9d89d2c9f80444",
@@ -4454,7 +4458,8 @@
       },
       "0x3e9740ea97c60c0d2c1a5b9938808a5477bfe5e5": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 3.235e-06,
         "first_seen": "2026-11-29T07:13:16Z",
@@ -5663,6 +5668,14 @@
         "sight_qliq": 15,
         "symbol": "FODF"
       },
+      "0xb4ea23c028e20935a8d2dc2f0886bbdfb741a08b": {
+        "done": [],
+        "first_price": 3.25e-06,
+        "first_seen": "2026-11-29T13:18:17Z",
+        "sight_pair": "0x4d57911e52b9f9f87ff02da0331a28b39e08be4d",
+        "sight_qliq": 25079,
+        "symbol": "DTCC"
+      },
       "0xb52d55096238ce379e42c00ccb6cc2be56c24d14": {
         "done": [
           1
@@ -5735,7 +5748,8 @@
       },
       "0xbc77ef17a9d18f8d3bd7f7b4f1ced7dd0e721f84": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 8.044e-06,
         "first_seen": "2026-11-29T07:13:16Z",
@@ -6504,6 +6518,12 @@
         "symbol": "United Bitcoin Reserve",
         "until": "2026-11-30T02:13:21Z"
       },
+      "0x05b49f43ec4620196f542b866b1c4335147a191f": {
+        "at": "2026-11-29T13:18:17Z",
+        "reason": "real_depth",
+        "symbol": "UDFO",
+        "until": "2026-11-30T13:18:17Z"
+      },
       "0x05fb04fc4e4691f681032ec9255aefbd8539bae3": {
         "at": "2026-11-29T09:08:17Z",
         "reason": "real_depth",
@@ -6725,6 +6745,12 @@
         "reason": "real_depth",
         "symbol": "United Oil Dividend Fund",
         "until": "2026-11-30T07:43:16Z"
+      },
+      "0x0ae70beb4d85cb1cf755ed78f7abb7d24fd12ce7": {
+        "at": "2026-11-29T13:18:17Z",
+        "reason": "real_depth",
+        "symbol": "BOOTR",
+        "until": "2026-11-30T13:18:17Z"
       },
       "0x0ae9b2c3dca9464b723899e2b7a43e37b53a10c9": {
         "at": "2026-11-29T04:28:17Z",
@@ -13148,22 +13174,10 @@
       }
     },
     "watch": {
-      "0x05b49f43ec4620196f542b866b1c4335147a191f": {
-        "checks": 2,
-        "first_seen": "2026-11-29T12:38:17Z",
-        "last_check": "2026-11-29T12:58:18Z",
-        "symbol": "UDFO"
-      },
-      "0x0ae70beb4d85cb1cf755ed78f7abb7d24fd12ce7": {
-        "checks": 1,
-        "first_seen": "2026-11-29T12:58:18Z",
-        "last_check": "2026-11-29T12:58:18Z",
-        "symbol": "BOOTR"
-      },
       "0x19cbce8d7777e9d7a40d2717fa57c5bceeb4cd1a": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-11-29T12:38:17Z",
-        "last_check": "2026-11-29T12:58:18Z",
+        "last_check": "2026-11-29T13:18:17Z",
         "symbol": "ABR"
       },
       "0x2bcb57c0620abb9d6856dee65d1a1bca312e779b": {
@@ -13179,15 +13193,15 @@
         "symbol": "UBR"
       },
       "0x479a320dab50fbb3c3bd76ff7a4c29b702d1382e": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-11-29T10:48:17Z",
-        "last_check": "2026-11-29T12:58:18Z",
+        "last_check": "2026-11-29T13:18:17Z",
         "symbol": "VeryAI"
       },
       "0x59d09bbaf0867f2a1a36fb792ca7ed180a218339": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-11-29T10:48:17Z",
-        "last_check": "2026-11-29T12:58:18Z",
+        "last_check": "2026-11-29T13:18:17Z",
         "symbol": "AERO"
       },
       "0x780091e9865b69df1cc5126141882ed9e47f7887": {
@@ -13195,6 +13209,12 @@
         "first_seen": "2026-11-29T13:13:15Z",
         "last_check": "2026-11-29T13:13:15Z",
         "symbol": "REBOOT"
+      },
+      "0xb4ea23c028e20935a8d2dc2f0886bbdfb741a08b": {
+        "checks": 1,
+        "first_seen": "2026-11-29T13:18:17Z",
+        "last_check": "2026-11-29T13:18:17Z",
+        "symbol": "DTCC"
       }
     }
   },
