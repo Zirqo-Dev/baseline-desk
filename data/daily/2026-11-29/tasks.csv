@@ -2804,3 +2804,14 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-11-29T22:53:16Z,desk,VERIFY,PORTAL,0x24f04b98c0077f618313591bca977c48507f1a47,SKIP,missing:price,goplus=skipped until=2026-11-30T22:53:16Z
 2026-11-29T22:53:16Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-11-29T22:53:16Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=2 checked=2 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=0 requests=10 secs=2.5 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=18 labels_done=18 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-11-29T22:58:23Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,
+2026-11-29T22:58:23Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
+2026-11-29T22:58:23Z,desk,VERIFY,ABR,0x2d822a43d0edcc864b4f55b1eac62bae3bb4112b,WATCH,goplus_not_ready,"first_seen=2026-11-29T20:08:17Z checks=11 pending=honeypot,buy_tax_pct,sell_tax_pct,lp_locked_pct b1=0 s1=0 b24=24 s24=8 liq=248336 dex=uniswap:v4 qliq=247616 pair_age=173 token_age=173"
+2026-11-29T22:58:23Z,desk,VERIFY,ABR,0xfa99233d7b4c7f29472f2bff9aa01a69662136a7,WATCH,goplus_not_ready,first_seen=2026-11-29T22:23:18Z checks=3 pending=top10_pct b1=34 s1=1 b24=34 s24=1 liq=58325 dex=uniswap:v2 qliq=29160 pair_age=37 token_age=37
+2026-11-29T22:58:23Z,desk,VERIFY,BIDEN,0x090ea984d404fc2a4f5e5cb5b57c2a9eda8b936d,WATCH,goplus_not_ready,first_seen=2026-11-29T22:43:15Z checks=2 pending=top10_pct b1=37 s1=1 b24=37 s24=1 liq=149256 dex=uniswap:v2 qliq=74581 pair_age=20 token_age=20
+2026-11-29T22:58:23Z,desk,VERIFY,ABR,0xb2000000000000000000000649cd7eeb5807a48a,SKIP,real_depth,goplus=skipped until=2026-11-30T22:58:23Z
+2026-11-29T22:58:23Z,desk,VERIFY,ABR,0xb2000000000000000000006fcb77abd24aa14e17,SKIP,real_depth,goplus=skipped until=2026-11-30T22:58:23Z
+2026-11-29T22:58:23Z,desk,VERIFY,XCHAT,0x9594a4fc6c0f8e6f4e1255fe6985a1712bc02500,SKIP,real_depth,goplus=skipped until=2026-11-30T22:58:23Z
+2026-11-29T22:58:23Z,desk,VERIFY,ABR,0x578ea3402b1ca12e8de7dfa2bd51b13bf9ecbe3a,SKIP,real_depth,goplus=skipped until=2026-11-30T22:58:23Z b1=7 s1=0 b24=7 s24=0 liq=179948 dex=uniswap:v4 qliq=29 pair_age=5 token_age=5
+2026-11-29T22:58:23Z,baseline,EXECUTE,BIDEN,0x090ea984d404fc2a4f5e5cb5b57c2a9eda8b936d,SKIP,size,"seed=202611292258 eligible=2 pick=0 pool=090ea9,fa9923 desk=WATCH launchpad=other"
+2026-11-29T22:58:23Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=3 new=4 checked=7 passed=0 bought=0 held=0 deferred=0 dex_only=4 goplus=3 requests=18 secs=7.5 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=23 labels_done=23 labels_calls=1 live=ok alerts=none alerts_sent=0
