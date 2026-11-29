@@ -389,3 +389,10 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-11-29T03:23:14Z,desk,VERIFY,SOS F,0x0e29442bb5da8ea67de7f392a42f9a55cf47c05c,SKIP,real_depth,goplus=skipped until=2026-11-30T03:23:14Z b1=5 s1=1 b24=5 s24=1 liq=4206425 dex=uniswap:v4 qliq=662 pair_age=8 token_age=8
 2026-11-29T03:23:14Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-11-29T03:23:14Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=21 rechecks=0 new=13 checked=13 passed=0 bought=0 held=0 deferred=0 dex_only=13 goplus=0 requests=21 secs=4.7 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=2 labels_done=2 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-11-29T03:28:17Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,
+2026-11-29T03:28:17Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
+2026-11-29T03:28:17Z,desk,VERIFY,DTCC,0xebb16ba21b4c51ac683c8fd204138b93df9607d3,WATCH,goplus_not_ready,"first_seen=2026-11-29T02:53:17Z checks=3 pending=top10_pct,lp_locked_pct b1=37 s1=1 b24=37 s24=1 liq=58355 dex=uniswap:v2 qliq=29175 pair_age=39 token_age=39"
+2026-11-29T03:28:17Z,desk,VERIFY,BOUNTY,0xf73cb1305c5014c789ddbb810803ca3743587ba3,SKIP,missing:liq_usd,goplus=skipped until=2026-11-30T03:28:17Z
+2026-11-29T03:28:17Z,desk,VERIFY,RBM,0xb2000000000000000000007c9eeee69db5cabb59,SKIP,real_depth,goplus=skipped until=2026-11-30T03:28:17Z
+2026-11-29T03:28:17Z,baseline,EXECUTE,DTCC,0xebb16ba21b4c51ac683c8fd204138b93df9607d3,SKIP,size,seed=202611290328 eligible=1 pick=0 pool=ebb16b desk=WATCH launchpad=other
+2026-11-29T03:28:17Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=21 rechecks=1 new=2 checked=3 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=1 requests=12 secs=3.2 bl_positions=2 bl_due=1 bl_eligible=1 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=5 labels_done=5 labels_calls=1 live=ok alerts=none alerts_sent=0
