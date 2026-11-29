@@ -1120,3 +1120,13 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-11-29T09:28:16Z,desk,VERIFY,XRP,0x1a9bccd0da64d12e359f3b265698af91867a5417,SKIP,real_depth,goplus=skipped until=2026-11-30T09:28:16Z b1=2 s1=0 b24=2 s24=0 liq=112103 dex=uniswap:v4 qliq=0 pair_age=7 token_age=7
 2026-11-29T09:28:16Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-11-29T09:28:16Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=19 rechecks=1 new=2 checked=3 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=1 requests=11 secs=2.9 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=none labels_due=0 labels_done=0 labels_calls=0 live=ok alerts=none alerts_sent=0
+2026-11-29T09:33:16Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,
+2026-11-29T09:33:16Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
+2026-11-29T09:33:16Z,desk,VERIFY,Cake,0x3055913c90fcc1a6ce9a358911721eeb942013a1,SKIP,goplus_timeout,first_seen=2026-11-29T06:28:17Z checks=11 until=2026-11-30T09:33:16Z b1=3 s1=17 b24=146 s24=243 liq=96678 dex=pancakeswap qliq=62177 pair_age=1699292 token_age=1699292
+2026-11-29T09:33:16Z,desk,VERIFY,AEDO,0x0b3d23be45bbd2402665775456f26807c1f68bc0,WATCH,goplus_not_ready,"first_seen=2026-11-29T09:18:16Z checks=2 pending=honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct b1=20 s1=0 b24=20 s24=0 liq=53918 dex=uniswap:v2 qliq=26961 pair_age=19 token_age=19"
+2026-11-29T09:33:16Z,desk,VERIFY,MEOW,0xe0154833d704921ba2a3449fd9c8e58e8311ced5,SKIP,real_depth,goplus=skipped until=2026-11-30T09:33:16Z
+2026-11-29T09:33:16Z,desk,VERIFY,HOE,0x00646bf7e617234624f47c9611b60c51ca0880c9,SKIP,missing:liq_usd,goplus=skipped until=2026-11-30T09:33:16Z
+2026-11-29T09:33:16Z,desk,VERIFY,ABR,0xe925f0c671639d7a043433289f4d82a1dc7a598a,SKIP,real_depth,goplus=skipped until=2026-11-30T09:33:16Z
+2026-11-29T09:33:16Z,desk,VERIFY,CFR,0x3fa67cd6790aa0dd678238a7a33d845f50f28e8c,SKIP,real_depth,goplus=skipped until=2026-11-30T09:33:16Z
+2026-11-29T09:33:16Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
+2026-11-29T09:33:16Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=19 rechecks=2 new=4 checked=6 passed=0 bought=0 held=0 deferred=0 dex_only=4 goplus=2 requests=16 secs=5.8 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=5 labels_done=5 labels_calls=1 live=ok alerts=none alerts_sent=0
