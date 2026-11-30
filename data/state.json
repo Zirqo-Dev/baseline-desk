@@ -1,15 +1,17 @@
 {
   "baseline": {
-    "cash": 29.4162607064275,
+    "cash": 34.116955397383336,
     "cooldown": {
       "a:0x11ff1a873f52f0912bf70d927cbbd95944559f52": "2026-12-01T00:33:16Z",
       "a:0x27ae86d4225004b919a542e60642c2b335718394": "2026-12-01T01:28:21Z",
       "a:0x291edb65f6473e7d07ab21bebea914fd007a627a": "2026-12-01T05:38:21Z",
       "a:0x5d20bf156ffc2ca3c24f0cd5c246cf6ac5a04e79": "2026-12-01T02:53:21Z",
+      "a:0x9c553b8a0d87981fdb5a02ae29a4b7acd413c547": "2026-12-01T06:58:18Z",
       "a:0xea32b8367ea73cd730879159730ce260aff65b7f": "2026-12-01T03:58:23Z",
       "s:ABR": "2026-12-01T00:33:16Z",
       "s:BASECAT": "2026-12-01T01:28:21Z",
       "s:BIDEN": "2026-12-01T03:58:23Z",
+      "s:GOTF": "2026-12-01T06:58:18Z",
       "s:PAPER": "2026-12-01T02:53:21Z",
       "s:USBR": "2026-12-01T05:38:21Z"
     },
@@ -38,24 +40,6 @@
         "qty": 22491.761282341395,
         "symbol": "MARSBASE"
       },
-      "0x9c553b8a0d87981fdb5a02ae29a4b7acd413c547": {
-        "cost_usd": 5.0,
-        "entry_fill": 0.0034745640639573614,
-        "entry_intended": 0.003372,
-        "entry_liq_usd": 34323.09,
-        "entry_qliq": 12008,
-        "entry_ts": "2026-11-30T06:08:22Z",
-        "ladder_done": [],
-        "last_liq_usd": 34297.38,
-        "last_price": 0.00337,
-        "last_qliq": 12029,
-        "launchpad": "other",
-        "orig_qty": 1439.029445986165,
-        "pair": "0x168adc2a98b67999a706a467133223dffb1bf6f791aa788db95c1a6b030add49",
-        "peak_price": 0.003375,
-        "qty": 1439.029445986165,
-        "symbol": "GOTF"
-      },
       "0xa97d8577fef865b9717b7bc4102df9a24c940080": {
         "cost_usd": 5.0,
         "entry_fill": 5.6482339952106666e-05,
@@ -77,7 +61,7 @@
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 9
+    "ticks_since_buy": 10
   },
   "desk": {
     "cash": 50.0,
@@ -461,7 +445,9 @@
         "symbol": "TRUMP2028"
       },
       "0x041431ab091364316a40e91b754984c5f25c2eb8": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.0002121,
         "first_seen": "2026-11-30T05:58:18Z",
         "sight_pair": "0xcc711eaeffab0e5782d336aaa3dec68b50657d115e38df9b0a2cc90014e257f6",
@@ -3161,7 +3147,8 @@
       },
       "0x27ae86d4225004b919a542e60642c2b335718394": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 9.62e-06,
         "first_seen": "2026-11-30T00:58:16Z",
@@ -6242,7 +6229,9 @@
         "symbol": "MONTRA"
       },
       "0xa18f8f9de51cc58f1c0021e0b5b27738ef650475": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.0001922,
         "first_seen": "2026-11-30T05:58:18Z",
         "sight_pair": "0x3cf0859f8f8e4bdb7d88515dc98ca6ea3b701e98eebea35e2fcc8833936e453b",
@@ -6927,7 +6916,9 @@
         "symbol": "WEB3D"
       },
       "0xd097f90e6f3d36a788b4e4abf2daf2b6e8e9d093": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 1.344e-05,
         "first_seen": "2026-11-30T05:58:18Z",
         "sight_pair": "0xb9a689813cbf6fd8aa11b859c05878730ceb6412",
@@ -7210,7 +7201,8 @@
       },
       "0xeeae5b418a63b1910553b7efa5d140287538a201": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.0001,
         "first_seen": "2026-11-30T00:58:16Z",
@@ -7306,7 +7298,9 @@
         "symbol": "ABR"
       },
       "0xfb344ae110fb413ccdff0fbcb1cdc998a72b9c03": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.0002084,
         "first_seen": "2026-11-30T05:53:17Z",
         "sight_pair": "0x6448e26ba4e4ab6f74f4597b3513a2a6f59612902ddaa0d27026f477be4692f3",
@@ -7389,12 +7383,6 @@
         "reason": "real_depth",
         "symbol": "ABR",
         "until": "2026-12-01T02:18:17Z"
-      },
-      "0x0053dd406607cc7f64e7431fa41c2e5c0f6791be": {
-        "at": "2026-11-29T06:58:17Z",
-        "reason": "real_depth",
-        "symbol": ".AI",
-        "until": "2026-11-30T06:58:17Z"
       },
       "0x005bf37d027b3787ea502ef4ba35cc05ae9d36b2": {
         "at": "2026-11-29T19:03:15Z",
@@ -8614,12 +8602,6 @@
         "symbol": "ABR",
         "until": "2026-12-01T00:03:17Z"
       },
-      "0x167bf873f93f37f532af82c2b38def3a855212e0": {
-        "at": "2026-11-29T06:58:17Z",
-        "reason": "real_depth",
-        "symbol": "United Bitcoin Reserve",
-        "until": "2026-11-30T06:58:17Z"
-      },
       "0x1689873d0ad5c24d9c21b837e5caf291beda3f30": {
         "at": "2026-11-29T13:23:19Z",
         "reason": "real_depth",
@@ -9778,12 +9760,6 @@
         "symbol": "United Oil Dividend Fund",
         "until": "2026-12-01T06:28:16Z"
       },
-      "0x2ace1d48492b4eb391c34ae779c6b06210b9eb9d": {
-        "at": "2026-11-29T06:58:17Z",
-        "reason": "real_depth",
-        "symbol": "XST",
-        "until": "2026-11-30T06:58:17Z"
-      },
       "0x2b08df310cc21b1295d319d8395feba4f75f2851": {
         "at": "2026-11-30T03:43:16Z",
         "reason": "real_depth",
@@ -10192,12 +10168,6 @@
         "symbol": "URPS",
         "until": "2026-12-01T06:23:15Z"
       },
-      "0x30ce287253f20af4b7c1f053a300edfc166944de": {
-        "at": "2026-11-29T06:58:17Z",
-        "reason": "real_depth",
-        "symbol": "United Global Oil Supply",
-        "until": "2026-11-30T06:58:17Z"
-      },
       "0x30ebc285c19fde689805735810a79e8bc9a63c9d": {
         "at": "2026-11-29T15:13:15Z",
         "reason": "real_depth",
@@ -10311,12 +10281,6 @@
         "reason": "real_depth",
         "symbol": "United States Oil Fund",
         "until": "2026-12-01T04:08:18Z"
-      },
-      "0x3344ea4e8cd5ab147fd17738e5ee00e1d317184d": {
-        "at": "2026-11-29T06:58:17Z",
-        "reason": "real_depth",
-        "symbol": "United Stat\u200aes Oi\u200al Ind\u200aex",
-        "until": "2026-11-30T06:58:17Z"
       },
       "0x33a7ab94048955188b672d861e45c5d35abe295b": {
         "at": "2026-11-30T02:23:16Z",
@@ -10941,12 +10905,6 @@
         "reason": "real_depth",
         "symbol": "Global Oil Trust Fund",
         "until": "2026-11-30T08:48:17Z"
-      },
-      "0x3fa04e7b8c2fb38c1f87f8b9c4ae30200b90fafc": {
-        "at": "2026-11-29T06:53:17Z",
-        "reason": "real_depth",
-        "symbol": "PRWN",
-        "until": "2026-11-30T06:53:17Z"
       },
       "0x3fa5c74b5ac05b49b654cb30cd088cb7803e4d4e": {
         "at": "2026-11-29T08:38:17Z",
@@ -11698,6 +11656,12 @@
         "symbol": "unisweap",
         "until": "2026-11-30T11:48:18Z"
       },
+      "0x62cc4ee39e0997d05a75729561d5ca6bf3f5f9d2": {
+        "at": "2026-11-30T06:58:18Z",
+        "reason": "real_depth",
+        "symbol": "SOXXB",
+        "until": "2026-12-01T06:58:18Z"
+      },
       "0x63403829443ef6dab2324768a27d829a21e9f48f": {
         "at": "2026-11-30T01:03:15Z",
         "reason": "real_depth",
@@ -11817,12 +11781,6 @@
         "reason": "real_depth",
         "symbol": "Miya",
         "until": "2026-11-30T17:53:15Z"
-      },
-      "0x684e958e879b2e3e5224f5b2fa63d589b098daa6": {
-        "at": "2026-11-29T06:58:17Z",
-        "reason": "real_depth",
-        "symbol": "SI",
-        "until": "2026-11-30T06:58:17Z"
       },
       "0x684ee4f50a6f602750211e3e3c94c83a813f3c58": {
         "at": "2026-11-30T05:38:21Z",
@@ -13564,6 +13522,12 @@
         "symbol": "PUMP",
         "until": "2026-11-30T14:38:22Z"
       },
+      "0xb20000000000000000000079150329436e04662a": {
+        "at": "2026-11-30T06:58:18Z",
+        "reason": "real_depth",
+        "symbol": "RENZEC",
+        "until": "2026-12-01T06:58:18Z"
+      },
       "0xb20000000000000000000079f57dc9241787458b": {
         "at": "2026-11-29T11:23:16Z",
         "reason": "real_depth",
@@ -13815,6 +13779,12 @@
         "reason": "real_depth",
         "symbol": "ABR",
         "until": "2026-11-30T15:13:15Z"
+      },
+      "0xb200000000000000000000c2be100bf2c41f747b": {
+        "at": "2026-11-30T06:58:18Z",
+        "reason": "real_depth",
+        "symbol": "RENZEC",
+        "until": "2026-12-01T06:58:18Z"
       },
       "0xb200000000000000000000c2c204b897c33643cd": {
         "at": "2026-11-29T19:18:18Z",
@@ -14409,6 +14379,12 @@
         "reason": "real_depth",
         "symbol": "PEARL",
         "until": "2026-11-30T10:18:18Z"
+      },
+      "0xc73a34a737e9e015c478a6b9338e305f5e70dc27": {
+        "at": "2026-11-30T06:58:18Z",
+        "reason": "real_depth",
+        "symbol": "ANTHROPIC",
+        "until": "2026-12-01T06:58:18Z"
       },
       "0xc73b4e89a25ca266d39e5afefd0e1459f02d6c03": {
         "at": "2026-11-30T00:48:17Z",
