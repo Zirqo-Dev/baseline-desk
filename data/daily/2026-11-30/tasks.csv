@@ -1178,3 +1178,12 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-11-30T09:33:16Z,desk,VERIFY,ABR,0xb2000000000000000000000d43462af42e0222cd,SKIP,real_depth,goplus=skipped until=2026-12-01T09:33:16Z
 2026-11-30T09:33:16Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-11-30T09:33:16Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=2 checked=2 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=0 requests=10 secs=2.3 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=2 labels_done=2 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-11-30T09:38:18Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,
+2026-11-30T09:38:18Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
+2026-11-30T09:38:18Z,desk,VERIFY,UIOS,0x91d5889df929927bf916d7334f372a9888c1e268,WATCH,goplus_not_ready,"first_seen=2026-11-30T09:18:17Z checks=2 pending=honeypot,buy_tax_pct,sell_tax_pct,top10_pct,lp_locked_pct b1=19 s1=0 b24=19 s24=0 liq=55480 dex=uniswap:v2 qliq=27740 pair_age=22 token_age=22"
+2026-11-30T09:38:18Z,desk,VERIFY,ABR,0xdc047a8afba77dee63851d6ff122faaa1a57ba17,WATCH,goplus_not_ready,"first_seen=2026-11-30T09:23:16Z checks=2 pending=honeypot,buy_tax_pct,sell_tax_pct,top10_pct,lp_locked_pct b1=10 s1=4 b24=10 s24=4 liq=2439567 dex=uniswap:v4 qliq=316306 pair_age=16 token_age=16"
+2026-11-30T09:38:18Z,desk,VERIFY,o1 pet,0xb200000000000000000000b0b8d78c47af1dddf8,SKIP,real_depth,goplus=skipped until=2026-12-01T09:38:18Z
+2026-11-30T09:38:18Z,desk,VERIFY,SPCX,0xa918873aeb3e0782e7295b8d999cd9412a061653,SKIP,real_depth,goplus=skipped until=2026-12-01T09:38:18Z
+2026-11-30T09:38:18Z,baseline,EXECUTE,,,HALT,loss_halt,value=39.02 day_start=60.90
+2026-11-30T09:38:18Z,baseline,EXECUTE,ABR,0xdc047a8afba77dee63851d6ff122faaa1a57ba17,SKIP,loss_halt,seed=202611300938 eligible=1 pick=0 pool=dc047a desk=WATCH launchpad=other
+2026-11-30T09:38:18Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=2 new=2 checked=4 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=2 requests=14 secs=4.7 bl_positions=2 bl_due=1 bl_eligible=1 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=4 labels_done=4 labels_calls=1 live=ok alerts=none alerts_sent=0
