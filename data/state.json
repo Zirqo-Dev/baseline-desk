@@ -1,6 +1,6 @@
 {
   "baseline": {
-    "cash": 34.71307967517153,
+    "cash": 29.713079675171528,
     "cooldown": {
       "a:0x11ff1a873f52f0912bf70d927cbbd95944559f52": "2026-12-01T00:33:16Z",
       "a:0x27ae86d4225004b919a542e60642c2b335718394": "2026-12-01T01:28:21Z",
@@ -36,6 +36,22 @@
         "qty": 22491.761282341395,
         "symbol": "MARSBASE"
       },
+      "0x291edb65f6473e7d07ab21bebea914fd007a627a": {
+        "cost_usd": 5.0,
+        "entry_fill": 2.351842499768397e-06,
+        "entry_intended": 2.283e-06,
+        "entry_liq_usd": 191081.4,
+        "entry_qliq": 32383,
+        "entry_ts": "2026-11-30T04:53:17Z",
+        "ladder_done": [],
+        "last_price": 2.283e-06,
+        "launchpad": "other",
+        "orig_qty": 2125992.7059283885,
+        "pair": "0xfdb02799eaf7d82c46d5d2b03280c031219ae5980117215bc89d913a92309e39",
+        "peak_price": 2.283e-06,
+        "qty": 2125992.7059283885,
+        "symbol": "USBR"
+      },
       "0xa97d8577fef865b9717b7bc4102df9a24c940080": {
         "cost_usd": 5.0,
         "entry_fill": 5.6482339952106666e-05,
@@ -57,7 +73,7 @@
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 12
+    "ticks_since_buy": 0
   },
   "desk": {
     "cash": 50.0,
@@ -963,7 +979,8 @@
       },
       "0x0bdca8980d3a277c6fa68f76bf6e99a97336d33d": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.0012,
         "first_seen": "2026-11-29T22:53:16Z",
@@ -2468,6 +2485,14 @@
         "sight_pair": "0xd12888380203d5d79804b52a92d0a8e88f79239ae663f540eb126a0122f9fa3f",
         "sight_qliq": 2821,
         "symbol": "U\u200aS\u200aO\u200aE"
+      },
+      "0x2143f11fb033c6d62b94efee74a0c92f4ae3efa5": {
+        "done": [],
+        "first_price": 8.519e-05,
+        "first_seen": "2026-11-30T04:53:17Z",
+        "sight_pair": "0x46d05f8a828688a2bd27e43f59e278168d086ea95b50a5775fc2861de7eadada",
+        "sight_qliq": 26,
+        "symbol": "USADI"
       },
       "0x218c0c61968c84bfe2927e4fde6c502ca0e1a769": {
         "done": [
@@ -5930,17 +5955,6 @@
         "sight_qliq": 2271,
         "symbol": "USRP"
       },
-      "0x9da92642cd559d513cae5bee1f383fcfe9ad1603": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 1.057e-05,
-        "first_seen": "2026-11-29T04:53:15Z",
-        "sight_pair": "0xee9e13d6b66b5d75d803cb865c89e3b05c8321a2",
-        "sight_qliq": 67618,
-        "symbol": "TRUMP2028"
-      },
       "0x9f4c76f421f47b3c234f841f477897f1d895177d": {
         "done": [
           1,
@@ -8885,6 +8899,12 @@
         "reason": "real_depth",
         "symbol": "U\u200aS\u200aO\u200aE",
         "until": "2026-12-01T00:38:16Z"
+      },
+      "0x2143f11fb033c6d62b94efee74a0c92f4ae3efa5": {
+        "at": "2026-11-30T04:53:17Z",
+        "reason": "real_depth",
+        "symbol": "USADI",
+        "until": "2026-12-01T04:53:17Z"
       },
       "0x2183c4a791eecebca91560e8103c3c94a8db512c": {
         "at": "2026-11-29T08:18:18Z",
@@ -12432,6 +12452,12 @@
         "symbol": "Bully",
         "until": "2026-11-30T16:03:16Z"
       },
+      "0xa8a208215f9ac58bb4f75c7ef9742b1b92dd9cf8": {
+        "at": "2026-11-30T04:53:17Z",
+        "reason": "real_depth",
+        "symbol": "LAPTOP",
+        "until": "2026-12-01T04:53:17Z"
+      },
       "0xa8f3c01d72b0a39065dd9623c660216ba804c0a1": {
         "at": "2026-11-30T00:18:23Z",
         "reason": "real_depth",
@@ -12485,12 +12511,6 @@
         "reason": "real_depth",
         "symbol": "Lexigotchi",
         "until": "2026-11-30T18:13:15Z"
-      },
-      "0xadd1188ab6da8011ec4dc1c2c5843528ba04dd62": {
-        "at": "2026-11-29T04:53:15Z",
-        "reason": "real_depth",
-        "symbol": "SPACEX",
-        "until": "2026-11-30T04:53:15Z"
       },
       "0xadd85d73915c87454dac5990dbcf706ba21e41f2": {
         "at": "2026-11-29T14:53:16Z",
@@ -13158,6 +13178,12 @@
         "symbol": "SULLY",
         "until": "2026-11-30T07:08:17Z"
       },
+      "0xb200000000000000000000917d7132188d893a69": {
+        "at": "2026-11-30T04:53:17Z",
+        "reason": "real_depth",
+        "symbol": "ALPINE",
+        "until": "2026-12-01T04:53:17Z"
+      },
       "0xb20000000000000000000093173d25495b21be4f": {
         "at": "2026-11-29T16:48:17Z",
         "reason": "real_depth",
@@ -13620,12 +13646,6 @@
         "symbol": "ADAPAD",
         "until": "2026-11-30T11:38:17Z"
       },
-      "0xb752a8af43d9473398dd602f312ae1c82e320b07": {
-        "at": "2026-11-29T04:53:15Z",
-        "reason": "real_depth",
-        "symbol": "KOR",
-        "until": "2026-11-30T04:53:15Z"
-      },
       "0xb7853b4c3e720bcc28cce66fca8fcb2a56419b68": {
         "at": "2026-11-29T12:48:22Z",
         "reason": "real_depth",
@@ -13901,12 +13921,6 @@
         "reason": "real_depth",
         "symbol": "ABR",
         "until": "2026-12-01T00:48:17Z"
-      },
-      "0xc75bb08ebfb963c62e43bec7ed19b4d9c55d6856": {
-        "at": "2026-11-29T04:53:15Z",
-        "reason": "real_depth",
-        "symbol": "SVAG",
-        "until": "2026-11-30T04:53:15Z"
       },
       "0xc795fdc1ac98f3ec79e28b820480ff84900d4c08": {
         "at": "2026-11-29T11:48:18Z",
@@ -14847,15 +14861,15 @@
     },
     "watch": {
       "0x291edb65f6473e7d07ab21bebea914fd007a627a": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-11-30T03:38:22Z",
-        "last_check": "2026-11-30T04:38:17Z",
+        "last_check": "2026-11-30T04:53:17Z",
         "symbol": "USBR"
       },
       "0x5d20bf156ffc2ca3c24f0cd5c246cf6ac5a04e79": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-11-30T02:28:18Z",
-        "last_check": "2026-11-30T04:38:17Z",
+        "last_check": "2026-11-30T04:53:17Z",
         "symbol": "Paper"
       },
       "0x684ee4f50a6f602750211e3e3c94c83a813f3c58": {
@@ -15327,7 +15341,7 @@
     "gate_restart": "BL-32",
     "machine_due": "",
     "max_dd_pct": {
-      "baseline": 280.7981552153531,
+      "baseline": 281.2884465281267,
       "desk": 9.811123120222184
     },
     "peak": {
