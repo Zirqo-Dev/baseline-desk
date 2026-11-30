@@ -1,6 +1,6 @@
 {
   "baseline": {
-    "cash": 34.4162607064275,
+    "cash": 29.4162607064275,
     "cooldown": {
       "a:0x11ff1a873f52f0912bf70d927cbbd95944559f52": "2026-12-01T00:33:16Z",
       "a:0x27ae86d4225004b919a542e60642c2b335718394": "2026-12-01T01:28:21Z",
@@ -38,6 +38,22 @@
         "qty": 22491.761282341395,
         "symbol": "MARSBASE"
       },
+      "0x9c553b8a0d87981fdb5a02ae29a4b7acd413c547": {
+        "cost_usd": 5.0,
+        "entry_fill": 0.0034745640639573614,
+        "entry_intended": 0.003372,
+        "entry_liq_usd": 34323.09,
+        "entry_qliq": 12008,
+        "entry_ts": "2026-11-30T06:08:22Z",
+        "ladder_done": [],
+        "last_price": 0.003372,
+        "launchpad": "other",
+        "orig_qty": 1439.029445986165,
+        "pair": "0x168adc2a98b67999a706a467133223dffb1bf6f791aa788db95c1a6b030add49",
+        "peak_price": 0.003372,
+        "qty": 1439.029445986165,
+        "symbol": "GOTF"
+      },
       "0xa97d8577fef865b9717b7bc4102df9a24c940080": {
         "cost_usd": 5.0,
         "entry_fill": 5.6482339952106666e-05,
@@ -59,7 +75,7 @@
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 14
+    "ticks_since_buy": 0
   },
   "desk": {
     "cash": 50.0,
@@ -1872,7 +1888,9 @@
         "symbol": "SOS\u200aF"
       },
       "0x17c3cc067119b665ab57669c5317bfc3c00e928c": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.08913,
         "first_seen": "2026-11-30T05:03:17Z",
         "sight_pair": "0xb765957f0b490e8a9c4732e5cf0e745eeee9ccda0a3eea94cc132c994a2540c6",
@@ -5786,7 +5804,8 @@
       },
       "0x8c57a976f9b907b94e85d566d082a4c8efc3a879": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.08205,
         "first_seen": "2026-11-30T00:03:17Z",
@@ -6256,7 +6275,8 @@
       },
       "0xb2510224b2f14bba67d2c0768e33c05e4a419bcc": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.0002213,
         "first_seen": "2026-11-30T00:03:17Z",
@@ -6887,7 +6907,9 @@
         "symbol": "UABR"
       },
       "0xe5cf8927dc8db334b3ac5bc6719bb34619fbe755": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 7.099e-06,
         "first_seen": "2026-11-30T05:03:17Z",
         "sight_pair": "0xa26f4a759d4e942c810c53127204f93750961034",
@@ -13526,12 +13548,6 @@
         "symbol": "PARTI",
         "until": "2026-11-30T10:58:17Z"
       },
-      "0xb200000000000000000000e136cddafb26a932e1": {
-        "at": "2026-11-29T06:08:17Z",
-        "reason": "real_depth",
-        "symbol": "MACYBAND29",
-        "until": "2026-11-30T06:08:17Z"
-      },
       "0xb200000000000000000000e5d97c999f7be25236": {
         "at": "2026-11-30T04:48:18Z",
         "reason": "real_depth",
@@ -14492,12 +14508,6 @@
         "symbol": "CHUBBY",
         "until": "2026-11-30T13:58:17Z"
       },
-      "0xe197859a593512a6fa9515348dd797c7604c71a5": {
-        "at": "2026-11-29T06:08:17Z",
-        "reason": "real_depth",
-        "symbol": "LAPTOP",
-        "until": "2026-11-30T06:08:17Z"
-      },
       "0xe21f94311afeef4ace5f0ab2e6c521c79968ca93": {
         "at": "2026-11-29T21:23:17Z",
         "reason": "real_depth",
@@ -14993,9 +15003,9 @@
         "symbol": "STEADY"
       },
       "0x9c553b8a0d87981fdb5a02ae29a4b7acd413c547": {
-        "checks": 1,
+        "checks": 2,
         "first_seen": "2026-11-30T05:48:24Z",
-        "last_check": "2026-11-30T05:48:24Z",
+        "last_check": "2026-11-30T06:08:22Z",
         "symbol": "GOTF"
       },
       "0xb3e8ddfc60b728c4810424a5e451661b6b020e06": {
@@ -15455,7 +15465,7 @@
     "gate_restart": "BL-32",
     "machine_due": "",
     "max_dd_pct": {
-      "baseline": 281.2988080875869,
+      "baseline": 281.78971639730196,
       "desk": 9.811123120222184
     },
     "peak": {
