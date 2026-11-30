@@ -3240,3 +3240,15 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-11-30T23:33:17Z,desk,VERIFY,geeg,0xb200000000000000000000ff6ad6f566f93c9432,SKIP,real_depth,goplus=skipped until=2026-12-01T23:33:17Z
 2026-11-30T23:33:17Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-11-30T23:33:17Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=5 checked=5 passed=0 bought=0 held=0 deferred=0 dex_only=5 goplus=0 requests=13 secs=5.3 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=25 labels_done=25 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-11-30T23:38:17Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,
+2026-11-30T23:38:17Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
+2026-11-30T23:38:17Z,desk,VERIFY,American Bitcoin Reserve,0x044d475d6dcd5f263eea139402bfe7972c96827e,WATCH,goplus_not_ready,"first_seen=2026-11-30T21:38:19Z checks=8 pending=honeypot,buy_tax_pct,sell_tax_pct,lp_locked_pct b1=0 s1=0 b24=22 s24=3 liq=138101 dex=uniswap:v4 qliq=138048 pair_age=123 token_age=123"
+2026-11-30T23:38:17Z,desk,VERIFY,WBR,0x44605615dea512c1d6b41a884eb0adaf89a11a9a,WATCH,goplus_not_ready,first_seen=2026-11-30T22:23:20Z checks=5 pending=honeypot b1=24 s1=12 b24=36 s24=15 liq=40789 dex=uniswap:v4 qliq=12232 pair_age=78 token_age=78
+2026-11-30T23:38:17Z,desk,VERIFY,USPR,0x69f3cd85acc6a3fd8d55ea37fa8a0e303fb4da41,WATCH,goplus_not_ready,first_seen=2026-11-30T22:28:20Z checks=5 pending=honeypot b1=23 s1=12 b24=35 s24=15 liq=41306 dex=uniswap:v4 qliq=12491 pair_age=77 token_age=77
+2026-11-30T23:38:17Z,desk,VERIFY,USOI,0xcb5ef76a7038621d7b408bbc6e9ca2e87ef96616,WATCH,goplus_not_ready,first_seen=2026-11-30T22:28:20Z checks=5 pending=honeypot b1=26 s1=13 b24=36 s24=15 liq=110680 dex=uniswap:v4 qliq=47571 pair_age=75 token_age=75
+2026-11-30T23:38:17Z,desk,VERIFY,ABR,0x1f9696377e1235afb2f15719194d3609f7080b45,WATCH,goplus_not_ready,"first_seen=2026-11-30T23:18:27Z checks=2 pending=honeypot,buy_tax_pct,sell_tax_pct,top10_pct,lp_locked_pct b1=25 s1=0 b24=25 s24=0 liq=57413 dex=uniswap:v2 qliq=28705 pair_age=24 token_age=24"
+2026-11-30T23:38:17Z,desk,VERIFY,USOE,0xb200000000000000000000e74a7f291a75e8b882,SKIP,real_depth,goplus=skipped until=2026-12-01T23:38:17Z
+2026-11-30T23:38:17Z,desk,VERIFY,GOAF,0xb20000000000000000000054b836f8c42e6d39e2,SKIP,real_depth,goplus=skipped until=2026-12-01T23:38:17Z
+2026-11-30T23:38:17Z,desk,VERIFY,SPACE,0x7f62da9b8d8202ce2940db2e299f2ec8b6defee1,SKIP,real_depth,goplus=skipped until=2026-12-01T23:38:17Z
+2026-11-30T23:38:17Z,baseline,EXECUTE,WBR,0x44605615dea512c1d6b41a884eb0adaf89a11a9a,SKIP,loss_halt,"seed=202611302338 eligible=3 pick=0 pool=446056,69f3cd,cb5ef7 desk=WATCH launchpad=other"
+2026-11-30T23:38:17Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=5 new=3 checked=8 passed=0 bought=0 held=0 deferred=0 dex_only=3 goplus=5 requests=21 secs=12.3 bl_positions=2 bl_due=1 bl_eligible=3 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=7 labels_done=7 labels_calls=1 live=ok alerts=none alerts_sent=0
