@@ -3153,3 +3153,17 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-11-30T22:58:18Z,desk,VERIFY,GOTF,0xb20000000000000000000007ec8910ab8b89d509,SKIP,real_depth,goplus=skipped until=2026-12-01T22:58:18Z
 2026-11-30T22:58:18Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-11-30T22:58:18Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=3 checked=3 passed=0 bought=0 held=0 deferred=0 dex_only=3 goplus=0 requests=11 secs=5.0 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=1 labels_done=1 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-11-30T23:03:19Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,
+2026-11-30T23:03:19Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
+2026-11-30T23:03:19Z,desk,VERIFY,American Bitcoin Reserve,0x044d475d6dcd5f263eea139402bfe7972c96827e,WATCH,goplus_not_ready,"first_seen=2026-11-30T21:38:19Z checks=6 pending=honeypot,buy_tax_pct,sell_tax_pct,top10_pct,lp_locked_pct b1=9 s1=2 b24=22 s24=3 liq=138101 dex=uniswap:v4 qliq=138048 pair_age=88 token_age=88"
+2026-11-30T23:03:19Z,desk,VERIFY,American Bitcoin Reserve,0x202ea34cd7ca1ba6fe15bd278378a77b5a3c0e3c,SKIP,real_depth,first_seen=2026-11-30T22:23:20Z checks=3 goplus=skipped until=2026-12-01T23:03:19Z
+2026-11-30T23:03:19Z,desk,VERIFY,AB R,0x33b7e194575f71f67a2e89e0e49ca260aed35e11,SKIP,real_depth,first_seen=2026-11-30T22:23:20Z checks=3 goplus=skipped until=2026-12-01T23:03:19Z
+2026-11-30T23:03:19Z,desk,VERIFY,WBR,0x44605615dea512c1d6b41a884eb0adaf89a11a9a,WATCH,goplus_not_ready,first_seen=2026-11-30T22:23:20Z checks=3 pending=honeypot b1=22 s1=8 b24=22 s24=8 liq=40533 dex=uniswap:v4 qliq=12142 pair_age=43 token_age=43
+2026-11-30T23:03:19Z,desk,VERIFY,USPR,0x69f3cd85acc6a3fd8d55ea37fa8a0e303fb4da41,WATCH,goplus_not_ready,first_seen=2026-11-30T22:28:20Z checks=3 pending=honeypot b1=21 s1=8 b24=21 s24=8 liq=41046 dex=uniswap:v4 qliq=12406 pair_age=42 token_age=42
+2026-11-30T23:03:19Z,desk,VERIFY,USOI,0xcb5ef76a7038621d7b408bbc6e9ca2e87ef96616,WATCH,goplus_not_ready,first_seen=2026-11-30T22:28:20Z checks=3 pending=honeypot b1=20 s1=8 b24=20 s24=8 liq=110015 dex=uniswap:v4 qliq=47294 pair_age=40 token_age=40
+2026-11-30T23:03:19Z,desk,VERIFY,Echo,0xb200000000000000000000536b81d37d2ebac759,SKIP,real_depth,goplus=skipped until=2026-12-01T23:03:19Z
+2026-11-30T23:03:19Z,desk,VERIFY,MEOW,0x848cfd6538a773f5ed541f624530fe2452f4a871,SKIP,real_depth,goplus=skipped until=2026-12-01T23:03:19Z
+2026-11-30T23:03:19Z,desk,VERIFY,SOXXB,0x1e036e57040badb143f5397e3a021f824f97bca9,SKIP,real_depth,goplus=skipped until=2026-12-01T23:03:19Z
+2026-11-30T23:03:19Z,desk,VERIFY,USPR,0xb200000000000000000000ad421284b4c5f8f37b,SKIP,real_depth,goplus=skipped until=2026-12-01T23:03:19Z
+2026-11-30T23:03:19Z,baseline,EXECUTE,USOI,0xcb5ef76a7038621d7b408bbc6e9ca2e87ef96616,SKIP,loss_halt,"seed=202611302303 eligible=4 pick=3 pool=044d47,446056,69f3cd,cb5ef7 desk=WATCH launchpad=other"
+2026-11-30T23:03:19Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=6 new=4 checked=10 passed=0 bought=0 held=0 deferred=0 dex_only=6 goplus=4 requests=22 secs=10.1 bl_positions=2 bl_due=1 bl_eligible=4 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=11 labels_done=11 labels_calls=1 live=ok alerts=none alerts_sent=0
