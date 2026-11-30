@@ -3,7 +3,9 @@
     "cash": 40.00000117082975,
     "cooldown": {
       "a:0x11ff1a873f52f0912bf70d927cbbd95944559f52": "2026-12-01T00:33:16Z",
-      "s:ABR": "2026-12-01T00:33:16Z"
+      "a:0x27ae86d4225004b919a542e60642c2b335718394": "2026-12-01T01:28:21Z",
+      "s:ABR": "2026-12-01T00:33:16Z",
+      "s:BASECAT": "2026-12-01T01:28:21Z"
     },
     "day": "2026-11-30",
     "day_start_value": 60.89866227466578,
@@ -30,24 +32,6 @@
         "qty": 22491.761282341395,
         "symbol": "MARSBASE"
       },
-      "0x27ae86d4225004b919a542e60642c2b335718394": {
-        "cost_usd": 5.0,
-        "entry_fill": 1.2123869894948914e-05,
-        "entry_intended": 1.177e-05,
-        "entry_liq_usd": 152946.71,
-        "entry_qliq": 76439,
-        "entry_ts": "2026-11-30T01:13:17Z",
-        "ladder_done": [],
-        "last_liq_usd": 161966.37,
-        "last_price": 1.316e-05,
-        "last_qliq": 80975,
-        "launchpad": "other",
-        "orig_qty": 412409.57246523374,
-        "pair": "0x398715f58ea5a023b0f786350dc97a9b306669f4",
-        "peak_price": 1.316e-05,
-        "qty": 412409.57246523374,
-        "symbol": "Basecat"
-      },
       "0xa97d8577fef865b9717b7bc4102df9a24c940080": {
         "cost_usd": 5.0,
         "entry_fill": 5.6482339952106666e-05,
@@ -69,7 +53,7 @@
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 2
+    "ticks_since_buy": 3
   },
   "desk": {
     "cash": 50.0,
@@ -3931,7 +3915,9 @@
         "symbol": "United Stat\u200aes Oi\u200al Ind\u200aex"
       },
       "0x33b37f43f7e6774d7e532a5891016d758fcbe311": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 9.764e-05,
         "first_seen": "2026-11-30T00:28:16Z",
         "sight_pair": "0xac9ae0d5a95dc2a49bea92528cae01878ee4da765e7f25f66302d487400557c5",
@@ -5821,7 +5807,8 @@
       },
       "0x9f4c76f421f47b3c234f841f477897f1d895177d": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.05834,
         "first_seen": "2026-11-29T19:23:22Z",
@@ -6010,7 +5997,8 @@
       },
       "0xafaa7b7b87c410d1fa7eb3e5e75ed25690225b1d": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 3.062,
         "first_seen": "2026-11-29T19:28:17Z",
@@ -6287,7 +6275,9 @@
         "symbol": "USGOS"
       },
       "0xc0f9bda6febaf9a2a864afaeaf8fca508b103d2d": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.2323,
         "first_seen": "2026-11-30T00:28:16Z",
         "sight_pair": "0xa6fb00f66796b06dbd780419d9353836b8cb20a5642ee2439bd74e6c7dae5c8e",
@@ -9126,6 +9116,12 @@
         "symbol": "U\u200aS\u200aO\u200aE",
         "until": "2026-11-30T17:58:22Z"
       },
+      "0x27ae86d4225004b919a542e60642c2b335718394": {
+        "at": "2026-11-30T01:28:21Z",
+        "reason": "real_depth",
+        "symbol": "Basecat",
+        "until": "2026-12-01T01:28:21Z"
+      },
       "0x27c214f34bd4f00d8f13e108846ee7f0d412096e": {
         "at": "2026-11-29T06:38:18Z",
         "reason": "real_depth",
@@ -11022,6 +11018,12 @@
         "symbol": "NVDAc",
         "until": "2026-11-30T14:23:16Z"
       },
+      "0x61fd8d4ad84bf7a20e12f00b7e33cb698977dc7d": {
+        "at": "2026-11-30T01:28:21Z",
+        "reason": "real_depth",
+        "symbol": "AGEM",
+        "until": "2026-12-01T01:28:21Z"
+      },
       "0x6213f49a88d1b4d826e537bb1c7caa019ef7a8a5": {
         "at": "2026-11-29T11:48:18Z",
         "reason": "real_depth",
@@ -11603,12 +11605,6 @@
         "reason": "real_depth",
         "symbol": "ANTHROPIC",
         "until": "2026-11-30T15:13:15Z"
-      },
-      "0x83aac91c30556237d681dfbc7d9b0d4aac455da2": {
-        "at": "2026-11-29T01:28:17Z",
-        "reason": "real_depth",
-        "symbol": "LIQUIDBGT",
-        "until": "2026-11-30T01:28:17Z"
       },
       "0x851e58eddd95960bfb85d8fd809ea74ae6b6cdb4": {
         "at": "2026-11-29T23:48:18Z",
@@ -14679,22 +14675,16 @@
         "symbol": "ABR"
       },
       "0x0fd9aa3e26ff6518b1dd347c6fe302046bb2e411": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-11-29T23:53:20Z",
-        "last_check": "2026-11-30T01:13:17Z",
+        "last_check": "2026-11-30T01:28:21Z",
         "symbol": "NOTF"
       },
       "0x11ff1a873f52f0912bf70d927cbbd95944559f52": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-11-29T23:53:20Z",
-        "last_check": "2026-11-30T01:13:17Z",
+        "last_check": "2026-11-30T01:28:21Z",
         "symbol": "ABR"
-      },
-      "0x27ae86d4225004b919a542e60642c2b335718394": {
-        "checks": 2,
-        "first_seen": "2026-11-30T00:58:16Z",
-        "last_check": "2026-11-30T01:13:17Z",
-        "symbol": "Basecat"
       },
       "0xa1127b44c6d788d1d9b8e5ee9a49afd13cec1704": {
         "checks": 2,
@@ -15147,7 +15137,7 @@
     "gate_restart": "BL-32",
     "machine_due": "",
     "max_dd_pct": {
-      "baseline": 264.05553559044483,
+      "baseline": 271.9420817590166,
       "desk": 9.811123120222184
     },
     "peak": {
