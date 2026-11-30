@@ -1425,3 +1425,20 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-11-30T11:33:16Z,desk,VERIFY,QCAT,0xe3a1c16d2f6492adb06b1d253dda2ec3aad37778,SKIP,real_depth,goplus=skipped until=2026-12-01T11:33:16Z
 2026-11-30T11:33:16Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-11-30T11:33:16Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=2 checked=2 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=0 requests=10 secs=2.3 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=2 labels_done=2 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-11-30T11:38:16Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,
+2026-11-30T11:38:16Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,
+2026-11-30T11:38:16Z,desk,VERIFY,NPR,0x5da60cdae40716c15707f0587b53967c8d6e20d9,WATCH,goplus_not_ready,first_seen=2026-11-30T10:18:25Z checks=5 pending=honeypot b1=178 s1=119 b24=267 s24=174 liq=138879 dex=uniswap:v4 qliq=19816 pair_age=88 token_age=88
+2026-11-30T11:38:16Z,desk,VERIFY,ABR,0x360d32e7a8870eaa3cc3aed22fb0311d008d114c,WATCH,goplus_not_ready,"first_seen=2026-11-30T10:58:20Z checks=3 pending=honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct b1=14 s1=1 b24=14 s24=1 liq=3061541201 dex=uniswap:v4 qliq=259924 pair_age=42 token_age=42"
+2026-11-30T11:38:16Z,desk,VERIFY,BOOTR,0xcf4897d392f0dc7fcd6990a818f6dbd8b1aecbaa,SKIP,real_depth,first_seen=2026-11-30T11:03:16Z checks=3 goplus=skipped until=2026-12-01T11:38:16Z
+2026-11-30T11:38:16Z,desk,VERIFY,SAPPHIRE,0xb20000000000000000000062d54c2a6cef9cda86,SKIP,real_depth,goplus=skipped until=2026-12-01T11:38:16Z
+2026-11-30T11:38:16Z,desk,VERIFY,BOBA,0x38b1b433014e1ab58d1c9a87207bc11ff3bcfee1,SKIP,real_depth,goplus=skipped until=2026-12-01T11:38:16Z
+2026-11-30T11:38:16Z,desk,VERIFY,1KTO100M,0x252ff680eeaca899444a6fd052cbef97154d2bd2,SKIP,real_depth,goplus=skipped until=2026-12-01T11:38:16Z
+2026-11-30T11:38:16Z,desk,VERIFY,FBEQon,0xd154265f020c3b3175fe3e3139c2d53473e89f78,SKIP,real_depth,goplus=skipped until=2026-12-01T11:38:16Z
+2026-11-30T11:38:16Z,desk,VERIFY,MONTRA,0xb2000000000000000000004aae29b2f032552fe4,SKIP,real_depth,goplus=skipped until=2026-12-01T11:38:16Z
+2026-11-30T11:38:16Z,desk,VERIFY,XPLA,0x6863f1ce66af4b84cbb8e7d95ac66a20c0922106,SKIP,real_depth,goplus=skipped until=2026-12-01T11:38:16Z
+2026-11-30T11:38:16Z,desk,VERIFY,MYX,0x299be972a79e6f9276138103ad7207f8c0296994,SKIP,real_depth,goplus=skipped until=2026-12-01T11:38:16Z
+2026-11-30T11:38:16Z,desk,VERIFY,EVAA,0x9b37389570b0a6b32634cadc83382a99b650fee1,SKIP,real_depth,goplus=skipped until=2026-12-01T11:38:16Z
+2026-11-30T11:38:16Z,desk,VERIFY,SPCX2H,0x659a1ec2a95d80262c1785740f6ff51f027027ee,WATCH,goplus_not_ready,"first_seen=2026-11-30T11:38:16Z checks=1 pending=mint_open,freeze_or_blacklist,honeypot,buy_tax_pct,sell_tax_pct,top10_pct,lp_locked_pct,risk_flags b1=2 s1=1 b24=2 s24=1 liq=80625 dex=uniswap:v2 qliq=40312 pair_age=8 token_age=8"
+2026-11-30T11:38:16Z,desk,VERIFY,GROKNAVO,0x97bd79b52e00bced47267f3a2376194953f30aab,WATCH,goplus_not_ready,"first_seen=2026-11-30T11:38:16Z checks=1 pending=mint_open,freeze_or_blacklist,honeypot,buy_tax_pct,sell_tax_pct,top10_pct,lp_locked_pct,risk_flags b1=1 s1=0 b24=1 s24=0 liq=56491 dex=uniswap:v2 qliq=28244 pair_age=9 token_age=9"
+2026-11-30T11:38:16Z,baseline,EXECUTE,NPR,0x5da60cdae40716c15707f0587b53967c8d6e20d9,SKIP,loss_halt,"seed=202611301138 eligible=2 pick=1 pool=360d32,5da60c desk=WATCH launchpad=other"
+2026-11-30T11:38:16Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=3 new=10 checked=13 passed=0 bought=0 held=0 deferred=0 dex_only=9 goplus=4 requests=24 secs=8.6 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=none labels_due=0 labels_done=0 labels_calls=0 live=ok alerts=none alerts_sent=0
