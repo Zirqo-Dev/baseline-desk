@@ -1,6 +1,6 @@
 {
   "baseline": {
-    "cash": 39.71307967517153,
+    "cash": 34.71307967517153,
     "cooldown": {
       "a:0x11ff1a873f52f0912bf70d927cbbd95944559f52": "2026-12-01T00:33:16Z",
       "a:0x27ae86d4225004b919a542e60642c2b335718394": "2026-12-01T01:28:21Z",
@@ -51,11 +51,27 @@
         "peak_price": 7.723e-05,
         "qty": 88523.24468567828,
         "symbol": "Zelleinu"
+      },
+      "0xea32b8367ea73cd730879159730ce260aff65b7f": {
+        "cost_usd": 5.0,
+        "entry_fill": 9.959675493211763e-06,
+        "entry_intended": 9.669e-06,
+        "entry_liq_usd": 159673.96,
+        "entry_qliq": 79844,
+        "entry_ts": "2026-11-30T03:48:17Z",
+        "ladder_done": [],
+        "last_price": 9.669e-06,
+        "launchpad": "other",
+        "orig_qty": 502024.38858654187,
+        "pair": "0xe0fe484cb9723951eb922b43890d092bf379bdd5",
+        "peak_price": 9.669e-06,
+        "qty": 502024.38858654187,
+        "symbol": "BIDEN"
       }
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 11
+    "ticks_since_buy": 0
   },
   "desk": {
     "cash": 50.0,
@@ -5448,7 +5464,9 @@
         "symbol": "REBOOT"
       },
       "0x78f031c3a65254bdc3247eade8ee136abb65a50f": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 9.816e-05,
         "first_seen": "2026-11-30T02:48:17Z",
         "sight_pair": "0xe41eea952e3497d6046aec6589871f932a79e0e6e3ea9b9c40a92563deb04743",
@@ -7365,6 +7383,12 @@
         "reason": "real_depth",
         "symbol": "XCHAT",
         "until": "2026-11-30T19:53:20Z"
+      },
+      "0x0614106eabbd961f774392ed62c915e5dd630c78": {
+        "at": "2026-11-30T03:48:17Z",
+        "reason": "goplus_timeout",
+        "symbol": "ABR",
+        "until": "2026-12-01T03:48:17Z"
       },
       "0x06206946b2cf4c1d4d8bc49acc92df02d074a8a9": {
         "at": "2026-11-30T01:08:18Z",
@@ -10036,6 +10060,12 @@
         "symbol": "American Bitcoin Reserve",
         "until": "2026-11-30T21:13:17Z"
       },
+      "0x3922cb49443c719252e47ea7a06f8b660042d010": {
+        "at": "2026-11-30T03:48:17Z",
+        "reason": "real_depth",
+        "symbol": "XCHAT",
+        "until": "2026-12-01T03:48:17Z"
+      },
       "0x394572f175505493ac8cfa0573a7407204647d63": {
         "at": "2026-11-29T16:28:17Z",
         "reason": "real_depth",
@@ -10893,6 +10923,12 @@
         "reason": "real_depth",
         "symbol": "ABR",
         "until": "2026-11-30T22:58:23Z"
+      },
+      "0x584ac672ed90f2f8b86d5ef1e217091eda60dac1": {
+        "at": "2026-11-30T03:48:17Z",
+        "reason": "real_depth",
+        "symbol": "ANTon",
+        "until": "2026-12-01T03:48:17Z"
       },
       "0x585a5c2c52122d725698492a1cd075854da5d882": {
         "at": "2026-11-29T21:58:16Z",
@@ -14832,22 +14868,16 @@
       }
     },
     "watch": {
-      "0x0614106eabbd961f774392ed62c915e5dd630c78": {
-        "checks": 11,
-        "first_seen": "2026-11-30T00:38:16Z",
-        "last_check": "2026-11-30T03:28:18Z",
-        "symbol": "ABR"
-      },
       "0x0f28533666f3f8cd79b5df900f52cfed0ad0c258": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-11-30T02:58:17Z",
-        "last_check": "2026-11-30T03:33:17Z",
+        "last_check": "2026-11-30T03:48:17Z",
         "symbol": "ABR"
       },
       "0x2711ac63eba4f4e23cc1b4b6f683e8a09cd30585": {
-        "checks": 5,
+        "checks": 6,
         "first_seen": "2026-11-30T02:18:17Z",
-        "last_check": "2026-11-30T03:28:18Z",
+        "last_check": "2026-11-30T03:48:17Z",
         "symbol": "ABR"
       },
       "0x291edb65f6473e7d07ab21bebea914fd007a627a": {
@@ -14863,15 +14893,15 @@
         "symbol": "Paper"
       },
       "0xcee7cebdeee907ace2e3e432e7e1ebd4363079b2": {
-        "checks": 1,
+        "checks": 2,
         "first_seen": "2026-11-30T03:28:18Z",
-        "last_check": "2026-11-30T03:28:18Z",
+        "last_check": "2026-11-30T03:48:17Z",
         "symbol": "USBR"
       },
       "0xea32b8367ea73cd730879159730ce260aff65b7f": {
-        "checks": 1,
+        "checks": 2,
         "first_seen": "2026-11-30T03:28:18Z",
-        "last_check": "2026-11-30T03:28:18Z",
+        "last_check": "2026-11-30T03:48:17Z",
         "symbol": "BIDEN"
       }
     }
@@ -15319,7 +15349,7 @@
     "gate_restart": "BL-32",
     "machine_due": "",
     "max_dd_pct": {
-      "baseline": 272.43037307741315,
+      "baseline": 272.911565670873,
       "desk": 9.811123120222184
     },
     "peak": {
