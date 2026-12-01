@@ -1,10 +1,10 @@
 {
   "baseline": {
-    "cash": 17.33845571174549,
+    "cash": 22.043296896690435,
     "cooldown": {
       "a:0x22aff1ba8bb35ff5acb588f5ddd03365fada7b90": "2026-12-01T08:43:15Z",
-      "a:0x291edb65f6473e7d07ab21bebea914fd007a627a": "2026-12-01T05:38:21Z",
       "a:0x4189c323ff58a680a66a3e9467bd47ca4a2aa8f1": "2026-12-02T03:08:22Z",
+      "a:0x4fe579beb004e8d44ad7b4290e3a5fcb84d4622d": "2026-12-02T06:28:19Z",
       "a:0x90ee8ca946979e7aef8aa6a32058f63f71cc156e": "2026-12-01T07:58:18Z",
       "a:0x9c553b8a0d87981fdb5a02ae29a4b7acd413c547": "2026-12-01T06:58:18Z",
       "a:0xcb5ef76a7038621d7b408bbc6e9ca2e87ef96616": "2026-12-02T01:08:18Z",
@@ -16,8 +16,8 @@
       "s:GOTF": "2026-12-01T06:58:18Z",
       "s:STEADY": "2026-12-01T07:58:18Z",
       "s:TRUMP": "2026-12-02T04:28:17Z",
-      "s:USBR": "2026-12-01T05:38:21Z",
-      "s:USOI": "2026-12-02T01:08:18Z"
+      "s:USOI": "2026-12-02T01:08:18Z",
+      "s:WRB": "2026-12-02T06:28:19Z"
     },
     "day": "2026-12-01",
     "day_start_value": 39.02159259665897,
@@ -44,24 +44,6 @@
         "qty": 22491.761282341395,
         "symbol": "MARSBASE"
       },
-      "0x4fe579beb004e8d44ad7b4290e3a5fcb84d4622d": {
-        "cost_usd": 5.0,
-        "entry_fill": 1.2344434459573039e-06,
-        "entry_intended": 1.198e-06,
-        "entry_liq_usd": 110274.11,
-        "entry_qliq": 11898,
-        "entry_ts": "2026-12-01T05:43:17Z",
-        "ladder_done": [],
-        "last_liq_usd": 110204.16,
-        "last_price": 1.198e-06,
-        "last_qliq": 11907,
-        "launchpad": "other",
-        "orig_qty": 4050408.3166989707,
-        "pair": "0x643cabbac98b0a0b5f3bcfc4bc112c77a1b0b2c850f8bd6e7fa9b91d6a431765",
-        "peak_price": 1.201e-06,
-        "qty": 4050408.3166989707,
-        "symbol": "WRB"
-      },
       "0xa97d8577fef865b9717b7bc4102df9a24c940080": {
         "cost_usd": 5.0,
         "entry_fill": 5.6482339952106666e-05,
@@ -83,7 +65,7 @@
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 8
+    "ticks_since_buy": 9
   },
   "desk": {
     "cash": 50.0,
@@ -594,17 +576,6 @@
         "sight_qliq": 2042,
         "symbol": "Global Oil Trust Fund"
       },
-      "0x067391993f83174f98c4c88124aa909581556129": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.02526,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0x35fc07f70859f1526203f62947b6b41f25db00c2ad8842b2127bfddc3e1290e9",
-        "sight_qliq": 169,
-        "symbol": "U\u200aS\u200aO\u200aE"
-      },
       "0x068b6b41140af80b71d998a850a185de7fd1984e": {
         "done": [
           1,
@@ -647,6 +618,14 @@
         "sight_pair": "0xd2824c64428110f764fda8bc3f862b686a18657fd12c7b42119e6c3f0eb6b82c",
         "sight_qliq": 1409,
         "symbol": "ABR"
+      },
+      "0x06f85e2d97d8c42d516181c127f60be3899d3813": {
+        "done": [],
+        "first_price": 0.0009977,
+        "first_seen": "2026-12-01T06:28:19Z",
+        "sight_pair": "0x311ac8a821db09758745fe1acb7d3fe3646f9a31b7bf1f7037768bc012e69095",
+        "sight_qliq": 510,
+        "symbol": "Antropic"
       },
       "0x06f9cfab5ae653a38552b3658104b65143c78292": {
         "done": [
@@ -1573,17 +1552,6 @@
         "sight_qliq": 1995,
         "symbol": "United Bitcoin Reserve"
       },
-      "0x112a3020998afc7a6368d63dd1f3bf47499154d5": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.08386,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0x7f821bc7fcb712772b6b5cce93c9688258d71847df4b538e3341ace4d5896381",
-        "sight_qliq": 2008,
-        "symbol": "United Bitcoin Reserve"
-      },
       "0x11363d6b15f863315ebc4fca1e154e0752a88542": {
         "done": [
           1,
@@ -1916,17 +1884,6 @@
         "sight_qliq": 167,
         "symbol": "USAR"
       },
-      "0x13cc1ab8d9547aae91f0365dfa5c7caf8ff3a0ac": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 2.039,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0xb6ab582c5ade12c6bddbd44353259a173a4a2e81c54f1456cef35d4fba479ce5",
-        "sight_qliq": 261360,
-        "symbol": "ABR"
-      },
       "0x13f4d4885f2661794ec39cc67ef7cf3b3be8a406": {
         "done": [
           1,
@@ -1959,17 +1916,6 @@
         "sight_pair": "0xa4958d24b60f8170ff1e59c06f306bd540d71f415b054113ed18ff79c2840668",
         "sight_qliq": 259017,
         "symbol": "ABR"
-      },
-      "0x146e831082c2d15999ac10d2d183c20f6dfc5114": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.001001,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0xe424efde7978711bc343f019e08628e807882073ab36291ca791b6a1c3803ba9",
-        "sight_qliq": 16869,
-        "symbol": "Antropic"
       },
       "0x14767507863a106150bbc69ad14ec7dd3421a7a4": {
         "done": [
@@ -2881,17 +2827,6 @@
         "sight_qliq": 165,
         "symbol": "UDO\u200aF"
       },
-      "0x1e88e723c3dfb6d7781ed0ac3f6816cdc8177f5e": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.08702,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0x1c109472ea84850fce6c1b43977cc24ce2ae4955914f4adffe1b5ea1f5ed1caa",
-        "sight_qliq": 1776,
-        "symbol": "American Bitcoin Reserve"
-      },
       "0x1e8b26120b1c9cc0d7d96193c4c66705d274a0f4": {
         "done": [
           1,
@@ -3104,17 +3039,6 @@
         "first_seen": "2026-11-30T08:43:15Z",
         "sight_pair": "0x9cdd2992c117eb19a15fbd5001364c606d5c2103ebe532f194a242a00cc38ecb",
         "sight_qliq": 667,
-        "symbol": "ATX PROJECT"
-      },
-      "0x205e2e5cda7efbbfa98e3dd56cc699022342c3b4": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.04887,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0x09570c78e82dcf94fb56e00df0cec66e64bfc1b4ee302aa27b4db0eba37b29f1",
-        "sight_qliq": 670,
         "symbol": "ATX PROJECT"
       },
       "0x20970b61ebed8f461c735ae0dd5f8e5b0551bb9d": {
@@ -3529,17 +3453,6 @@
         "sight_qliq": 163,
         "symbol": "UDO\u200aF"
       },
-      "0x24584f226d34b25f373daa2982f58301948c3a17": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.07619,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0xfb0b0f69e77da7d399a096a22f27a6ce34f82b89ba27d7bb6b2655ad300645f1",
-        "sight_qliq": 4113,
-        "symbol": "United States Oil Dividend"
-      },
       "0x2458a58e05efc545b8dbbf35e3cabc7c6c6b203c": {
         "done": [
           1
@@ -3698,17 +3611,6 @@
         "sight_pair": "0x255e5c52e152e2b73810e305140f623c6ae009e8dbbfad33afc5c6b8ce5fa42c",
         "sight_qliq": 330,
         "symbol": "United Global Oil Supply"
-      },
-      "0x25ef3ea13625f3bad040d21913e759b03a8edec5": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.0886,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0x3dcb5c803af7f5375165c7a4f0e2bf8c76cae4cb720e5c28285c0cce5adafb04",
-        "sight_qliq": 520,
-        "symbol": "United Stat\u200aes Oi\u200al Ind\u200aex"
       },
       "0x2643a0aee123b1255ad60c93e99f66fa30d64b8d": {
         "done": [],
@@ -4099,17 +4001,6 @@
         "sight_qliq": 1444,
         "symbol": "United States Oil Fund"
       },
-      "0x2ac08bfd77082c7b2f3b4352d4d9648e49d0a10f": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.07945,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0x46f5495467fbcab9f41a38a92330eb5c4411fb53f7c8252b0b35f9bdc76aae1e",
-        "sight_qliq": 837,
-        "symbol": "United Oil Dividend Fund"
-      },
       "0x2ad11c675d62e03f79167c83fe5efdb5a07ffb8c": {
         "done": [
           1
@@ -4453,17 +4344,6 @@
         "sight_pair": "0xb0aee6175767c9a4745ad9c3f6f7fe9f2f655e5e7bf622b0071b73d759e1675f",
         "sight_qliq": 163,
         "symbol": "UFDO"
-      },
-      "0x2d76d66fb16eb0da88d40f3c9ce00bdfa24d8cb1": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.08386,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0x04cfd48fd12a79577b5028c6b4be9a0a1871c9d9cf202075b216aede87023852",
-        "sight_qliq": 2340,
-        "symbol": "United Global Oil Supply"
       },
       "0x2dcc065db62dd5e41bc9c3650e1923036ac2cae2": {
         "done": [
@@ -4828,17 +4708,6 @@
         "sight_qliq": 166,
         "symbol": "USOR OIL"
       },
-      "0x30ed1179431d18c1dba3d583af00e1eda8fc6a55": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.001393,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0xee13905ec7dd79d802fda1dbcac39746dccfb433e065231198926403ddf60203",
-        "sight_qliq": 169,
-        "symbol": "Nation\u200aal Oi\u200al Tru\u200as\u200at Fu\u200an\u200ad"
-      },
       "0x31145cc2739d3117df869bd4ec8475eddf673541": {
         "done": [
           1,
@@ -4945,17 +4814,6 @@
         "sight_qliq": 24873,
         "symbol": "United Oil Dividend Fund"
       },
-      "0x326975ea212b53280f0d4fcf875f8c7bac52a485": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.07573,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0x3df6c5b2d006af168b7a3ee1b7345cabe8c2715f4286a382523c0c257db7dcb0",
-        "sight_qliq": 1423,
-        "symbol": "United States Oil Fund"
-      },
       "0x32761bb88c2cf5c9480760f7446c6fe41b5184d0": {
         "done": [
           1,
@@ -4966,17 +4824,6 @@
         "sight_pair": "0x0e39834ffa4dc9ca29c0a04f10e3ff1808f67d240de00f257d42c41ff08c3bed",
         "sight_qliq": 166,
         "symbol": "AO\u200aDT"
-      },
-      "0x329405e0f53aaeb8974267eceeded74563a35c32": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.0004174,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0x878e8e2af6f8062335262b095747def670f1d6f62b4be81ba6575588bd197658",
-        "sight_qliq": 1442,
-        "symbol": "ABR"
       },
       "0x32c176f5638c22085146e749e3081390fcdb97a5": {
         "done": [
@@ -5176,6 +5023,14 @@
         "sight_pair": "0xe5c8dc4ec4389dc15d7afa1bb41876e60a4e3d3991bc280d1451a24da861e8eb",
         "sight_qliq": 269,
         "symbol": "American Bitcoin Reserve"
+      },
+      "0x345914f2d0bbbbf7d8118bc6e53225d02a425753": {
+        "done": [],
+        "first_price": 0.0028,
+        "first_seen": "2026-12-01T06:28:19Z",
+        "sight_pair": "0xee6a0380ae2b13e7acacf114d3daeacaa64d466d64ca6591c33a7dbd89f42368",
+        "sight_qliq": 681,
+        "symbol": "SOS\u200aF"
       },
       "0x34ff80809a371468cbf58d35f853a5565d84bfbf": {
         "done": [
@@ -5632,17 +5487,6 @@
         "sight_qliq": 165,
         "symbol": "LU\u200aN\u200aC"
       },
-      "0x39aab9ff78f93b092eedef9db52907b28774fff8": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.001198,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0x8aad2acc9b63b9664e54abe3a4e9059e40887a715d2a4ecd7973e391cb61645f",
-        "sight_qliq": 669,
-        "symbol": "USIO"
-      },
       "0x39ad879f8fcd681f1f0bc53a065e04ab480aff37": {
         "done": [
           1
@@ -5760,17 +5604,6 @@
         "sight_pair": "0x0f824774ffd4425abd94eac6becb8d5b2a67d9b5189387bb99e1ba5402b5bad2",
         "sight_qliq": 510,
         "symbol": "Antropic"
-      },
-      "0x3b1ee3296f6602a49b93255e32116e523f29f479": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.08958,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0x44590bc0b641b666408184fc8c5226961a4185ec305d30916e8cc2113753bba8",
-        "sight_qliq": 336,
-        "symbol": "Global Oil Trust Fund"
       },
       "0x3b2fb7ad88d453ccba0d3eda44d22c7474c85513": {
         "done": [
@@ -5923,17 +5756,6 @@
         "sight_pair": "0x1fe69bae03f0dbc1698c9f1c3a3caf31729089c835830ecf647e97cb63a0ac80",
         "sight_qliq": 329,
         "symbol": "VTC6\u26a1\ufe0f"
-      },
-      "0x3be2ed422de584ac8c199427848cd86ee53b39d0": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.00281,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0xa2d70522819abe6b248c533ee31d1eab5f4923340e36fd665253985b3a34ee2e",
-        "sight_qliq": 169,
-        "symbol": "SOS\u200aF"
       },
       "0x3c026b5af0e5213653356ec6fa26c3bd55347a2e": {
         "done": [
@@ -6132,6 +5954,14 @@
         "sight_qliq": 168,
         "symbol": "SOS\u200aF"
       },
+      "0x3db74347b6ce219924dae31992b209b597af90cf": {
+        "done": [],
+        "first_price": 0.04782,
+        "first_seen": "2026-12-01T06:28:19Z",
+        "sight_pair": "0x942f014199280ce942dc7e069e3139759ee49e7bc5a1842ee74082b452de8ea1",
+        "sight_qliq": 342,
+        "symbol": "VTC6\u26a1\ufe0f"
+      },
       "0x3dd3825cca3c51612bffd5c327f33e710824c7e0": {
         "done": [
           1,
@@ -6166,7 +5996,8 @@
       },
       "0x3e66d981fa6fb444f3b492c1c61c1c197cf0dcd5": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.08653,
         "first_seen": "2026-12-01T00:23:23Z",
@@ -6608,7 +6439,9 @@
         "symbol": "ABR"
       },
       "0x4fe579beb004e8d44ad7b4290e3a5fcb84d4622d": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 1.199e-06,
         "first_seen": "2026-12-01T05:23:21Z",
         "sight_pair": "0x643cabbac98b0a0b5f3bcfc4bc112c77a1b0b2c850f8bd6e7fa9b91d6a431765",
@@ -6616,7 +6449,9 @@
         "symbol": "WRB"
       },
       "0x506cfb1b3e70a8d408aa7066ac6f5e83cfbce226": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 9.181e-06,
         "first_seen": "2026-12-01T05:23:21Z",
         "sight_pair": "0xf31085f10afe25dbc3d6c3bb6d05b5b993773611",
@@ -6688,17 +6523,6 @@
         "sight_pair": "0xf92082a1f5bc7bb61a262f81c89a54b0adfb2300ddeccedc650e2ce45c3fff32",
         "sight_qliq": 14,
         "symbol": "UOIS"
-      },
-      "0x5720e3abb4a4426ab166969828e20c3afbea888c": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.1396,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0xd68e47d60dbda0a1b27ce8f38a846cf1d7461243375a33cc04871aa641cc6f76",
-        "sight_qliq": 16650,
-        "symbol": "NOTF"
       },
       "0x574cff278ed61484f9592ac32e76d1d2bfe9fff9": {
         "done": [
@@ -7042,7 +6866,8 @@
       },
       "0x77d209f19339ec93e52cad11b25ea09ece69fd1a": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 2.688e-06,
         "first_seen": "2026-12-01T00:28:18Z",
@@ -8202,17 +8027,6 @@
         "sight_qliq": 25,
         "symbol": "UFSF"
       },
-      "0xe1f36ccb9be1dd1abd92112e6b459c665c7ebf67": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.0002037,
-        "first_seen": "2026-11-30T06:28:16Z",
-        "sight_pair": "0xd33cbbd877d0684a67de0dde039965ee7c18d84efc9aec93166b5726939e746e",
-        "sight_qliq": 29,
-        "symbol": "RBA"
-      },
       "0xe314d4604296c67e9610dec47273b87fcb63880f": {
         "done": [
           1,
@@ -8931,12 +8745,6 @@
         "symbol": "Global Oil Trust Fund",
         "until": "2026-12-02T05:38:19Z"
       },
-      "0x067391993f83174f98c4c88124aa909581556129": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "U\u200aS\u200aO\u200aE",
-        "until": "2026-12-01T06:28:16Z"
-      },
       "0x068b6b41140af80b71d998a850a185de7fd1984e": {
         "at": "2026-11-30T22:18:17Z",
         "reason": "real_depth",
@@ -8966,6 +8774,12 @@
         "reason": "real_depth",
         "symbol": "ABR",
         "until": "2026-12-01T14:28:19Z"
+      },
+      "0x06f85e2d97d8c42d516181c127f60be3899d3813": {
+        "at": "2026-12-01T06:28:19Z",
+        "reason": "real_depth",
+        "symbol": "Antropic",
+        "until": "2026-12-02T06:28:19Z"
       },
       "0x06f9cfab5ae653a38552b3658104b65143c78292": {
         "at": "2026-11-30T11:18:17Z",
@@ -9656,12 +9470,6 @@
         "reason": "real_depth",
         "symbol": "United Bitcoin Reserve",
         "until": "2026-12-01T22:23:20Z"
-      },
-      "0x112a3020998afc7a6368d63dd1f3bf47499154d5": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "United Bitcoin Reserve",
-        "until": "2026-12-01T06:28:16Z"
       },
       "0x11363d6b15f863315ebc4fca1e154e0752a88542": {
         "at": "2026-11-30T17:38:22Z",
@@ -10539,12 +10347,6 @@
         "symbol": "UDO\u200aF",
         "until": "2026-12-01T09:48:16Z"
       },
-      "0x1e88e723c3dfb6d7781ed0ac3f6816cdc8177f5e": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "American Bitcoin Reserve",
-        "until": "2026-12-01T06:28:16Z"
-      },
       "0x1e8b26120b1c9cc0d7d96193c4c66705d274a0f4": {
         "at": "2026-11-30T11:18:17Z",
         "reason": "real_depth",
@@ -10724,12 +10526,6 @@
         "reason": "real_depth",
         "symbol": "ATX PROJECT",
         "until": "2026-12-01T08:43:15Z"
-      },
-      "0x205e2e5cda7efbbfa98e3dd56cc699022342c3b4": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "ATX PROJECT",
-        "until": "2026-12-01T06:28:16Z"
       },
       "0x20970b61ebed8f461c735ae0dd5f8e5b0551bb9d": {
         "at": "2026-11-30T22:18:17Z",
@@ -10983,12 +10779,6 @@
         "symbol": "UDO\u200aF",
         "until": "2026-12-01T14:23:18Z"
       },
-      "0x24584f226d34b25f373daa2982f58301948c3a17": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "United States Oil Dividend",
-        "until": "2026-12-01T06:28:16Z"
-      },
       "0x2458a58e05efc545b8dbbf35e3cabc7c6c6b203c": {
         "at": "2026-12-01T04:48:19Z",
         "reason": "real_depth",
@@ -11102,12 +10892,6 @@
         "reason": "real_depth",
         "symbol": "United Global Oil Supply",
         "until": "2026-12-01T19:43:17Z"
-      },
-      "0x25ef3ea13625f3bad040d21913e759b03a8edec5": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "United Stat\u200aes Oi\u200al Ind\u200aex",
-        "until": "2026-12-01T06:28:16Z"
       },
       "0x263c8be569a3efc785b5c36b96d036541623396d": {
         "at": "2026-11-30T08:28:16Z",
@@ -11367,12 +11151,6 @@
         "symbol": "ANTHROPIC",
         "until": "2026-12-01T22:33:16Z"
       },
-      "0x2ac08bfd77082c7b2f3b4352d4d9648e49d0a10f": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "United Oil Dividend Fund",
-        "until": "2026-12-01T06:28:16Z"
-      },
       "0x2ad11c675d62e03f79167c83fe5efdb5a07ffb8c": {
         "at": "2026-12-01T04:08:19Z",
         "reason": "real_depth",
@@ -11600,12 +11378,6 @@
         "reason": "real_depth",
         "symbol": "UFDO",
         "until": "2026-12-01T19:33:17Z"
-      },
-      "0x2d76d66fb16eb0da88d40f3c9ce00bdfa24d8cb1": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "United Global Oil Supply",
-        "until": "2026-12-01T06:28:16Z"
       },
       "0x2dcc065db62dd5e41bc9c3650e1923036ac2cae2": {
         "at": "2026-11-30T13:13:16Z",
@@ -11841,12 +11613,6 @@
         "symbol": "USOR OIL",
         "until": "2026-12-02T00:43:15Z"
       },
-      "0x30ed1179431d18c1dba3d583af00e1eda8fc6a55": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "Nation\u200aal Oi\u200al Tru\u200as\u200at Fu\u200an\u200ad",
-        "until": "2026-12-01T06:28:16Z"
-      },
       "0x31145cc2739d3117df869bd4ec8475eddf673541": {
         "at": "2026-11-30T22:18:17Z",
         "reason": "real_depth",
@@ -11913,12 +11679,6 @@
         "symbol": "United Oil Dividend Fund",
         "until": "2026-12-01T14:48:18Z"
       },
-      "0x326975ea212b53280f0d4fcf875f8c7bac52a485": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "United States Oil Fund",
-        "until": "2026-12-01T06:28:16Z"
-      },
       "0x32761bb88c2cf5c9480760f7446c6fe41b5184d0": {
         "at": "2026-11-30T13:13:16Z",
         "reason": "real_depth",
@@ -11930,12 +11690,6 @@
         "reason": "real_depth",
         "symbol": "LIQUIDBGT",
         "until": "2026-12-01T11:13:18Z"
-      },
-      "0x329405e0f53aaeb8974267eceeded74563a35c32": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "ABR",
-        "until": "2026-12-01T06:28:16Z"
       },
       "0x32af1e74cf6fd212f35e24ceff9cf4ba72a19fc9": {
         "at": "2026-11-30T16:33:18Z",
@@ -12062,6 +11816,12 @@
         "reason": "real_depth",
         "symbol": "American Bitcoin Reserve",
         "until": "2026-12-01T07:33:15Z"
+      },
+      "0x345914f2d0bbbbf7d8118bc6e53225d02a425753": {
+        "at": "2026-12-01T06:28:19Z",
+        "reason": "real_depth",
+        "symbol": "SOS\u200aF",
+        "until": "2026-12-02T06:28:19Z"
       },
       "0x34a0a54fca306e4ccec5cbb48e51ce31e0e1d975": {
         "at": "2026-12-01T03:48:19Z",
@@ -12369,12 +12129,6 @@
         "symbol": "LU\u200aN\u200aC",
         "until": "2026-12-01T14:23:18Z"
       },
-      "0x39aab9ff78f93b092eedef9db52907b28774fff8": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "USIO",
-        "until": "2026-12-01T06:28:16Z"
-      },
       "0x39ad3531b3742a2065e0dc2c9cfdacdf1af9191f": {
         "at": "2026-11-30T19:18:21Z",
         "reason": "real_depth",
@@ -12452,12 +12206,6 @@
         "reason": "real_depth",
         "symbol": "Antropic",
         "until": "2026-12-02T02:23:17Z"
-      },
-      "0x3b1ee3296f6602a49b93255e32116e523f29f479": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "Global Oil Trust Fund",
-        "until": "2026-12-01T06:28:16Z"
       },
       "0x3b2fb7ad88d453ccba0d3eda44d22c7474c85513": {
         "at": "2026-12-01T02:23:17Z",
@@ -12542,12 +12290,6 @@
         "reason": "real_depth",
         "symbol": "VTC6\u26a1\ufe0f",
         "until": "2026-12-01T21:38:19Z"
-      },
-      "0x3be2ed422de584ac8c199427848cd86ee53b39d0": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "SOS\u200aF",
-        "until": "2026-12-01T06:28:16Z"
       },
       "0x3c026b5af0e5213653356ec6fa26c3bd55347a2e": {
         "at": "2026-11-30T09:48:16Z",
@@ -12674,6 +12416,12 @@
         "reason": "real_depth",
         "symbol": "SOS\u200aF",
         "until": "2026-12-01T10:58:20Z"
+      },
+      "0x3db74347b6ce219924dae31992b209b597af90cf": {
+        "at": "2026-12-01T06:28:19Z",
+        "reason": "real_depth",
+        "symbol": "VTC6\u26a1\ufe0f",
+        "until": "2026-12-02T06:28:19Z"
       },
       "0x3dcc1e342f0b8202fbc30333d500589f033a39f1": {
         "at": "2026-11-30T07:18:17Z",
@@ -13556,6 +13304,12 @@
         "reason": "real_depth",
         "symbol": "BTC AMERICAN RESERVE\ud83c\uddfa\ud83c\uddf8",
         "until": "2026-12-01T07:08:25Z"
+      },
+      "0x66fcec46a88c21028d1e9ae284e585dc60ddf701": {
+        "at": "2026-12-01T06:28:19Z",
+        "reason": "real_depth",
+        "symbol": "USAID",
+        "until": "2026-12-02T06:28:19Z"
       },
       "0x675872640f7f590a70c5c80c2511c5bc4d0a4d89": {
         "at": "2026-11-30T19:13:17Z",
@@ -15393,12 +15147,6 @@
         "symbol": "SWARM",
         "until": "2026-12-01T08:38:18Z"
       },
-      "0xb2000000000000000000003b5f9fe2a02a511b0e": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "WEALLMFERS",
-        "until": "2026-12-01T06:28:16Z"
-      },
       "0xb2000000000000000000003babfb09e68ef1853f": {
         "at": "2026-11-30T16:18:21Z",
         "reason": "real_depth",
@@ -17043,6 +16791,12 @@
         "symbol": "USPR",
         "until": "2026-12-01T16:23:18Z"
       },
+      "0xd6de9db64de13a195c634d4ad252a5b3ccc50b07": {
+        "at": "2026-12-01T06:28:19Z",
+        "reason": "goplus_timeout",
+        "symbol": "TRUMP",
+        "until": "2026-12-02T06:28:19Z"
+      },
       "0xd719708962faadaf62ef433b8aee4b6b3442bb95": {
         "at": "2026-11-30T10:33:16Z",
         "reason": "real_depth",
@@ -17288,12 +17042,6 @@
         "reason": "real_depth",
         "symbol": "UFSF",
         "until": "2026-12-01T08:23:19Z"
-      },
-      "0xe1f36ccb9be1dd1abd92112e6b459c665c7ebf67": {
-        "at": "2026-11-30T06:28:16Z",
-        "reason": "real_depth",
-        "symbol": "RBA",
-        "until": "2026-12-01T06:28:16Z"
       },
       "0xe23556d311889010c4ebd3a9cf5e3e2dcba4f520": {
         "at": "2026-11-30T14:53:16Z",
@@ -17856,9 +17604,9 @@
         "symbol": "United Oil Dividend Fund"
       },
       "0x02f6d5de6d13af966478379e127a04e32418e9da": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2026-12-01T03:43:17Z",
-        "last_check": "2026-12-01T06:13:18Z",
+        "last_check": "2026-12-01T06:28:19Z",
         "symbol": "RIVER"
       },
       "0x0a2ce5027146d3a06ee398757b8d5a79edfb2ac1": {
@@ -17874,9 +17622,9 @@
         "symbol": "MONTRA"
       },
       "0x21add45ea1e4cfd6c1512227c12c226920f23fcb": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-01T05:18:19Z",
-        "last_check": "2026-12-01T06:13:18Z",
+        "last_check": "2026-12-01T06:28:19Z",
         "symbol": "UBR"
       },
       "0x221da9c9f4ab08bd38a38349a8c37e4ea2c633bd": {
@@ -17892,9 +17640,9 @@
         "symbol": "United States Oil Dividend"
       },
       "0x292c30ed9785a5060c087d7d1461e6dbefccde72": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-01T05:38:19Z",
-        "last_check": "2026-12-01T06:13:18Z",
+        "last_check": "2026-12-01T06:28:19Z",
         "symbol": "AB\u200aR"
       },
       "0x338de60aeea46f80b4c95c5a50fa942e95d39e7d": {
@@ -17910,9 +17658,9 @@
         "symbol": "USIO"
       },
       "0x356149599d83344e89f1afeb5990f70c869e8ac8": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-01T05:38:19Z",
-        "last_check": "2026-12-01T06:13:18Z",
+        "last_check": "2026-12-01T06:28:19Z",
         "symbol": "American Bitcoin Reserve"
       },
       "0x36144bde723da5e184756b189fd95aa0695b3851": {
@@ -17922,27 +17670,21 @@
         "symbol": "United Bitcoin Reserve"
       },
       "0x4fe579beb004e8d44ad7b4290e3a5fcb84d4622d": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-01T05:23:21Z",
-        "last_check": "2026-12-01T06:13:18Z",
+        "last_check": "2026-12-01T06:28:19Z",
         "symbol": "WRB"
       },
       "0x893d6a09b0e460f1a232c2f7613c7d8f2f72ab52": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-01T05:58:17Z",
-        "last_check": "2026-12-01T06:13:18Z",
+        "last_check": "2026-12-01T06:28:19Z",
         "symbol": "NVDA"
       },
-      "0xd6de9db64de13a195c634d4ad252a5b3ccc50b07": {
-        "checks": 10,
-        "first_seen": "2026-12-01T03:18:17Z",
-        "last_check": "2026-12-01T06:13:18Z",
-        "symbol": "TRUMP"
-      },
       "0xe0b167d4657667da5688112821d8999738db2af4": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-01T05:58:17Z",
-        "last_check": "2026-12-01T06:13:18Z",
+        "last_check": "2026-12-01T06:28:19Z",
         "symbol": "TRUMP2028"
       },
       "0xfda182608b2b31fa3bf028b154c77f3a3f56279c": {
