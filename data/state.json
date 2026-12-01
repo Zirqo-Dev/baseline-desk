@@ -1,6 +1,6 @@
 {
   "baseline": {
-    "cash": 27.830688951959132,
+    "cash": 22.830688951959132,
     "cooldown": {
       "a:0x22aff1ba8bb35ff5acb588f5ddd03365fada7b90": "2026-12-01T08:43:15Z",
       "a:0x27ae86d4225004b919a542e60642c2b335718394": "2026-12-01T01:28:21Z",
@@ -61,11 +61,27 @@
         "peak_price": 7.723e-05,
         "qty": 88523.24468567828,
         "symbol": "Zelleinu"
+      },
+      "0xce9ec86ab69875317abc271ad012e0f867110fe2": {
+        "cost_usd": 5.0,
+        "entry_fill": 0.1256619196998974,
+        "entry_intended": 0.122,
+        "entry_liq_usd": 864260.27,
+        "entry_qliq": 317758,
+        "entry_ts": "2026-12-01T01:23:25Z",
+        "ladder_done": [],
+        "last_price": 0.122,
+        "launchpad": "other",
+        "orig_qty": 39.789301420357674,
+        "pair": "0x4c4bc836b3e2ed6e82a2ec2367a6c6d133d8af57e34a837332c6703e57186ec5",
+        "peak_price": 0.122,
+        "qty": 39.789301420357674,
+        "symbol": "ABR"
       }
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 12
+    "ticks_since_buy": 0
   },
   "desk": {
     "cash": 50.0,
@@ -5762,7 +5778,9 @@
         "symbol": "United Bitcoin Reserve"
       },
       "0x3e66d981fa6fb444f3b492c1c61c1c197cf0dcd5": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.08653,
         "first_seen": "2026-12-01T00:23:23Z",
         "sight_pair": "0x2ee98f4f39d12e8fb0d9b4078176e4d8d838a49de2b97f005bd0e7da81bc948a",
@@ -8343,7 +8361,9 @@
         "symbol": "TRUMP2028"
       },
       "0xfa7aec3e52212c3fa135d9d72bfa16eee49f57ae": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 7.78e-06,
         "first_seen": "2026-12-01T00:18:26Z",
         "sight_pair": "0x3466cbab3af8c6461ee8d7f9604dc64b1db0cfc2",
@@ -12780,6 +12800,12 @@
         "symbol": "HLFQ",
         "until": "2026-12-01T16:53:17Z"
       },
+      "0x44605615dea512c1d6b41a884eb0adaf89a11a9a": {
+        "at": "2026-12-01T01:23:25Z",
+        "reason": "goplus_timeout",
+        "symbol": "WBR",
+        "until": "2026-12-02T01:23:25Z"
+      },
       "0x45022459e8fab53f5750e90471f4f36348fb48d9": {
         "at": "2026-11-30T05:13:16Z",
         "reason": "real_depth",
@@ -12959,6 +12985,12 @@
         "reason": "real_depth",
         "symbol": "ABR",
         "until": "2026-12-01T21:43:16Z"
+      },
+      "0x528ae60ab8e4f2c79a098416700ed2ab4387c0f2": {
+        "at": "2026-12-01T01:23:25Z",
+        "reason": "real_depth",
+        "symbol": "CHCKD",
+        "until": "2026-12-02T01:23:25Z"
       },
       "0x5354e78b83d3ae8234e7f5a340cd471547b5ca98": {
         "at": "2026-11-30T17:23:19Z",
@@ -13734,6 +13766,12 @@
         "symbol": "BTG",
         "until": "2026-12-01T11:33:16Z"
       },
+      "0x77d209f19339ec93e52cad11b25ea09ece69fd1a": {
+        "at": "2026-12-01T01:23:25Z",
+        "reason": "real_depth",
+        "symbol": "UNSEEN ",
+        "until": "2026-12-02T01:23:25Z"
+      },
       "0x77d5d522c76666faf96ce63a1a32b664fd08b700": {
         "at": "2026-12-01T01:13:20Z",
         "reason": "real_depth",
@@ -13829,6 +13867,12 @@
         "reason": "real_depth",
         "symbol": "GIVE",
         "until": "2026-12-01T05:43:16Z"
+      },
+      "0x7d415e941c068ad0e8a4537b532229a24834a6ab": {
+        "at": "2026-12-01T01:23:25Z",
+        "reason": "real_depth",
+        "symbol": "KOc",
+        "until": "2026-12-02T01:23:25Z"
       },
       "0x7d4accd32d1ee3a71801e67f1e77f6a0f8eeceb3": {
         "at": "2026-11-30T12:28:18Z",
@@ -14909,6 +14953,12 @@
         "reason": "real_depth",
         "symbol": "ABR",
         "until": "2026-12-01T09:33:16Z"
+      },
+      "0xb2000000000000000000000e119500431d1c1e63": {
+        "at": "2026-12-01T01:23:25Z",
+        "reason": "real_depth",
+        "symbol": "NOTHING",
+        "until": "2026-12-02T01:23:25Z"
       },
       "0xb2000000000000000000000e66221eeffba924ba": {
         "at": "2026-11-30T22:43:24Z",
@@ -17262,12 +17312,6 @@
         "symbol": "XCHAT",
         "until": "2026-12-01T19:58:19Z"
       },
-      "0xe8b7e1a392792c0f69640740cc5d137a107e16f0": {
-        "at": "2026-11-30T01:23:20Z",
-        "reason": "real_depth",
-        "symbol": "ANTHROPIC",
-        "until": "2026-12-01T01:23:20Z"
-      },
       "0xe8e64ddff5dff176aeaec9dd5f4c0aa6f74c4815": {
         "at": "2026-11-30T15:43:24Z",
         "reason": "real_depth",
@@ -17447,12 +17491,6 @@
         "reason": "missing:liq_usd",
         "symbol": "DONALPE",
         "until": "2026-12-01T01:43:16Z"
-      },
-      "0xf1446c35ab21f08ebd42a19217d123561b9af771": {
-        "at": "2026-11-30T01:23:20Z",
-        "reason": "real_depth",
-        "symbol": "LAPTOP",
-        "until": "2026-12-01T01:23:20Z"
       },
       "0xf1da5379fd744c3a8cfc67401f376857db5cef0d": {
         "at": "2026-11-30T08:58:17Z",
@@ -17739,9 +17777,9 @@
     },
     "watch": {
       "0x077cc755540f3d077aa79f2bb3c4745266587b97": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-01T00:48:18Z",
-        "last_check": "2026-12-01T01:08:18Z",
+        "last_check": "2026-12-01T01:23:25Z",
         "symbol": "American Bitcoin Reserve"
       },
       "0x096548a83fab2a02f84ca4b0a8afaf8daf83faf9": {
@@ -17756,52 +17794,40 @@
         "last_check": "2026-12-01T01:13:20Z",
         "symbol": "ABR"
       },
-      "0x44605615dea512c1d6b41a884eb0adaf89a11a9a": {
-        "checks": 10,
-        "first_seen": "2026-11-30T22:23:20Z",
-        "last_check": "2026-12-01T01:08:18Z",
-        "symbol": "WBR"
-      },
       "0x69f3cd85acc6a3fd8d55ea37fa8a0e303fb4da41": {
-        "checks": 10,
+        "checks": 11,
         "first_seen": "2026-11-30T22:28:20Z",
-        "last_check": "2026-12-01T01:08:18Z",
+        "last_check": "2026-12-01T01:23:25Z",
         "symbol": "USPR"
       },
       "0x7631af80e4bcd82f92d4243c9d38feabb9c25a9e": {
-        "checks": 10,
+        "checks": 11,
         "first_seen": "2026-11-30T22:33:16Z",
-        "last_check": "2026-12-01T01:08:18Z",
+        "last_check": "2026-12-01T01:23:25Z",
         "symbol": "USOE"
       },
-      "0x77d209f19339ec93e52cad11b25ea09ece69fd1a": {
-        "checks": 3,
-        "first_seen": "2026-12-01T00:28:18Z",
-        "last_check": "2026-12-01T01:08:18Z",
-        "symbol": "UNSEEN "
-      },
       "0xcb5ef76a7038621d7b408bbc6e9ca2e87ef96616": {
-        "checks": 10,
+        "checks": 11,
         "first_seen": "2026-11-30T22:28:20Z",
-        "last_check": "2026-12-01T01:08:18Z",
+        "last_check": "2026-12-01T01:23:25Z",
         "symbol": "USOI"
       },
       "0xce9ec86ab69875317abc271ad012e0f867110fe2": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2026-11-30T22:48:24Z",
-        "last_check": "2026-12-01T01:08:18Z",
+        "last_check": "2026-12-01T01:23:25Z",
         "symbol": "ABR"
       },
       "0xe3f2adf41e1a7c9e434cc4f05a186e0f40e39c05": {
-        "checks": 10,
+        "checks": 11,
         "first_seen": "2026-11-30T22:33:16Z",
-        "last_check": "2026-12-01T01:08:18Z",
+        "last_check": "2026-12-01T01:23:25Z",
         "symbol": "GOTF"
       },
       "0xfa7aec3e52212c3fa135d9d72bfa16eee49f57ae": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-01T00:18:26Z",
-        "last_check": "2026-12-01T01:08:18Z",
+        "last_check": "2026-12-01T01:23:25Z",
         "symbol": "REBOOT"
       }
     }
@@ -18263,7 +18289,7 @@
     "gate_restart": "BL-32",
     "machine_due": "",
     "max_dd_pct": {
-      "baseline": 292.34276717869056,
+      "baseline": 292.81491970126467,
       "desk": 9.811123120222184
     },
     "peak": {
