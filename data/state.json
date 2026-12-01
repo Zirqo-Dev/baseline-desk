@@ -70,7 +70,9 @@
         "entry_qliq": 47401,
         "entry_ts": "2026-12-01T00:18:26Z",
         "ladder_done": [],
-        "last_price": 2.467e-06,
+        "last_liq_usd": 110157.85,
+        "last_price": 2.464e-06,
+        "last_qliq": 47346,
         "launchpad": "other",
         "orig_qty": 1967520.0014969842,
         "pair": "0x008ade27a4e498b660ead5dbdfa7df38243d7c34dd544be63d2b5e5ce873d508",
@@ -81,7 +83,7 @@
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 0
+    "ticks_since_buy": 1
   },
   "desk": {
     "cash": 50.0,
@@ -2806,7 +2808,9 @@
         "symbol": "United Bitcoin Reserve"
       },
       "0x1f9696377e1235afb2f15719194d3609f7080b45": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 2.778e-06,
         "first_seen": "2026-11-30T23:18:27Z",
         "sight_pair": "0xabb2504284ddfa2ec7743224decf2fcd5746ef75",
@@ -5710,6 +5714,14 @@
         "sight_qliq": 1992,
         "symbol": "United Bitcoin Reserve"
       },
+      "0x3e66d981fa6fb444f3b492c1c61c1c197cf0dcd5": {
+        "done": [],
+        "first_price": 0.08653,
+        "first_seen": "2026-12-01T00:23:23Z",
+        "sight_pair": "0x2ee98f4f39d12e8fb0d9b4078176e4d8d838a49de2b97f005bd0e7da81bc948a",
+        "sight_qliq": 267,
+        "symbol": "American Bitcoin Reserve"
+      },
       "0x3e711fa61f64485b4835e98690226648bce6eba8": {
         "done": [
           1
@@ -8229,17 +8241,6 @@
         "sight_pair": "0x78a101e1e642c8924ecce4529a95f7de2621af196f9b28e831de65a672a0ede9",
         "sight_qliq": 0,
         "symbol": "POWER"
-      },
-      "0xf0aaedfecda3ce4ada6cae10a0c912d30eebd63a": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 3.381e-06,
-        "first_seen": "2026-11-30T00:23:17Z",
-        "sight_pair": "0xb3fe60adca566f6ed15dfcc479f9a5277e429a40",
-        "sight_qliq": 25275,
-        "symbol": "UGOS"
       },
       "0xf1da5379fd744c3a8cfc67401f376857db5cef0d": {
         "done": [
@@ -12431,6 +12432,12 @@
         "symbol": "United Bitcoin Reserve",
         "until": "2026-12-01T08:43:15Z"
       },
+      "0x3e66d981fa6fb444f3b492c1c61c1c197cf0dcd5": {
+        "at": "2026-12-01T00:23:23Z",
+        "reason": "real_depth",
+        "symbol": "American Bitcoin Reserve",
+        "until": "2026-12-02T00:23:23Z"
+      },
       "0x3e711fa61f64485b4835e98690226648bce6eba8": {
         "at": "2026-11-30T22:18:17Z",
         "reason": "real_depth",
@@ -14843,12 +14850,6 @@
         "symbol": "DWARF",
         "until": "2026-12-01T11:28:21Z"
       },
-      "0xb101344420f1b3bf1b0402992c65d221d6ae9bb6": {
-        "at": "2026-11-30T00:23:17Z",
-        "reason": "real_depth",
-        "symbol": "ANTHROPIC",
-        "until": "2026-12-01T00:23:17Z"
-      },
       "0xb118fcdaff9e3498942154e295e42f494d55cccc": {
         "at": "2026-11-30T20:03:27Z",
         "reason": "missing:liq_usd",
@@ -15022,6 +15023,12 @@
         "reason": "real_depth",
         "symbol": "Zeppelin",
         "until": "2026-12-01T04:43:15Z"
+      },
+      "0xb2000000000000000000001c1803688957bae8ac": {
+        "at": "2026-12-01T00:23:23Z",
+        "reason": "real_depth",
+        "symbol": "NOTHING",
+        "until": "2026-12-02T00:23:23Z"
       },
       "0xb2000000000000000000001c8558f6ef4e634602": {
         "at": "2026-11-30T01:03:15Z",
@@ -17792,9 +17799,9 @@
         "symbol": "ABR"
       },
       "0xced732a268a61d5f1a012ff385944dcab6626143": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-11-30T23:53:16Z",
-        "last_check": "2026-12-01T00:08:17Z",
+        "last_check": "2026-12-01T00:23:23Z",
         "symbol": "WLTC"
       },
       "0xe3f2adf41e1a7c9e434cc4f05a186e0f40e39c05": {
@@ -18268,7 +18275,7 @@
     "gate_restart": "BL-32",
     "machine_due": "",
     "max_dd_pct": {
-      "baseline": 292.326784430729,
+      "baseline": 292.33637407599184,
       "desk": 9.811123120222184
     },
     "peak": {
