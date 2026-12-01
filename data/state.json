@@ -65,7 +65,7 @@
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 22
+    "ticks_since_buy": 23
   },
   "desk": {
     "cash": 50.0,
@@ -3648,6 +3648,14 @@
         "sight_qliq": 520,
         "symbol": "United Stat\u200aes Oi\u200al Ind\u200aex"
       },
+      "0x2643a0aee123b1255ad60c93e99f66fa30d64b8d": {
+        "done": [],
+        "first_price": 5.768e-06,
+        "first_seen": "2026-12-01T05:33:23Z",
+        "sight_pair": "0xebddad4837fa3afca6cc4d228a00a944de2bcff9",
+        "sight_qliq": 26273,
+        "symbol": "ARB"
+      },
       "0x26492a21bda924e95d6c3bcfa66a23ab26f5bc1d": {
         "done": [
           1,
@@ -5884,6 +5892,14 @@
         "sight_qliq": 169,
         "symbol": "NUCLEAR U.S RESERVE"
       },
+      "0x3cea09d1f11fed04ccd867b7b5ab0dc4d689aa06": {
+        "done": [],
+        "first_price": 0.004786,
+        "first_seen": "2026-12-01T05:33:23Z",
+        "sight_pair": "0xb1bf5d042d25adb280059a9e927c0ffec724a527debb828498b0fcace786fe8d",
+        "sight_qliq": 170,
+        "symbol": "AO\u200aDT"
+      },
       "0x3cf73fc18ccc1a6dccda6b4393f73b5b0680142c": {
         "done": [
           1,
@@ -5905,6 +5921,14 @@
         "sight_pair": "0xa2e074d4c3f922f25fe9f49161bdae3538ac52ecf30eeb1d00230d1f9c8be3f5",
         "sight_qliq": 165,
         "symbol": "AO\u200aDT"
+      },
+      "0x3d34e64f5744c36eb7194048fca3f603b9607e17": {
+        "done": [],
+        "first_price": 0.003903,
+        "first_seen": "2026-12-01T05:33:23Z",
+        "sight_pair": "0xccfd603926a14c08b88afea1e3f98e432a104a666fa271a95629cf79102ef331",
+        "sight_qliq": 511,
+        "symbol": "NAOF"
       },
       "0x3d40794067d16a6eb7a2f40323a39efccd6a6b53": {
         "done": [
@@ -8484,7 +8508,12 @@
     }
   },
   "leads": {
-    "retry": {},
+    "retry": {
+      "0xd6de9db64de13a195c634d4ad252a5b3ccc50b07": {
+        "last": "2026-12-01T05:33:23Z",
+        "tries": 1
+      }
+    },
     "skips": {
       "0x004ee10505c0c0fc0cef1dc15235bc43ebf9798a": {
         "at": "2026-12-01T03:13:17Z",
@@ -9883,6 +9912,12 @@
         "reason": "real_depth",
         "symbol": "LAPTOP",
         "until": "2026-12-01T14:48:18Z"
+      },
+      "0x154867efed911f97911c115df830312b6cc204ee": {
+        "at": "2026-12-01T05:33:23Z",
+        "reason": "goplus_timeout",
+        "symbol": "AB\u200aR",
+        "until": "2026-12-02T05:33:23Z"
       },
       "0x155511ec0ae70896122fc5ee35d34306940572f2": {
         "at": "2026-11-30T18:28:24Z",
@@ -12458,6 +12493,12 @@
         "symbol": "NUCLEAR U.S RESERVE",
         "until": "2026-12-02T03:08:22Z"
       },
+      "0x3cea09d1f11fed04ccd867b7b5ab0dc4d689aa06": {
+        "at": "2026-12-01T05:33:23Z",
+        "reason": "real_depth",
+        "symbol": "AO\u200aDT",
+        "until": "2026-12-02T05:33:23Z"
+      },
       "0x3cf73fc18ccc1a6dccda6b4393f73b5b0680142c": {
         "at": "2026-11-30T07:33:15Z",
         "reason": "real_depth",
@@ -12469,6 +12510,12 @@
         "reason": "real_depth",
         "symbol": "AO\u200aDT",
         "until": "2026-12-01T19:33:17Z"
+      },
+      "0x3d34e64f5744c36eb7194048fca3f603b9607e17": {
+        "at": "2026-12-01T05:33:23Z",
+        "reason": "real_depth",
+        "symbol": "NAOF",
+        "until": "2026-12-02T05:33:23Z"
       },
       "0x3d40794067d16a6eb7a2f40323a39efccd6a6b53": {
         "at": "2026-11-30T20:53:16Z",
@@ -12781,6 +12828,12 @@
         "reason": "real_depth",
         "symbol": "United Global Oil Supply",
         "until": "2026-12-01T21:38:19Z"
+      },
+      "0x4189c323ff58a680a66a3e9467bd47ca4a2aa8f1": {
+        "at": "2026-12-01T05:33:23Z",
+        "reason": "goplus_timeout",
+        "symbol": "American Bitcoin Reserve",
+        "until": "2026-12-02T05:33:23Z"
       },
       "0x41916ac9e9c830551eac79ad21778e19e87b257a": {
         "at": "2026-11-30T06:38:16Z",
@@ -16724,12 +16777,6 @@
         "symbol": "ABR\u20bf'",
         "until": "2026-12-01T17:33:24Z"
       },
-      "0xcc4cf609c48aeee22a004410de57f01bbb78027f": {
-        "at": "2026-11-30T05:33:17Z",
-        "reason": "real_depth",
-        "symbol": "USDP",
-        "until": "2026-12-01T05:33:17Z"
-      },
       "0xcc57d3242c4fd9a141ec9706f2031cbbb277b4a8": {
         "at": "2026-11-30T20:28:27Z",
         "reason": "real_depth",
@@ -16741,6 +16788,12 @@
         "reason": "real_depth",
         "symbol": "1KTO100M",
         "until": "2026-12-01T23:08:18Z"
+      },
+      "0xcd077330f764eb416f183ae7f24e0f470dd9471c": {
+        "at": "2026-12-01T05:33:23Z",
+        "reason": "real_depth",
+        "symbol": "ADBR",
+        "until": "2026-12-02T05:33:23Z"
       },
       "0xcd276c5cc2b6ac3a4d6a5c6bb8fe498d7d3de978": {
         "at": "2026-11-30T07:13:20Z",
@@ -16765,12 +16818,6 @@
         "reason": "real_depth",
         "symbol": "PAD",
         "until": "2026-12-01T16:48:20Z"
-      },
-      "0xce8a20670a78f70fb67e2d0962389de2cd250f17": {
-        "at": "2026-11-30T05:33:17Z",
-        "reason": "real_depth",
-        "symbol": "CHUBBY",
-        "until": "2026-12-01T05:33:17Z"
       },
       "0xce8d47b4c1711887209c9c211c6da84d071d3a08": {
         "at": "2026-11-30T10:33:16Z",
@@ -17783,9 +17830,9 @@
     },
     "watch": {
       "0x02f6d5de6d13af966478379e127a04e32418e9da": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-01T03:43:17Z",
-        "last_check": "2026-12-01T05:18:19Z",
+        "last_check": "2026-12-01T05:33:23Z",
         "symbol": "RIVER"
       },
       "0x0a2ce5027146d3a06ee398757b8d5a79edfb2ac1": {
@@ -17806,23 +17853,17 @@
         "last_check": "2026-12-01T05:28:24Z",
         "symbol": "MONTRA"
       },
-      "0x154867efed911f97911c115df830312b6cc204ee": {
-        "checks": 10,
-        "first_seen": "2026-12-01T02:28:18Z",
-        "last_check": "2026-12-01T05:18:19Z",
-        "symbol": "AB\u200aR"
-      },
       "0x21add45ea1e4cfd6c1512227c12c226920f23fcb": {
-        "checks": 1,
+        "checks": 2,
         "first_seen": "2026-12-01T05:18:19Z",
-        "last_check": "2026-12-01T05:18:19Z",
+        "last_check": "2026-12-01T05:33:23Z",
         "symbol": "UBR"
       },
-      "0x4189c323ff58a680a66a3e9467bd47ca4a2aa8f1": {
-        "checks": 10,
-        "first_seen": "2026-12-01T02:23:17Z",
-        "last_check": "2026-12-01T05:18:19Z",
-        "symbol": "American Bitcoin Reserve"
+      "0x2643a0aee123b1255ad60c93e99f66fa30d64b8d": {
+        "checks": 1,
+        "first_seen": "2026-12-01T05:33:23Z",
+        "last_check": "2026-12-01T05:33:23Z",
+        "symbol": "ARB"
       },
       "0x4fe579beb004e8d44ad7b4290e3a5fcb84d4622d": {
         "checks": 1,
@@ -17835,12 +17876,6 @@
         "first_seen": "2026-12-01T05:23:21Z",
         "last_check": "2026-12-01T05:23:21Z",
         "symbol": "Basecat"
-      },
-      "0xcd077330f764eb416f183ae7f24e0f470dd9471c": {
-        "checks": 2,
-        "first_seen": "2026-12-01T04:58:23Z",
-        "last_check": "2026-12-01T05:18:19Z",
-        "symbol": "ADBR"
       },
       "0xd6de9db64de13a195c634d4ad252a5b3ccc50b07": {
         "checks": 7,
