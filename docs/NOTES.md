@@ -1631,6 +1631,56 @@ Moved from CLAUDE.md section 11 on 2026-10-23 (BL-2 process cleanup). Wording is
   separate small site story after this commit (mock first); the smallest truthful change would point SPEC_URL at
   v3.json and move VERDICT_AFTER_D from 3 to 5 (~Nov 26), with tests/test_bl43.py's pins.
 
+## BL-34 review fixes (2026-12-01)
+- The review (a fresh-context review delivered 2026-12-01 of tools/backtest.py sha256 3ffbd1f1a785, before the one v3
+  holdout run): GO WITH FIXES. Signal timing, the entry fill and the ETH rules match frozen spec v3. One blocking
+  finding (1) and four non-blocking items. The owner's choices A/A/A (2026-11-30, DECISIONS). The tool is now sha256
+  70c1322ff7ab9ce7bbc4f04fab34a270cd9c496843f26f7378dedd29f51f5d3f and needs its own fresh-context review before the run.
+  Frozen spec text unchanged (v1, v2, v3 bytes and sha256 unchanged, tested). No run, no fetch, nothing under core/,
+  data/, site/ or .github/.
+- Finding 1 (blocking): Candles.line() returned the FIRST covering line, so a token sighted again within 7 days read its
+  earlier sighting's line (pool, match, end) at the later decision: the wrong pool or a short end, and the holdout
+  refusal could ask for an unfixable "fetch again".
+- The fix rule (Candles.pick(address, t, sight)): among the lines whose window covers t, the line whose sight_ts equals
+  the decision's own sighting time in unix seconds; when the sighting time is given and no covering line matches, the
+  covering line with the latest start at or before t, counted as sight_fallback; with no sighting time, the latest
+  start. Never an earlier sighting's line when a later covering one exists. sight_of(logs, a, t) = the first_seen of the
+  token's latest +24 h label at or before t (label times only). sight_fallback = per book (the spec's name and "twin"),
+  the trades whose own sighting matched no covering line, 0 when none: printed in the plumbing lines (development and
+  holdout), top-level in the result and, on the holdout run, in summary.json "extra". Never a test or the verdict.
+  The two formats compared are written by one function, core/book.ts() ("%Y-%m-%dT%H:%M:%SZ"): a VERIFY row's ts (read
+  back by tools/candles.py sightings() as the line's sight_ts) and the watchlist first_seen that core/labels.py carries
+  into the +24 h label (tested end to end, equal in unix seconds), so a format mismatch cannot cause silent mass
+  fallbacks.
+- Every caller changed: holdout_data_refusal() (the label's first_seen); base_facts() (sight_of(), kept in the facts as
+  "_sight", not a spec field), entry_facts() and sim_spec_trade() (the same "_sight"), and through them run_decision_spec(),
+  twin_pool() and report_extra(); age_report() (optional logs argument, sight_of()) and pool_age_check() (sight_of());
+  validate_twin() (the buy's own time b["ts"]); the old run_spec() / sim_trade() path (review finding 18) on the
+  latest-start default. tools/bl39.py and tools/liquid.py read their own daily files, not these lines.
+- validate_twin fixed: the committed 2026-11-06 twin-validation result (backtest/results/2026-11-06T212642Z-twin-validation/)
+  was produced with the old first-line rule, may differ for tokens the twin re-bought within 7 days, stays as written and
+  is not re-run under the seals.
+- "assumed paper fill" (the owner's Nov 27 disclosure scope): a last-close fill (no candle started within 5 min of t, entry
+  at the close of the last candle that ended at or before t) is called an "assumed paper fill" in the holdout report
+  ("v2 no_fill line, <book>: N assumed paper fills (last close) v2 would drop", "last-close fill age (assumed paper fill),
+  <book>", one FILL_LABEL line) and in summary.json extra.fill_label, both books. Trades keep fill_how=last_close.
+  Reporting only: on three made-up worlds (planted edge, pure noise, every entry gapped) the old tool (3ffbd1f1a785) and
+  the new one give identical results, extras, pass tests, verdicts and twin draws; only those report lines and the two
+  new extra keys differ.
+- Non-blocking items left as is: (1) safe_time is printed, not clock-enforced; the coverage refusal enforces it to within
+  5 min; (2) spec wording "ended before" vs code "ended at or before" (the code follows the v3.json notes); (3) spec
+  "5 USD / qliq" vs sell impact on the sale's USD value (the code follows the v3.json note "side USD"; effect
+  negligible); (4) a rerun reusing "the candles fetched before that first run" is not enforced (matters only for a
+  rerun).
+- Tests: tests/test_bl34_fixes.py (+8, hand-built files in a temp dir): a re-sighted token (lines 0xpoola and 0xpoolb
+  both covering t) uses its own line in get(), base_facts(), entry_facts(), pool_age_check() and age_report(); the
+  holdout run trades on it and is not refused, while the old rule is refused (an earlier line ending short no longer
+  triggers the refusal when the own line reaches; the own line short is still refused); validate_twin's own-buy line; a
+  single-sighting world identical under the old and new rules; a fallback counted per book and changing nothing else;
+  the formats test; the label in the report and summary.json, nothing else changed, v2 extra still None. Suite 702 on
+  Python 3.13 (694 before). The four backtest test files also pass under a guard that fails any open of a real data/ or
+  backtest/ path other than backtest/specs/ (0 hits).
+
 ## BL-43
 - Display only (the owner's mock approval 2026-11-07 and the Nov 7 answers 1-6, DECISIONS). No mock file in the repo:
   built from the card text and the hard rules; the before/after screenshots are the proof. Code: site/index.html,

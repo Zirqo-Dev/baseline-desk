@@ -32,7 +32,9 @@ pending. Physical time on candles, never swap order. Exits are fixed before entr
 BL-34 spec v3 (decision specs only): "entry_fill": "open_within_5min_else_last_close" = the open of the first candle
 starting less than FILL_WAIT_S after t, else the close of the last candle that ENDED at or before t (entered at t; exits
 from the first candle that starts after t); no candle at or before t = no_fill. ETH prices (EthSeries) older than
-ETH_MAX_AGE_S when needed are missing (None). A holdout run is refused unless every sight day of the holdout decisions
+ETH_MAX_AGE_S when needed are missing (None). A last-close fill is reported as an "assumed paper fill" (FILL_LABEL; trades keep
+fill_how=last_close). Every reader of a candle line uses the decision's own sighting (Candles.pick(): sight_ts match,
+else the covering line with the latest start, counted as sight_fallback; BL-34 review fixes, 2026-12-01). A holdout run is refused unless every sight day of the holdout decisions
 (and of the twin's window before the first one) has a candle file, every candle line they use reaches the decision +
 max hold + FILL_WAIT_S, and the ETH files cover the first holdout day - 24 h to the last holdout day + max hold
 (holdout_data_refusal()); the earliest safe run time = last holdout day end + max hold + SAFE_MARGIN_S (safe_time()).
@@ -191,7 +193,7 @@ def holdout_data_refusal(root, spec, logs, cs, eth, hold):
             if sight_day not in fetched:
                 missing.add(sight_day)
                 continue
-            line = cs.line(a, t)
+            line = cs.line(a, t, d.get("first_seen"))  # the label's own sighting (BL-34 review fix)
             need = min(t + spec["twin"]["window_h"] * 3600, hi) + hold_s + FILL_WAIT_S
             if line is not None and line["end"] < need:
                 short.append((a, _iso(t), _iso(line["end"]), _iso(need)))
@@ -385,8 +387,16 @@ def holds(conds, f):
 
 
 # ---- candles ----
+def _sight_s(v):
+    """A sighting time as unix seconds: an ISO string (a label's first_seen, a line's sight_ts) or a number; None stays."""
+    if v is None or v == "":
+        return None
+    return int(v) if isinstance(v, (int, float)) else _ts(v)
+
+
 class Candles:
-    """Candle lines by address from candle files; get(address, t) = the line whose window covers t, cut at `cutoff`."""
+    """Candle lines by address from candle files; get(address, t, sight) = the decision's own line (pick()), cut at
+    `cutoff`."""
 
     def __init__(self, paths, cutoff=None, match=None):
         self.lines, self.cutoff, self.match = {}, cutoff, set(match or cdl.MATCH)
@@ -396,16 +406,31 @@ class Candles:
             for x in lines:
                 self.lines.setdefault(x["address"], []).append(x)
 
-    def line(self, address, t):
-        """The candle line whose 7-day window covers t (pool identity and match only; reads no candle), or None.
-        Coverage is by the window (start .. start + 7 days), never by how far the candles reach."""
-        for x in self.lines.get(address, []):
-            if x["start"] <= t < x["start"] + cdl.WINDOW_S or x["start"] <= t < x["end"] + cdl.CANDLE_S:
-                return x
-        return None
+    def pick(self, address, t, sight=None):
+        """(line, fallback) for the decision at t (BL-34 review fix, the owner's choice A, 2026-11-30). Covering lines =
+        those whose 7-day window covers t (start .. start + 7 days, or up to the candles' end), never by how far the
+        candles reach. With `sight` (the decision's own sighting time: a label's first_seen, a buy's ts): the covering
+        line whose sight_ts equals it in unix seconds; when none matches, the covering line with the latest start at or
+        before t and fallback = True (counted as sight_fallback). Without `sight`: the covering line with the latest
+        start. Never an earlier sighting's line when a later covering one exists. Pool identity and match only; reads
+        no candle. (None, False) when no line covers t."""
+        cover = [x for x in self.lines.get(address, [])
+                 if x["start"] <= t < x["start"] + cdl.WINDOW_S or x["start"] <= t < x["end"] + cdl.CANDLE_S]
+        if not cover:
+            return None, False
+        latest = max(cover, key=lambda x: x["start"])  # ties: the first such line in file order
+        s = _sight_s(sight)
+        if s is None:
+            return latest, False
+        own = [x for x in cover if _sight_s(x.get("sight_ts")) == s]
+        return (max(own, key=lambda x: x["start"]), False) if own else (latest, True)
 
-    def get(self, address, t):
-        x = self.line(address, t)
+    def line(self, address, t, sight=None):
+        """The decision's own candle line (pick()), or None."""
+        return self.pick(address, t, sight)[0]
+
+    def get(self, address, t, sight=None):
+        x = self.line(address, t, sight)
         if x is None:
             return None, "none", None
         if x["match"] not in self.match or not x.get("pool"):
@@ -757,13 +782,24 @@ def l24_points(logs, a):
     return [t for t, k, d in logs.rows.get(a, []) if k == "label" and str(d.get("horizon")) == "24h"]
 
 
+def sight_of(logs, a, t):
+    """The decision's own sighting time (unix s) for token a at t: the first_seen of its latest +24 h label at or before
+    t, else None (BL-34 review fix). Reads label times only."""
+    for x, k, d in reversed(logs.rows.get(a, [])):
+        if x <= t and k == "label" and str(d.get("horizon")) == "24h":
+            return _sight_s(d.get("first_seen"))
+    return None
+
+
 def base_facts(logs, cs, a, t):
-    """Log facts as of t plus the pool match of the candle line covering t (no candle read): the universe's inputs.
-    pool_age_gt_h = GeckoTerminal pool_created_at to t (a check, never a rule)."""
+    """Log facts as of t plus the pool match of the decision's own candle line (no candle read): the universe's inputs.
+    pool_age_gt_h = GeckoTerminal pool_created_at to t (a check, never a rule). "_sight" = sight_of() (not a spec
+    field; entry_facts() and sim_spec_trade() read the same line with it)."""
     f = logs.asof(t).facts(a)
     if not f:
         return f
-    line = cs.line(a, t)
+    f["_sight"] = sight_of(logs, a, t)
+    line = cs.line(a, t, f["_sight"])
     f["match"] = line["match"] if line and line.get("pool") else "none"
     created = line.get("pool_created") if line else None
     if created:
@@ -775,7 +811,7 @@ def entry_facts(f, cs, eth, a, t):
     """The base facts plus the candle fields at t: ret_6h_pct of the token (candles that ended at or before t),
     eth_ret_6h_pct, eth_ret_24h_pct. A missing price leaves the field out."""
     f = dict(f)
-    candles, _, _ = cs.get(a, t)
+    candles, _, _ = cs.get(a, t, f.get("_sight"))
     r = candle_return(candles or [], t, 6)
     if r is not None:
         f["ret_6h_pct"] = r
@@ -788,7 +824,7 @@ def entry_facts(f, cs, eth, a, t):
 
 def sim_spec_trade(book, a, t, f, spec, cs, eth):
     """One trade of a decision spec at t, priced with SpecFees at the token's +24 h depth; hold-ETH over the fills."""
-    candles, match, end = cs.get(a, t)
+    candles, match, end = cs.get(a, t, f.get("_sight"))
     base = {"book": book, "address": a, "symbol": f.get("symbol", ""), "decision_t": t, "match": match,
             "depth": f.get("l24_depth")}
     if not candles:
@@ -897,16 +933,34 @@ def run_decision_spec(root, spec, holdout=False, now=None):
         x["eligible"] = len(pool)
         twin.append(x)
     allt = trades + twin
+    fallback = sight_fallback(allt, logs, cs, spec)
+    extra = report_extra(trades, twin, pools, spec, logs, cs, eth) if holdout and spec.get("report_extra") else None
+    if extra is not None:  # reporting only: never a test, never the verdict (BL-34 review fixes)
+        extra.update(sight_fallback=fallback, fill_label=FILL_LABEL)
     return {"spec": spec["name"], "sha256": spec["sha256"], "mode": "holdout" if holdout else "development",
             "split": {"dev": dev, "holdout": hold, "frozen": frozen, "own": True}, "ran_at": _iso(now), "counts": counts,
             "plumbing": plumbing(allt), "eth_coverage": eth.coverage(), "match": match_counts(allt),
-            "pool_age": pool_age_check(allt, logs, cs), "trades": allt,
+            "pool_age": pool_age_check(allt, logs, cs), "sight_fallback": fallback, "trades": allt,
             "summary": summarize([t for t in allt if t["status"] != "twin_skip"]) if holdout else None,
             "pass": pass_tests(trades, twin, spec) if holdout else None,
-            "by_pool_age": age_report(allt, cs, spec) if holdout and spec.get("report_pool_age") else None,
-            "extra": (report_extra(trades, twin, pools, spec, logs, cs, eth)
-                      if holdout and spec.get("report_extra") else None),
-            "safe": safe_line(spec)}
+            "by_pool_age": age_report(allt, cs, spec, logs) if holdout and spec.get("report_pool_age") else None,
+            "extra": extra, "safe": safe_line(spec)}
+
+
+FILL_LABEL = ("assumed paper fill = a last-close fill (trades.csv fill_how=last_close), both books: no candle started "
+              "within 5 minutes of t, so the entry is assumed at the close of the last candle that ended at or before t; "
+              "no trade was seen at that price at t")
+
+
+def sight_fallback(trades, logs, cs, spec):
+    """Counts only (BL-34 review fix, the owner's choice A): per book, the trades (with a token) whose decision's own
+    sighting (sight_of()) matched no covering candle line, so the line with the latest start was used. 0 when none."""
+    out = {spec["name"]: 0, "twin": 0}
+    for x in trades:
+        if x.get("address"):
+            out[x["book"]] = out.get(x["book"], 0) + int(
+                cs.pick(x["address"], x["decision_t"], sight_of(logs, x["address"], x["decision_t"]))[1])
+    return out
 
 
 def _closed_mean(xs):
@@ -971,7 +1025,7 @@ def report_extra(trades, twin, pools, spec, logs, cs, eth):
     return out
 
 
-def age_report(trades, cs, spec):
+def age_report(trades, cs, spec, logs=None):
     """Holdout only, never the verdict (BL-34 spec v2): per book and pool-age bucket at the decision (GeckoTerminal
     pool_created_at; spec "report_pool_age" = [[label, lo_h, hi_h], ...], "unknown" = no created time): n, closed,
     mean net per closed trade, and how many of the first bucket are under 24 h."""
@@ -980,7 +1034,8 @@ def age_report(trades, cs, spec):
     for t in trades:
         if not t.get("address"):
             continue
-        line = cs.line(t["address"], t["decision_t"])
+        sight = sight_of(logs, t["address"], t["decision_t"]) if logs is not None else None
+        line = cs.line(t["address"], t["decision_t"], sight)
         created = line.get("pool_created") if line else None
         age = (t["decision_t"] - _ts(created)) / 3600 if created else None
         label = "unknown"
@@ -1017,7 +1072,7 @@ def pool_age_check(trades, logs, cs):
     for t in trades:
         if not t.get("address"):
             continue
-        line = cs.line(t["address"], t["decision_t"])
+        line = cs.line(t["address"], t["decision_t"], sight_of(logs, t["address"], t["decision_t"]))
         created = line.get("pool_created") if line else None
         if not created:
             out["unknown"] += 1
@@ -1109,6 +1164,9 @@ def render_plumbing(res):
     pa = res["pool_age"]
     out.append(f"  pool age at the decision (GeckoTerminal pool_created_at, a check): inside 24-72 h {pa['inside']}, "
                f"outside {pa['outside']}, unknown {pa['unknown']}")
+    if res.get("sight_fallback") is not None:
+        out.append("  candle line of the decision's own sighting: sight_fallback (no line with that sight_ts, the "
+                   "latest-start line used) " + ", ".join(f"{b} {n}" for b, n in res["sight_fallback"].items()))
     if res.get("safe"):
         out.append("  " + res["safe"])
     return "\n".join(out)
@@ -1145,14 +1203,17 @@ def render_holdout(res):
         out.append(f"  rank among {r['draws']} seeded twin draws: {r['rank']} (beats {r['beats']}, ties {r['ties']}, "
                    f"draws with a closed trade {r['with_closed']})")
     for book, v in (x.get("v2_no_fill") or {}).items():
-        out.append(f"  v2 no_fill line, {book}: {v['n']} trades v2 would drop (closed {v['closed']}, mean net "
+        out.append(f"  v2 no_fill line, {book}: {v['n']} assumed paper fills (last close) v2 would drop (closed "
+                   f"{v['closed']}, mean net "
                    f"{_f(v['mean_net'], '{:+.4f}')}); without them closed {v['dropped_closed']}, mean net "
                    f"{_f(v['dropped_mean_net'], '{:+.4f}')}")
     if "twin_same_token" in x:
         out.append(f"  twin draws equal to the strategy's own token: {x['twin_same_token']}")
     for book, v in (x.get("fill_age_min") or {}).items():
-        out.append(f"  last-close fill age, {book}: n {v['n']}, min / median / max {_f(v['min'], '{:.0f}')} / "
+        out.append(f"  last-close fill age (assumed paper fill), {book}: n {v['n']}, min / median / max {_f(v['min'], '{:.0f}')} / "
                    f"{_f(v['median'], '{:.0f}')} / {_f(v['max'], '{:.0f}')} min")
+    if x.get("fill_label"):
+        out.append("  " + x["fill_label"])
     for book, bs in (res.get("by_pool_age") or {}).items():
         out.append(f"  by pool age, {book}: " + "; ".join(
             f"{k} n {v['n']} closed {v['closed']} mean net {_f(v['mean_net'], '{:+.4f}')}"
@@ -1182,7 +1243,7 @@ def validate_twin(root, now=None):
     for lot in logged_lots(root, dev):
         b, sells = lot["buy"], lot["sells"]
         t = _ts(b["ts"])
-        candles, match, end = cs.get(b["address"], t)
+        candles, match, end = cs.get(b["address"], t, b["ts"])  # the buy's own line (BL-34 review fix)
         q = replay._num(eq.get(("baseline", b["address"], b["ts"])))
         last = sells[-1] if sells else None
         lq = (float(last["fill_price"]) / (1 - float(last["friction_pct"]) / 100)) if last and float(last["friction_pct"]) < 100 else None

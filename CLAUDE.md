@@ -321,7 +321,7 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   terminal and Paper equity card byte-identical (screenshots and sha256 pins). Telegram daily adds "<book> refilled +$x
   (not P&L)" (from state.json report.equity), "Gate B since ... · random N closes · kill at 200" and a per-trade line per
   book; every BL-3 line stays; no BL-34 line (core/ never reads backtest/, test) (docs/NOTES.md "BL-43").
-  Tests: stdlib unittest, `python -m unittest` (694 pass on 3.13.18).
+  Tests: stdlib unittest, `python -m unittest` (702 pass on 3.13.18).
 - cron-job.org token "baseline-desk cron" (it dispatches tick.yml and costs.yml) EXPIRES Thu 2027-01-21: renew by early
   January or the desk and the cost meter stop silently.
 - Technical detail per card, GoPlus diagnosis, BL-20 budget and full open items: docs/NOTES.md.
@@ -508,21 +508,27 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   without the real attempt record (DECISIONS 2026-11-24). Any tool change changes the sha and needs a new review and
   approval row. Stage 2 only after a DECISIONS "stage 1 pass" line and a stage 1 pass in its
   summary.json. BL-38 tests only data after CUT (the owner, A, 2026-11-24).
-  BL-46: snapshot.yml runs automatic every Monday 00:37 UTC; next run Nov 23.
+  BL-46: snapshot.yml runs every Monday 00:37 UTC on GitHub's schedule and lands hours late (the 2026-11-30 snapshot
+  was committed 09:25Z).
   How the sealed snapshot files (backtest/liquid/snapshots/sealed/) are opened is a later story, after BL-34's holdout
   run; until then nothing reads them.
   BL-45: the 7-day window (backtest/costs/window.json) is read (python -m tools.costs --summary, in "BL-39 pre-freeze");
   costs.yml keeps running with the same frozen list; launch tokens join the meter only after BL-34's holdout run
-  (a later story); Uniswap v4 a later story. BL-34's one v3 holdout run, after 2026-11-25T00:10Z. First the owner clicks Run workflow on backtest.yml
-  (--eth for eth-2026-11-07 .. 11-24, then the token sight days 2026-11-06 .. 2026-11-20 listed in "days"; ~44 min a
-  day, so 2-3 runs inside the 340 min timeout); then a fresh-context review; then, in a session: python -m
-  tools.backtest --spec backtest/specs/bl34-survivor-momentum-v3.json --holdout --write (the tool refuses until the
-  files reach), lock and result committed; chat reads the verdict. No look at BL-34 candidates' outcomes from Nov 8 on
+  (a later story); Uniswap v4 a later story.
+  BL-34: backtest.yml fetched the ETH days and the token sight days 2026-11-06 .. 2026-11-20 (Nov 27 - 30; observed
+  about 50-110 min a token day, so a few days per run inside the 340 min timeout). The fresh-context review of
+  tools/backtest.py 3ffbd1f1a785 gave GO WITH FIXES; the fixes are in (BL-34 review fixes 2026-12-01: candle line = the
+  decision's own sighting, else the latest start, counted as sight_fallback; "assumed paper fill" label; validate_twin
+  fixed, its Nov 6 result kept as written; docs/NOTES.md "BL-34 review fixes (2026-12-01)"). tools/backtest.py is now
+  sha256 70c1322ff7ab9ce7bbc4f04fab34a270cd9c496843f26f7378dedd29f51f5d3f. Next: a new fresh-context review of the
+  changed tool; then, only on the owner's separate go, the one v3 run in a session: python -m tools.backtest --spec
+  backtest/specs/bl34-survivor-momentum-v3.json --holdout --write (the tool refuses until the files reach), lock and
+  result committed; chat reads the verdict. No look at BL-34 candidates' outcomes from Nov 8 on
   before that. Also check the BL-32 deploy tick (one BOOK RESTART gate_b row). BL-38 waits; BL-39 as above (BL-39 part 1 survey
   done, counts only; no return has been computed from backtest/liquid/); the execution design is researched in
   parallel (no wallet code). BL-38..BL-42 are candidates only (DECISIONS 2026-11-04). The owner checks the deployed site
   and the first Telegram daily summary with the BL-43 lines.
-- Last updated: 2026-11-24.
+- Last updated: 2026-12-01.
 
 ## 12. Glossary
 - Lead: a token the scanner found. Survivor: a lead that passed every hard skip.
