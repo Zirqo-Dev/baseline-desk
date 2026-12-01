@@ -3011,3 +3011,377 @@ Moved from CLAUDE.md section 11 on 2026-10-23 (BL-2 process cleanup). Wording is
     in its own working tree, runs once, and commits the row, the attempt record and the result together; the row is
     never pushed ahead of the run. Why (the review): run-once holds only inside one repo copy; a fresh clone with a
     pushed row and no attempt record could run stage 1 again.
+
+## BL-39 stage 1 run
+- The owner's run approval ("go", 2026-12-01), on main at a0f6f87 (= origin/main, a data tick; the latest non-bot
+  commit b98d52b8). The approval row, appended to docs/DECISIONS.md in the run's own working tree and committed
+  together with the attempt record and the result (never pushed ahead of the run):
+
+  ```
+  | 2026-12-01 | BL-39 | stage 1 run approved, tools/bl39.py sha256 94e638434edb, spec v2.1 sha256 5202982dbe90, run once, stage 1 only (Mondays 2026-06-15 .. 2026-08-31); BL-38 tests only data after CUT (the owner) | fresh-context review of the final tool: GO, nothing blocking (2026-11-24); its 7 test gaps closed in 775ec541, tool unchanged | pushing this row ahead of the run; stage 2 before a "stage 1 pass" row |
+  ```
+
+- Before the run, python -m tools.bl39 --check --stage 1: 7 hashes ok, family check ok, 12 Mondays 2026-06-15 ..
+  2026-08-31, no open question, no result folder, no attempt record, run_now "allowed" (it refused only for the
+  missing approval row before the row was added).
+- The run, once: python -m tools.bl39 --run --stage 1, started 2026-12-01T21:19:31Z, exit 0, nothing on stderr, no
+  refusal. tools/bl39.py sha256 94e638434edb36803ebf39fb56bc1c45f9d1b257cd9f9543f6603d82be3792bf (unchanged after the
+  run and the test suite); spec v2.1 sha256 5202982dbe901b5fc7b77956ef322ef5770cc05f863acd1d878d749c9a2b53ba.
+  git_head as recorded in the attempt record and summary.json: a0f6f87ba88b24a0679ae8647c890050aafaf5e1, the pre-run
+  commit (the approval row was uncommitted at run time by design). CHOICES as recorded: Q1 pick_leg, Q2 close, Q3
+  zero_diff, Q4 inconclusive, Q5 fill_picks, Q6 open_to_open, Q7 simple_ceil, Q8 pool_or_hop, Q9 replace_metered, Q9s
+  pinned_file, Q10 na_first, Q11 fail, Q12 no_rerun.
+- Written by the tool (path, bytes, sha256):
+  - backtest/results/bl39-max-momentum-v2.1-stage1.attempt.json, 745,
+    723274adb11ca9bb18843e60e16518c116d61a05c209b768f92e21911ba8a660
+  - backtest/results/bl39-max-momentum-v2.1-stage1/summary.json, 12,099,
+    aff5c3368034e0efb0badb9dad4ff372ba810d7e43be0478dca4082ce27e99e2
+  - backtest/results/bl39-max-momentum-v2.1-stage1/legs.csv, 9,720,
+    da07009d51296b05f78d26b952239e63572461fa0a54453186ee478f491479f4
+- Verdict: retired. "next" as written by the tool: "retired; stage 2 is never read and stays unspent". Tests as
+  written: 1 PASS (closed_legs 42, need 40); 2 FAIL (mean_pnl 0.1589380314372964, mean_pnl_without_top2
+  -0.46763358771171637); 3 FAIL (mean_diff 0.03976588487527501, weeks_won 4 of 12, need 8); 4 PASS (mean_net
+  0.03178760628745928, mean_hold_eth 0.00563173527919204); 5 FAIL (max_drawdown 0.3703662441766584). The spec's
+  outcome rule: "A stage that fails 2, 3 or 4 is retired, whatever its leg count." and "If stage 1 fails, stage 2 is
+  never read and stays unspent." Only the tool's printed output is copied here; nothing was re-sliced or queried.
+- The tool's stdout, verbatim (tests, verdict and the always-reported lines, as printed):
+
+  ```
+  {
+   "stage": 1,
+   "tests": {
+    "1": {
+     "pass": true,
+     "closed_legs": 42,
+     "need": 40
+    },
+    "2": {
+     "pass": false,
+     "mean_pnl": 0.1589380314372964,
+     "mean_pnl_without_top2": -0.46763358771171637
+    },
+    "3": {
+     "mean_diff": 0.03976588487527501,
+     "weeks_won": 4,
+     "weeks": 12,
+     "need": 8,
+     "pass": false
+    },
+    "4": {
+     "pass": true,
+     "mean_net": 0.03178760628745928,
+     "mean_hold_eth": 0.00563173527919204
+    },
+    "5": {
+     "pass": false,
+     "max_drawdown": 0.3703662441766584
+    }
+   },
+   "verdict": "retired",
+   "next": "retired; stage 2 is never read and stays unspent",
+   "reported": {
+    "legs": 42,
+    "distinct_tokens": 15,
+    "legs_per_token": {
+     "mean": 2.8,
+     "max": 6
+    },
+    "roll_share": 0.3333333333333333,
+    "no_fill": 0,
+    "exit_gap": 0,
+    "stops": 18,
+    "mean_pnl_without_top2": -0.46763358771171637,
+    "by_eth_7d_before_m": {
+     ">= 0": {
+      "weeks": 7,
+      "legs": 25,
+      "mean_net": -0.15431877318680967,
+      "mean_diff": -0.07925851908581787,
+      "weeks_won": 1
+     },
+     "< 0": {
+      "weeks": 5,
+      "legs": 17,
+      "mean_net": 0.30547345845550183,
+      "mean_diff": 0.206400050420805,
+      "weeks_won": 3
+     }
+    },
+    "diff_by_eth_leg_week": {
+     ">= 0": {
+      "weeks": 7,
+      "legs": 25,
+      "mean_net": -0.04373782553410022,
+      "mean_diff": -0.03777927421692296,
+      "weeks_won": 2
+     },
+     "< 0": {
+      "weeks": 5,
+      "legs": 17,
+      "mean_net": 0.14285441778975266,
+      "mean_diff": 0.14832910760435217,
+      "weeks_won": 2
+     }
+    },
+    "friction_half": {
+     "legs": 42,
+     "mean_pnl": 0.1922110837930833,
+     "mean_pnl_without_top2": -0.4360991008340105,
+     "mean_net": 0.03844221675861666,
+     "test2": false,
+     "test4": true
+    },
+    "friction_double": {
+     "legs": 42,
+     "mean_pnl": 0.07228309717188945,
+     "mean_pnl_without_top2": -0.5519941681909086,
+     "mean_net": 0.01445661943437789,
+     "test2": false,
+     "test4": true
+    },
+    "bl45_measured": {
+     "legs": 42,
+     "mean_pnl": 0.165090889696445,
+     "mean_pnl_without_top2": -0.4611730865396103,
+     "mean_net": 0.03301817793928901
+    },
+    "v1_line": {
+     "legs": 42,
+     "mean_pnl": -0.15030262059487312,
+     "mean_pnl_without_top2": -0.7306339333215496,
+     "mean_net": -0.030060524118974613,
+     "test2": false,
+     "test4": false
+    },
+    "picks_joined_last_7d": [
+     {
+      "monday": "2026-06-15",
+      "joined": null
+     },
+     {
+      "monday": "2026-06-22",
+      "joined": 2
+     },
+     {
+      "monday": "2026-06-29",
+      "joined": 1
+     },
+     {
+      "monday": "2026-07-06",
+      "joined": 1
+     },
+     {
+      "monday": "2026-07-13",
+      "joined": 0
+     },
+     {
+      "monday": "2026-07-20",
+      "joined": 0
+     },
+     {
+      "monday": "2026-07-27",
+      "joined": 0
+     },
+     {
+      "monday": "2026-08-03",
+      "joined": 1
+     },
+     {
+      "monday": "2026-08-10",
+      "joined": 0
+     },
+     {
+      "monday": "2026-08-17",
+      "joined": 0
+     },
+     {
+      "monday": "2026-08-24",
+      "joined": 2
+     },
+     {
+      "monday": "2026-08-31",
+      "joined": 2
+     }
+    ],
+    "B_w_without_001_005": {
+     "weeks": [
+      {
+       "monday": "2026-06-15",
+       "B_w": -0.04214020584256269,
+       "bench_legs": 28,
+       "diff": 0.1692940445330704
+      },
+      {
+       "monday": "2026-06-22",
+       "B_w": -0.06798994560559012,
+       "bench_legs": 23,
+       "diff": 1.0862872645412902
+      },
+      {
+       "monday": "2026-06-29",
+       "B_w": 0.14815349825939408,
+       "bench_legs": 24,
+       "diff": 0.2806567880636571
+      },
+      {
+       "monday": "2026-07-06",
+       "B_w": -0.12657110730116777,
+       "bench_legs": 24,
+       "diff": -0.20474990567308843
+      },
+      {
+       "monday": "2026-07-13",
+       "B_w": -0.022816457513177946,
+       "bench_legs": 24,
+       "diff": -0.01792639902457031
+      },
+      {
+       "monday": "2026-07-20",
+       "B_w": -0.09724030622812746,
+       "bench_legs": 22,
+       "diff": -0.05953323704784905
+      },
+      {
+       "monday": "2026-07-27",
+       "B_w": -0.09698207024186799,
+       "bench_legs": 20,
+       "diff": -0.14647911703587813
+      },
+      {
+       "monday": "2026-08-03",
+       "B_w": -0.02640040123046462,
+       "bench_legs": 19,
+       "diff": -0.04828976107353192
+      },
+      {
+       "monday": "2026-08-10",
+       "B_w": -0.06494206962741446,
+       "bench_legs": 20,
+       "diff": -0.14162800169452672
+      },
+      {
+       "monday": "2026-08-17",
+       "B_w": 0.2536537015014475,
+       "bench_legs": 17,
+       "diff": -0.5927303368638792
+      },
+      {
+       "monday": "2026-08-24",
+       "B_w": -0.10499730045144778,
+       "bench_legs": 19,
+       "diff": -0.08158267611554473
+      },
+      {
+       "monday": "2026-08-31",
+       "B_w": 0.08874310949116525,
+       "bench_legs": 22,
+       "diff": 0.23426033926682038
+      }
+     ],
+     "mean_diff": 0.0397982501563308,
+     "weeks_won": 4
+    },
+    "B_w_top_third_vol": {
+     "weeks": [
+      {
+       "monday": "2026-06-15",
+       "B_w": 0.022189832287757838,
+       "bench_legs": 13,
+       "diff": 0.10496400640274986
+      },
+      {
+       "monday": "2026-06-22",
+       "B_w": 0.2757234161703162,
+       "bench_legs": 11,
+       "diff": 0.7425739027653839
+      },
+      {
+       "monday": "2026-06-29",
+       "B_w": 0.20404518996123336,
+       "bench_legs": 12,
+       "diff": 0.22476509636181782
+      },
+      {
+       "monday": "2026-07-06",
+       "B_w": -0.20058544078609783,
+       "bench_legs": 11,
+       "diff": -0.13073557218815837
+      },
+      {
+       "monday": "2026-07-13",
+       "B_w": 0.0005303829436255533,
+       "bench_legs": 12,
+       "diff": -0.04127323948137381
+      },
+      {
+       "monday": "2026-07-20",
+       "B_w": -0.17447288717935083,
+       "bench_legs": 11,
+       "diff": 0.017699343903374326
+      },
+      {
+       "monday": "2026-07-27",
+       "B_w": -0.15448467838236177,
+       "bench_legs": 10,
+       "diff": -0.08897650889538433
+      },
+      {
+       "monday": "2026-08-03",
+       "B_w": -0.06371656478473904,
+       "bench_legs": 9,
+       "diff": -0.0109735975192575
+      },
+      {
+       "monday": "2026-08-10",
+       "B_w": 0.04573442150365772,
+       "bench_legs": 10,
+       "diff": -0.2523044928255989
+      },
+      {
+       "monday": "2026-08-17",
+       "B_w": 0.20963785953018033,
+       "bench_legs": 8,
+       "diff": -0.548714494892612
+      },
+      {
+       "monday": "2026-08-24",
+       "B_w": -0.2017898897430809,
+       "bench_legs": 9,
+       "diff": 0.015209913176088385
+      },
+      {
+       "monday": "2026-08-31",
+       "B_w": 0.0883057521717937,
+       "bench_legs": 10,
+       "diff": 0.23469769658619194
+      }
+     ],
+     "mean_diff": 0.02224433778276844,
+     "weeks_won": 6
+    },
+    "picks_max_last_day": 0,
+    "flagged_pools_double": {
+     "legs": 29,
+     "mean_pnl": -0.3768438814058725,
+     "mean_pnl_without_top2": -1.027669975439879,
+     "mean_net": -0.07536877628117451,
+     "mean_eth": 0.0032280614178189773,
+     "test2": false,
+     "test4": false
+    },
+    "exit_gap_at_minus_100": {
+     "exit_gap_legs": 0,
+     "mean_pnl": 0.1589380314372964,
+     "mean_pnl_without_top2": -0.46763358771171637,
+     "test2": false,
+     "test4": true
+    },
+    "picks_lost_no_fill": 0,
+    "slots_refilled_after_stop": 9
+   }
+  }
+  ```
+
+- Run once: no second --run --stage 1 (Q12 no_rerun: the first result is the verdict; any rerun is its own reviewed
+  story with an owner rerun line in DECISIONS and never replaces this result). Stage 2 was not run and stays unspent.
+  No changed spec is ever tested on stage 1's weeks (spec v2.1).

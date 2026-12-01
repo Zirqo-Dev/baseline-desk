@@ -502,32 +502,36 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   -0.0416 vs hold-ETH -0.0400 over 30; max drawdown 34.4%)"; test 1 PASS, tests 2-5 FAIL (2 and 4 on both paths);
   sight_fallback 0 / 0. Lock backtest/holdout.lock.json, result backtest/results/2026-12-01T032129Z-bl34-survivor-momentum-v3/
   (docs/NOTES.md "BL-34 v3 holdout run (2026-12-01)").
-- Next step: BL-39: the one stage 1 run is the next story (one holdout run at a time; BL-34's is done).
+- BL-39 stage 1 run (2026-12-01, once, the owner's go = the DECISIONS row "stage 1 run approved, tools/bl39.py sha256
+  94e638434edb, spec v2.1 sha256 5202982dbe90 ..."; the row was uncommitted at run time by design and lands with the
+  attempt record and the result): python -m tools.bl39 --run --stage 1 at 2026-12-01T21:19:31Z, exit 0; tool sha256
+  94e638434edb... unchanged; git_head as recorded a0f6f87 (the pre-run commit). Verdict "retired", next "retired;
+  stage 2 is never read and stays unspent": test 1 PASS (42 closed legs, need 40), 2 FAIL (mean pnl +0.159, without
+  the top 2 -0.468), 3 FAIL (mean diff +0.040, 4 of 12 weeks won, need 8), 4 PASS (mean net +0.032 vs hold-ETH
+  +0.006), 5 FAIL (max drawdown 0.370). Result backtest/results/bl39-max-momentum-v2.1-stage1/ (summary.json,
+  legs.csv) + bl39-max-momentum-v2.1-stage1.attempt.json; every always-reported line verbatim in docs/NOTES.md
+  "BL-39 stage 1 run".
+- Next step: BL-39 is retired by its stage 1 run (spec v2.1: "A stage that fails 2, 3 or 4 is retired"); stage 2
+  (Mondays Sep 7 .. Oct 26) is never read and stays unspent; no "stage 1 pass" row, no stage 2 run, no rerun (Q12
+  no_rerun: any rerun is its own reviewed story and never replaces the first result); no changed spec is ever tested
+  on stage 1's weeks. Chat reads the verdict.
   BL-45: the cron-job.org job for costs.yml is on (UTC, :17 every 2 h); test dispatch 501935ed on
   2026-11-24 (settings in docs/NOTES.md "BL-45").
-  BL-39: the fresh-context review of the final run tool (tools/bl39.py, sha256 94e638434edb...) gave GO, nothing
-  blocking; its 7 test gaps are closed (tests only, tool unchanged; mutation table in docs/NOTES.md "BL-39 run tool").
-  The one stage 1 run as its own story: it writes the owner's DECISIONS BL-39 row "stage 1 run approved,
-  tools/bl39.py sha256 94e638434edb ... (the owner)", which also states that BL-38 tests only data after CUT, in its
-  own working tree, runs once (python -m tools.bl39 --run --stage 1), and commits the row, the attempt record and the
-  result together. The row is never pushed ahead of the run: a fresh clone with a pushed row could run stage 1
-  without the real attempt record (DECISIONS 2026-11-24). Any tool change changes the sha and needs a new review and
-  approval row. Stage 2 only after a DECISIONS "stage 1 pass" line and a stage 1 pass in its
-  summary.json. BL-38 tests only data after CUT (the owner, A, 2026-11-24).
+  BL-38 tests only data after CUT (the owner, A, 2026-11-24; restated in the stage 1 approval row).
   BL-46: snapshot.yml runs every Monday 00:37 UTC on GitHub's schedule and lands hours late (the 2026-11-30 snapshot
   was committed 09:25Z).
   How the sealed snapshot files (backtest/liquid/snapshots/sealed/) are opened is a later story, now that BL-34's
-  holdout run is done (after BL-39 stage 1, one run at a time); until then nothing reads them.
+  holdout run and BL-39's stage 1 run are done; until then nothing reads them.
   BL-45: the 7-day window (backtest/costs/window.json) is read (python -m tools.costs --summary, in "BL-39 pre-freeze");
   costs.yml keeps running with the same frozen list; launch tokens joining the meter is a later story, now that
   BL-34's holdout run is done; Uniswap v4 a later story.
   BL-34: the one v3 holdout run is done (verdict retired, above); the lock and result are committed and chat reads the
   verdict; any rerun needs an owner "holdout-rerun" line in DECISIONS and never replaces the first result. The site's
-  BL-34 card reads the lock's "pass" key from now on (BL-43). Also check the BL-32 deploy tick (one BOOK RESTART gate_b row). BL-38 waits; BL-39 as above (BL-39 part 1 survey
-  done, counts only; no return has been computed from backtest/liquid/); the execution design is researched in
+  BL-34 card reads the lock's "pass" key from now on (BL-43). Also check the BL-32 deploy tick (one BOOK RESTART gate_b row). BL-38 waits; BL-39 as above (retired at stage 1;
+  its returns exist only in its stage 1 result, stage 2's weeks are unread); the execution design is researched in
   parallel (no wallet code). BL-38..BL-42 are candidates only (DECISIONS 2026-11-04). The owner checks the deployed site
   and the first Telegram daily summary with the BL-43 lines.
-- Last updated: 2026-12-01.
+- Last updated: 2026-12-01 (BL-39 stage 1 run).
 
 ## 12. Glossary
 - Lead: a token the scanner found. Survivor: a lead that passed every hard skip.
