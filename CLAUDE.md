@@ -497,11 +497,17 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   (POST workflow_dispatch at :17 every 2 h UTC), the same move tick.yml made (BL-7). GitHub's schedule started 33 runs
   Nov 14-23 against about 114 slots (2-4 a day, all success, ~50 s each). Workflow and tests only; the job is
   unchanged; a test pins workflow_dispatch and no schedule: key (docs/NOTES.md "BL-45").
-- Next step: BL-45: the cron-job.org job for costs.yml is on (UTC, :17 every 2 h); test dispatch 501935ed on
+- BL-34 v3 holdout run (2026-12-01, once, the owner's go, choice A; review #2 GO on tools/backtest.py 70c1322ff7ab; F1
+  kept as frozen and disclosed): "verdict: retired (closed 30; mean net -0.2080 USD vs twin -0.1884; mean return
+  -0.0416 vs hold-ETH -0.0400 over 30; max drawdown 34.4%)"; test 1 PASS, tests 2-5 FAIL (2 and 4 on both paths);
+  sight_fallback 0 / 0. Lock backtest/holdout.lock.json, result backtest/results/2026-12-01T032129Z-bl34-survivor-momentum-v3/
+  (docs/NOTES.md "BL-34 v3 holdout run (2026-12-01)").
+- Next step: BL-39: the one stage 1 run is the next story (one holdout run at a time; BL-34's is done).
+  BL-45: the cron-job.org job for costs.yml is on (UTC, :17 every 2 h); test dispatch 501935ed on
   2026-11-24 (settings in docs/NOTES.md "BL-45").
   BL-39: the fresh-context review of the final run tool (tools/bl39.py, sha256 94e638434edb...) gave GO, nothing
   blocking; its 7 test gaps are closed (tests only, tool unchanged; mutation table in docs/NOTES.md "BL-39 run tool").
-  Next, the one stage 1 run as its own story: it writes the owner's DECISIONS BL-39 row "stage 1 run approved,
+  The one stage 1 run as its own story: it writes the owner's DECISIONS BL-39 row "stage 1 run approved,
   tools/bl39.py sha256 94e638434edb ... (the owner)", which also states that BL-38 tests only data after CUT, in its
   own working tree, runs once (python -m tools.bl39 --run --stage 1), and commits the row, the attempt record and the
   result together. The row is never pushed ahead of the run: a fresh clone with a pushed row could run stage 1
@@ -510,21 +516,14 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   summary.json. BL-38 tests only data after CUT (the owner, A, 2026-11-24).
   BL-46: snapshot.yml runs every Monday 00:37 UTC on GitHub's schedule and lands hours late (the 2026-11-30 snapshot
   was committed 09:25Z).
-  How the sealed snapshot files (backtest/liquid/snapshots/sealed/) are opened is a later story, after BL-34's holdout
-  run; until then nothing reads them.
+  How the sealed snapshot files (backtest/liquid/snapshots/sealed/) are opened is a later story, now that BL-34's
+  holdout run is done (after BL-39 stage 1, one run at a time); until then nothing reads them.
   BL-45: the 7-day window (backtest/costs/window.json) is read (python -m tools.costs --summary, in "BL-39 pre-freeze");
-  costs.yml keeps running with the same frozen list; launch tokens join the meter only after BL-34's holdout run
-  (a later story); Uniswap v4 a later story.
-  BL-34: backtest.yml fetched the ETH days and the token sight days 2026-11-06 .. 2026-11-20 (Nov 27 - 30; observed
-  about 50-110 min a token day, so a few days per run inside the 340 min timeout). The fresh-context review of
-  tools/backtest.py 3ffbd1f1a785 gave GO WITH FIXES; the fixes are in (BL-34 review fixes 2026-12-01: candle line = the
-  decision's own sighting, else the latest start, counted as sight_fallback; "assumed paper fill" label; validate_twin
-  fixed, its Nov 6 result kept as written; docs/NOTES.md "BL-34 review fixes (2026-12-01)"). tools/backtest.py is now
-  sha256 70c1322ff7ab9ce7bbc4f04fab34a270cd9c496843f26f7378dedd29f51f5d3f. Next: a new fresh-context review of the
-  changed tool; then, only on the owner's separate go, the one v3 run in a session: python -m tools.backtest --spec
-  backtest/specs/bl34-survivor-momentum-v3.json --holdout --write (the tool refuses until the files reach), lock and
-  result committed; chat reads the verdict. No look at BL-34 candidates' outcomes from Nov 8 on
-  before that. Also check the BL-32 deploy tick (one BOOK RESTART gate_b row). BL-38 waits; BL-39 as above (BL-39 part 1 survey
+  costs.yml keeps running with the same frozen list; launch tokens joining the meter is a later story, now that
+  BL-34's holdout run is done; Uniswap v4 a later story.
+  BL-34: the one v3 holdout run is done (verdict retired, above); the lock and result are committed and chat reads the
+  verdict; any rerun needs an owner "holdout-rerun" line in DECISIONS and never replaces the first result. The site's
+  BL-34 card reads the lock's "pass" key from now on (BL-43). Also check the BL-32 deploy tick (one BOOK RESTART gate_b row). BL-38 waits; BL-39 as above (BL-39 part 1 survey
   done, counts only; no return has been computed from backtest/liquid/); the execution design is researched in
   parallel (no wallet code). BL-38..BL-42 are candidates only (DECISIONS 2026-11-04). The owner checks the deployed site
   and the first Telegram daily summary with the BL-43 lines.

@@ -1681,6 +1681,69 @@ Moved from CLAUDE.md section 11 on 2026-10-23 (BL-2 process cleanup). Wording is
   Python 3.13 (694 before). The four backtest test files also pass under a guard that fails any open of a real data/ or
   backtest/ path other than backtest/specs/ (0 hits).
 
+## BL-34 v3 holdout run (2026-12-01)
+- Review #2: a fresh-context review (read-only, 2026-12-01 about 03:12Z, at main 56662d8f) of tools/backtest.py
+  70c1322ff7ab against frozen v3 gave GO. Items 1-11 passed: signal timing, entry fill, ETH rules, disclosure, spec
+  match, release boundaries, line picker, every candle-line reader, sight_fallback, old vs new tool identical on
+  single-sighting worlds, refusal. 81 backtest tests passed under an open() guard with 0 hits; real data limited to
+  backtest/candles/2026-10-31.open, eth-2026-10-30 and eth-2026-10-31. Non-blocking notes: F1 (below); two +24 h
+  labels in the same second resolve to the later row in file order; a line covers t up to its end + 5 min (unchanged
+  from the old tool); v2 output gains the sight_fallback line and key, and re-sighted tokens get the same fix under v2.
+- The run (the owner's go, choice A, 2026-11-30; DECISIONS), once, by hand in a session on main at HEAD
+  3fcf4f7de40d30e3aa277898f94d969c6e76b9a8 (a data tick; the latest code commit 57ec1276), 2026-12-01 03:21:28Z -
+  03:21:31Z, exit 0, no refusal: python -m tools.backtest --spec backtest/specs/bl34-survivor-momentum-v3.json
+  --holdout --write. tools/backtest.py sha256 70c1322ff7ab9ce7bbc4f04fab34a270cd9c496843f26f7378dedd29f51f5d3f; v3.json
+  sha256 ae831edb992b33084fb1fc06cd6e63f89365462f7e22d64766021e9aa31ee913. No code, spec, core/ or data/ file changed.
+- Written by the tool: backtest/holdout.lock.json and backtest/results/2026-12-01T032129Z-bl34-survivor-momentum-v3/
+  (summary.json, trades.csv). Only the tool's printed output is copied here; nothing was re-sliced or queried.
+- Verdict: retired. The tool's output, verbatim (the full stdout/stderr, 31 lines):
+
+  ```
+  split: development 2026-10-31 .. 2026-11-07 (8 days), holdout 2026-11-08 .. 2026-11-21 (14 days) (the spec's own split)
+  spec bl34-survivor-momentum-v3 sha256 ae831edb992b mode HOLDOUT
+    decisions (+24 h labels on development days) 4340; pass the log rules 194; of those, no pool because the sight day has no candle file yet 0, token not in the fetched file 0, pool match not qualified 1
+    in the universe 193; without a token 6 h return 2; without ETH returns 10; entries 30
+    bl34-survivor-momentum-v3    n 30 closed 30 pending 0 no_fill 0 no_data 0 twin_skip 0
+    twin                         n 30 closed 30 pending 0 no_fill 0 no_data 0 twin_skip 0
+    ETH candles per day (288 = full): 2026-10-30 273, 2026-10-31 251, 2026-11-01 272, 2026-11-02 284, 2026-11-03 278, 2026-11-04 284, 2026-11-05 283, 2026-11-06 274, 2026-11-07 252, 2026-11-08 239, 2026-11-09 259, 2026-11-10 257, 2026-11-11 265, 2026-11-12 264, 2026-11-13 275, 2026-11-14 266, 2026-11-15 266, 2026-11-16 281, 2026-11-17 285, 2026-11-18 287, 2026-11-19 287, 2026-11-20 286, 2026-11-21 286, 2026-11-22 279, 2026-11-23 276, 2026-11-24 282, 2026-11-25 284, 2026-11-26 285, 2026-11-27 287, 2026-11-29 257
+    pool age at the decision (GeckoTerminal pool_created_at, a check): inside 24-72 h 30, outside 5, unknown 25
+    candle line of the decision's own sighting: sight_fallback (no line with that sight_ts, the latest-start line used) bl34-survivor-momentum-v3 0, twin 0
+    earliest safe holdout run 2026-11-25T00:10:00Z (last holdout day end + 72 h + 10 min)
+    test 1_min_closed: PASS
+    test 2_net_positive: FAIL (verdict path FAIL, close-only path FAIL)
+    test 3_beats_twin: FAIL
+    test 4_beats_hold_eth: FAIL (verdict path FAIL, close-only path FAIL)
+    test 5_max_dd: FAIL
+    verdict: retired (closed 30; mean net -0.2080 USD vs twin -0.1884; mean return -0.0416 vs hold-ETH -0.0400 over 30; max drawdown 34.4%)
+    always reported, never the verdict: stop fill level +0.4358, tick-like close-only exits -0.2105 USD per trade
+    test 4 unpaired (no ETH at the exit fill): verdict path 0, close-only path 0 of 30 closed (fails over 10%)
+    close-only path: closed 30 of 30; mean net -0.2105 USD; mean return -0.0421 vs hold-ETH -0.0401 over 30
+    expected twin: -0.4985 USD per trade over 30 pools
+    rank among 1000 seeded twin draws: 245 (beats 756, ties 0, draws with a closed trade 1000)
+    v2 no_fill line, strategy: 6 assumed paper fills (last close) v2 would drop (closed 6, mean net +1.1159); without them closed 24, mean net -0.5390
+    v2 no_fill line, twin: 15 assumed paper fills (last close) v2 would drop (closed 15, mean net +0.2529); without them closed 15, mean net -0.6296
+    twin draws equal to the strategy's own token: 5
+    last-close fill age (assumed paper fill), strategy: n 6, min / median / max 3 / 26 / 173 min
+    last-close fill age (assumed paper fill), twin: n 15, min / median / max 3 / 1233 / 1563 min
+    assumed paper fill = a last-close fill (trades.csv fill_how=last_close), both books: no candle started within 5 minutes of t, so the entry is assumed at the close of the last candle that ended at or before t; no trade was seen at that price at t
+    by pool age, bl34-survivor-momentum-v3: unknown n 9 closed 9 mean net -1.6021; > 30 d n 4 closed 4 mean net -0.7721; 24-72 h n 17 closed 17 mean net +0.6628
+    by pool age, twin: unknown n 16 closed 16 mean net -0.0791; 24-72 h n 13 closed 13 mean net -0.2297; 72 h-30 d n 1 closed 1 mean net -1.4001
+  results: /home/user/baseline-desk/backtest/results/2026-12-01T032129Z-bl34-survivor-momentum-v3
+  lock: /home/user/baseline-desk/backtest/holdout.lock.json
+  ```
+
+- In short, as printed: split development 2026-10-31 .. 2026-11-07 (8 days), holdout 2026-11-08 .. 2026-11-21 (14
+  days). Test 1 PASS; test 2 FAIL (verdict path FAIL, close-only path FAIL); test 3 FAIL; test 4 FAIL (verdict path
+  FAIL, close-only path FAIL); test 5 FAIL. sight_fallback: strategy 0, twin 0. Assumed paper fills (last close):
+  strategy 6 (age min / median / max 3 / 26 / 173 min), twin 15 (3 / 1233 / 1563 min).
+- The plumbing line reads "decisions (+24 h labels on development days)" on this holdout run too; that is the tool's
+  fixed label text, copied as printed.
+- F1 disclosure (the owner's choice A, 2026-11-30): View.facts matches +24 h labels to the latest check's first_seen,
+  so a token re-checked at or after its +24 h label drops out at the log rules in both books. Kept as frozen (the
+  Nov 11 projection used the same behaviour); its frequency was not measured; any fix goes to a future proposal.
+- Run once: no second --holdout run. Any rerun needs an owner "holdout-rerun bl34-survivor-momentum-v3 ae831edb992b
+  ... (the owner)" line in docs/DECISIONS.md, is logged under the lock's "reruns" and never replaces this result.
+
 ## BL-43
 - Display only (the owner's mock approval 2026-11-07 and the Nov 7 answers 1-6, DECISIONS). No mock file in the repo:
   built from the card text and the hard rules; the before/after screenshots are the proof. Code: site/index.html,

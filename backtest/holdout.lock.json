@@ -1,0 +1,96 @@
+{
+ "spec": "bl34-survivor-momentum-v3",
+ "sha256": "ae831edb992b33084fb1fc06cd6e63f89365462f7e22d64766021e9aa31ee913",
+ "ran_at": "2026-12-01T03:21:29Z",
+ "split": {
+  "dev": [
+   "2026-10-31",
+   "2026-11-01",
+   "2026-11-02",
+   "2026-11-03",
+   "2026-11-04",
+   "2026-11-05",
+   "2026-11-06",
+   "2026-11-07"
+  ],
+  "holdout": [
+   "2026-11-08",
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14",
+   "2026-11-15",
+   "2026-11-16",
+   "2026-11-17",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-21"
+  ]
+ },
+ "result": {
+  "bl34-survivor-momentum-v3": {
+   "closed": 30,
+   "pending": 0,
+   "no_fill": 0,
+   "no_data": 0,
+   "n": 30,
+   "no_fill_pct": 0.0,
+   "net_usd": -6.2403,
+   "net_per_trade_usd": -0.208,
+   "wins": 9
+  },
+  "twin": {
+   "closed": 30,
+   "pending": 0,
+   "no_fill": 0,
+   "no_data": 0,
+   "n": 30,
+   "no_fill_pct": 0.0,
+   "net_usd": -5.6513,
+   "net_per_trade_usd": -0.1884,
+   "wins": 5
+  }
+ },
+ "pass": {
+  "tests": {
+   "1_min_closed": true,
+   "2_net_positive": false,
+   "3_beats_twin": false,
+   "4_beats_hold_eth": false,
+   "5_max_dd": false
+  },
+  "verdict": "retired",
+  "closed": 30,
+  "mean_net": -0.20800866638557083,
+  "twin_mean_net": -0.1883782856974056,
+  "mean_ret": -0.04160173327711417,
+  "hold_eth_mean_ret": -0.04004333264476902,
+  "paired_eth": 30,
+  "max_dd_pct": 34.42214662817852,
+  "level_mean_net": 0.4357643032923775,
+  "close_only_mean_net": -0.2104823277331172,
+  "close_only_closed": 30,
+  "close_only_mean_ret": -0.04209646554662345,
+  "close_only_hold_eth_mean_ret": -0.04010859605566043,
+  "close_only_paired_eth": 30,
+  "paths": {
+   "2_net_positive": {
+    "verdict": false,
+    "close_only": false
+   },
+   "4_beats_hold_eth": {
+    "verdict": false,
+    "close_only": false
+   }
+  },
+  "unpaired": {
+   "verdict": 0,
+   "close_only": 0
+  },
+  "max_unpaired_pct": 10
+ },
+ "reruns": []
+}
