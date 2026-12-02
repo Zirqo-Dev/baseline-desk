@@ -2772,3 +2772,11 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-12-02T11:53:16Z,desk,VERIFY,OBVIOUS,0xb18f07074cf0676c55d57bf9ed9858c5e72648d4,SKIP,missing:liq_usd,goplus=skipped until=2026-12-03T11:53:16Z
 2026-12-02T11:53:16Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-12-02T11:53:16Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=19 rechecks=0 new=2 checked=2 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=0 requests=9 secs=4.1 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=none labels_due=0 labels_done=0 labels_calls=0 live=ok alerts=none alerts_sent=0
+2026-12-02T11:58:23Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=132
+2026-12-02T11:58:23Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=132
+2026-12-02T11:58:23Z,desk,VERIFY,RIVER,0xda7ad9dea9397cffddae2f8a052b82f1484252b3,WATCH,goplus_not_ready,first_seen=2026-12-02T10:33:17Z checks=6 pending=honeypot b1=174 s1=183 b24=6191 s24=6228 liq=20246 dex=aerodrome qliq=10246 pair_age=610665 token_age=623557
+2026-12-02T11:58:23Z,desk,VERIFY,A B R,0x3a29b90a54f017e4dcd87db8675e0980f9e63b82,WATCH,goplus_not_ready,"first_seen=2026-12-02T10:38:19Z checks=5 pending=honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct b1=5 s1=1 b24=18 s24=5 liq=256426 dex=uniswap:v4 qliq=255797 pair_age=81 token_age=81"
+2026-12-02T11:58:23Z,desk,VERIFY,USBR,0xb2000000000000000000000faf6fca4231d8b606,SKIP,real_depth,goplus=skipped until=2026-12-03T11:58:23Z
+2026-12-02T11:58:23Z,desk,VERIFY,CLT,0x244c0fe835759fc1acf5d3daca7900a5dedec843,SKIP,real_depth,goplus=skipped until=2026-12-03T11:58:23Z
+2026-12-02T11:58:23Z,baseline,EXECUTE,A B R,0x3a29b90a54f017e4dcd87db8675e0980f9e63b82,SKIP,loss_halt,seed=202612021158 eligible=1 pick=0 pool=3a29b9 desk=WATCH launchpad=other
+2026-12-02T11:58:23Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=19 rechecks=2 new=2 checked=4 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=2 requests=15 secs=7.2 bl_positions=2 bl_due=1 bl_eligible=1 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=2 labels_done=2 labels_calls=1 live=ok alerts=none alerts_sent=0
