@@ -2736,3 +2736,13 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-12-02T11:33:17Z,desk,VERIFY,XDNA,0x127a90edb211473c2277d66c7d5bdc858e90d502,SKIP,real_depth,goplus=skipped until=2026-12-03T11:33:17Z b1=7 s1=0 b24=7 s24=0 liq=342263 dex=uniswap:v4 qliq=0 pair_age=4 token_age=4
 2026-12-02T11:33:17Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-12-02T11:33:17Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=1 checked=1 passed=0 bought=0 held=0 deferred=0 dex_only=1 goplus=0 requests=9 secs=2.5 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=2 labels_done=2 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-12-02T11:38:19Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=128
+2026-12-02T11:38:19Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=128
+2026-12-02T11:38:19Z,desk,VERIFY,RIVER,0xda7ad9dea9397cffddae2f8a052b82f1484252b3,WATCH,goplus_not_ready,first_seen=2026-12-02T10:33:17Z checks=5 pending=honeypot b1=181 s1=203 b24=6426 s24=6425 liq=20099 dex=aerodrome qliq=10178 pair_age=610645 token_age=623537
+2026-12-02T11:38:19Z,desk,VERIFY,A B R,0x3a29b90a54f017e4dcd87db8675e0980f9e63b82,WATCH,goplus_not_ready,"first_seen=2026-12-02T10:38:19Z checks=4 pending=honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct b1=12 s1=1 b24=18 s24=5 liq=256426 dex=uniswap:v4 qliq=255797 pair_age=61 token_age=61"
+2026-12-02T11:38:19Z,desk,VERIFY,LIQUIDBGT,0x9d4d448c8bf3afd852c1a18ec06374460094462d,SKIP,real_depth,goplus=skipped until=2026-12-03T11:38:19Z
+2026-12-02T11:38:19Z,desk,VERIFY,ANTHROPIC,0x1a65c8b4fe29b86821e8fdc8926e60692bc4f292,SKIP,real_depth,goplus=skipped until=2026-12-03T11:38:19Z
+2026-12-02T11:38:19Z,desk,VERIFY,MUB,0xc07a793f2aaf8644cf186be26cb5580bd036ea72,SKIP,real_depth,goplus=skipped until=2026-12-03T11:38:19Z
+2026-12-02T11:38:19Z,desk,VERIFY,BUFFETT,0xfeee3355a3bbff389d399d7b29e4a8a4884b9ed3,SKIP,missing:liq_usd,goplus=skipped until=2026-12-03T11:38:19Z
+2026-12-02T11:38:19Z,baseline,EXECUTE,A B R,0x3a29b90a54f017e4dcd87db8675e0980f9e63b82,SKIP,loss_halt,seed=202612021138 eligible=1 pick=0 pool=3a29b9 desk=WATCH launchpad=other
+2026-12-02T11:38:19Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=2 new=4 checked=6 passed=0 bought=0 held=0 deferred=0 dex_only=4 goplus=2 requests=18 secs=6.5 bl_positions=2 bl_due=1 bl_eligible=1 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=32 labels_done=32 labels_calls=2 live=ok alerts=none alerts_sent=0
