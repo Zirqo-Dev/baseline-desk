@@ -4432,3 +4432,12 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-12-02T23:28:20Z,desk,VERIFY,CRCLB,0x4dfb5c1c7609755fa9f0d45fdf5d1f34b9ddd9d5,SKIP,real_depth,goplus=skipped until=2026-12-03T23:28:20Z
 2026-12-02T23:28:20Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-12-02T23:28:20Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=1 new=4 checked=5 passed=0 bought=0 held=0 deferred=0 dex_only=4 goplus=1 requests=14 secs=3.7 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=4 labels_done=4 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-12-02T23:33:19Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=271
+2026-12-02T23:33:19Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=271
+2026-12-02T23:33:19Z,desk,VERIFY,WCSR,0x3133ad6913f37d240cf55e7c55397fc3163a7907,SKIP,real_depth,first_seen=2026-12-02T22:58:18Z checks=3 goplus=skipped until=2026-12-03T23:33:19Z
+2026-12-02T23:33:19Z,desk,VERIFY,A B R,0x326b299a7397fdb65d7e61daa8709cea32d0269b,WATCH,goplus_not_ready,"first_seen=2026-12-02T23:03:18Z checks=3 pending=honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct b1=14 s1=2 b24=14 s24=2 liq=133842509 dex=uniswap:v4 qliq=239527 pair_age=33 token_age=33"
+2026-12-02T23:33:19Z,desk,VERIFY,NOF,0x37fd7198fb787191def7341e18b1337d23627f28,WATCH,goplus_not_ready,"first_seen=2026-12-02T23:03:18Z checks=3 pending=honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct b1=14 s1=1 b24=14 s24=1 liq=2814933 dex=uniswap:v4 qliq=18339 pair_age=33 token_age=33"
+2026-12-02T23:33:19Z,desk,VERIFY,Basedfolks,0xb2000000000000000000005292e0ec234c006701,SKIP,missing:liq_usd,goplus=skipped until=2026-12-03T23:33:19Z
+2026-12-02T23:33:19Z,desk,VERIFY,wstOcat,0xb2000000000000000000000bf85fdacb13ebe7ad,SKIP,real_depth,goplus=skipped until=2026-12-03T23:33:19Z
+2026-12-02T23:33:19Z,baseline,EXECUTE,A B R,0x326b299a7397fdb65d7e61daa8709cea32d0269b,SKIP,loss_halt,"seed=202612022333 eligible=2 pick=0 pool=326b29,37fd71 desk=WATCH launchpad=other"
+2026-12-02T23:33:19Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=3 new=2 checked=5 passed=0 bought=0 held=0 deferred=0 dex_only=3 goplus=2 requests=14 secs=5.0 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=none labels_due=0 labels_done=0 labels_calls=0 live=ok alerts=none alerts_sent=0
