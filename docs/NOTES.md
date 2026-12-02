@@ -3385,3 +3385,61 @@ Moved from CLAUDE.md section 11 on 2026-10-23 (BL-2 process cleanup). Wording is
 - Run once: no second --run --stage 1 (Q12 no_rerun: the first result is the verdict; any rerun is its own reviewed
   story with an owner rerun line in DECISIONS and never replaces this result). Stage 2 was not run and stays unspent.
   No changed spec is ever tested on stage 1's weeks (spec v2.1).
+
+
+## BL-51 probe
+
+Read-only probe, 2026-12-02, docs only: why do the twin's two open positions get no quote? Findings only; nothing was
+decided, no rule or code changed, nothing written to state.
+
+Positions (data/state.json, book "baseline", both launchpad "other", both entered 2026-11-16):
+
+| | MARSBASE | Zelleinu |
+|---|---|---|
+| address | 0x0b455a80139f9642bb47f2cb5afabbd8809a24af | 0xa97d8577fef865b9717b7bc4102df9a24c940080 |
+| saved pair | 0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6 | 0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8 |
+| entry_ts | 2026-11-16T17:23:16Z | 2026-11-16T18:28:18Z |
+| cost_usd / qty (orig) | 1.70 / 22,491.76 (66,152.24); ladders 0 and 1 done | 5.00 / 88,523.24 (88,523.24); no ladder |
+| entry_fill / entry liq / entry qliq | 7.5583e-05 / 40,947.71 / 16,352 | 5.6482e-05 / 30,920.57 / 15,451 |
+| last mark (state; no timestamp stored) | price 0.0001806, liq 68,826.38, qliq 30,789, peak 0.0002323 | price 7.723e-05, liq 36,729.93, qliq 18,326, peak 7.723e-05 |
+
+Request log (12 requests, all public GETs, no state written, no tick run; GeckoTerminal `Accept` version 20230302 on the retries):
+
+| # | Token | Request | Result |
+|---|---|---|---|
+| 1-2 | MARSBASE | adapters.base.quote(address, pair): DexScreener /latest/dex/pairs/base/<pair>, then /token-pairs/v1/base/<address> | 200, 200 -> None |
+| 3 | MARSBASE | DexScreener /latest/dex/pairs/base/<pair> | 200, 0 pairs |
+| 4 | MARSBASE | DexScreener /token-pairs/v1/base/<address> | 200, 0 pairs; pick_pair() = (None, "") |
+| 5 | MARSBASE | GeckoTerminal /networks/base/pools/<pair> | 429 |
+| 6-7 | Zelleinu | quote(address, pair): same two DexScreener calls | 200, 200 -> None |
+| 8 | Zelleinu | DexScreener /latest/dex/pairs/base/<pair> | 200, 0 pairs |
+| 9 | Zelleinu | DexScreener /token-pairs/v1/base/<address> | 200, 0 pairs; pick_pair() = (None, "") |
+| 10 | Zelleinu | GeckoTerminal /networks/base/pools/<pair> | 429 |
+| 11 | MARSBASE | GeckoTerminal /networks/base/pools/<pair> (one try, the owner's choice A) | 200 |
+| 12 | Zelleinu | GeckoTerminal /networks/base/pools/<pair>, about 60 s after #11 (one try) | 200 |
+
+GeckoTerminal answers (#11, #12):
+
+| field | MARSBASE ("MARSBASE / ETH 0.01%") | Zelleinu ("Zelleinu / ETH") |
+|---|---|---|
+| reserve_in_usd | 0.0 | 0.0 |
+| base_token_price_usd | 0.0001825783831 | 0.00007703259064 |
+| volume_usd h24 | 0.0 | 0.0 |
+| transactions h24 (buys / sells) | 0 / 0 | 0 / 0 |
+| pool_created_at | 2026-11-16T17:03:36Z | 2026-11-16T17:46:02Z |
+
+Where each path returns None or drops a number (adapters/base.py `quote()`):
+- Line 530-531: the saved pair's answer holds no pair with that pairAddress (here an empty answer), so `found` is reset to None and the fallback runs.
+- Line 534-537: the fallback reads /token-pairs/v1/base/<address>; `pick_pair()` (line 196) finds no Base pair holding the token.
+- Line 538-539: `if not found: return None`. This is the line that fires for both tokens.
+- Not hit here: lines 525-526 and 535-536 (`FETCH_ERROR` -> None, a 429, 5xx or timeout) and the missing-number case (line 542-543 drops a key, then core/exits.py:54-56 logs HOLD no_quote). Every DexScreener answer was HTTP 200.
+- core/exits.py:54-56: a None quote becomes `q = {}`, price and liq are None, the row is `EXIT HOLD no_quote` and the position is skipped, so no exit rule runs (core/exits.py:61 `decide()` is not reached).
+
+Classification, by the owner's rule (alive elsewhere = pool exists, reserve > 0 and h24 transactions > 0; dead = 404, or reserve under 100 USD, or 0 h24 transactions):
+- MARSBASE: (iii) dead. Pool exists on GeckoTerminal, reserve_in_usd 0.0, 0 transactions in h24.
+- Zelleinu: (iii) dead. Pool exists on GeckoTerminal, reserve_in_usd 0.0, 0 transactions in h24.
+- Cause of the no-quote: DexScreener returns no pair for the saved pool and none for the token on Base (both 200, empty), and the two pools hold no reserve. Why DexScreener stopped listing both tokens is UNVERIFIED: no answer says so (a drained pool, a delisting and an index lag all fit the answers).
+
+What a GeckoTerminal-based mark would be now (reported only, never written to state, not a sellable price): MARSBASE base_token_price_usd 0.0001825783831 (state last mark 0.0001806), Zelleinu 0.00007703259064 (state last mark 7.723e-05). Both come from pools with reserve_in_usd 0.0, so no quantity could be sold at them; the real exit value of both positions is not known from these answers.
+
+Non-negotiable 7 applies to both positions: their exits are not edited. No exit rule for a pool that no source lists is built.

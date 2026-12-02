@@ -511,7 +511,14 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   +0.006), 5 FAIL (max drawdown 0.370). Result backtest/results/bl39-max-momentum-v2.1-stage1/ (summary.json,
   legs.csv) + bl39-max-momentum-v2.1-stage1.attempt.json; every always-reported line verbatim in docs/NOTES.md
   "BL-39 stage 1 run".
-- Next step: BL-39 is retired by its stage 1 run (spec v2.1: "A stage that fails 2, 3 or 4 is retired"); stage 2
+- BL-51 (2026-12-02, evidence only, docs only, read-only probe, 12 public requests): the twin's two open positions
+  (MARSBASE 0x0b45...a24af and Zelleinu 0xa97d...0940, entered 2026-11-16) get no quote because DexScreener returns no
+  pair for the saved pool and none for the token on Base (HTTP 200, empty), so quote() returns None at adapters/base.py:539
+  and core/exits.py:54-56 logs EXIT HOLD no_quote every tick. GeckoTerminal shows both pools at reserve_in_usd 0.0 and 0
+  h24 transactions (dead by the owner's rule); its prices (0.0001826, 7.703e-05) are not sellable. Why DexScreener stopped
+  listing them is unverified (docs/NOTES.md "BL-51 probe").
+- Next step: the owner decides BL-51 from the probe; the exit rule is not built, and non-negotiable 7 applies to the
+  positions already open (their exits are not edited). BL-39 is retired by its stage 1 run (spec v2.1: "A stage that fails 2, 3 or 4 is retired"); stage 2
   (Mondays Sep 7 .. Oct 26) is never read and stays unspent; no "stage 1 pass" row, no stage 2 run, no rerun (Q12
   no_rerun: any rerun is its own reviewed story and never replaces the first result); no changed spec is ever tested
   on stage 1's weeks. Chat reads the verdict.
@@ -531,7 +538,7 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   its returns exist only in its stage 1 result, stage 2's weeks are unread); the execution design is researched in
   parallel (no wallet code). BL-38..BL-42 are candidates only (DECISIONS 2026-11-04). The owner checks the deployed site
   and the first Telegram daily summary with the BL-43 lines.
-- Last updated: 2026-12-01 (BL-39 stage 1 run).
+- Last updated: 2026-12-02 (BL-51 probe).
 
 ## 12. Glossary
 - Lead: a token the scanner found. Survivor: a lead that passed every hard skip.
