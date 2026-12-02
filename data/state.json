@@ -38,7 +38,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 148,
+        "no_quote_ticks": 149,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -57,7 +57,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 148,
+        "no_quote_ticks": 149,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -67,7 +67,7 @@
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 79
+    "ticks_since_buy": 80
   },
   "desk": {
     "cash": 50.0,
@@ -896,7 +896,8 @@
       },
       "0x0e03af10f2b8b6bbf6be0b4f6b4f29cd07aaf780": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 3.383e-06,
         "first_seen": "2026-12-02T07:23:17Z",
@@ -2464,7 +2465,9 @@
         "symbol": "National Oil Asset Fund"
       },
       "0x2677a76ba6b451cd67b4f3323b204625be762aad": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.001808,
         "first_seen": "2026-12-02T12:23:18Z",
         "sight_pair": "0x0be44808e74954d0aaa0340df195ade04fec5552194c5b1953d36abf807f41e0",
@@ -3887,7 +3890,9 @@
         "symbol": "VTC6\u26a1\ufe0f"
       },
       "0x3a8146e826c76c9133b1f11a517640ed1699a4c5": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.019,
         "first_seen": "2026-12-02T12:23:18Z",
         "sight_pair": "0x23c51c71ecd389eb180e8cf68cb8402d27bb7290289d743cc8a3e4dda8c40fc0",
@@ -4539,7 +4544,9 @@
         "symbol": "DRDM$"
       },
       "0x447588838992a3d11decb1e8d683993241af1e07": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.07043,
         "first_seen": "2026-12-02T12:23:18Z",
         "sight_pair": "0xc04d43f19e70e4aaa66c5172fe12bda53cc1f172a38b0cda80cb1cefe188e282",
@@ -5369,6 +5376,14 @@
         "sight_pair": "0x79c85bf0e67aedcb5e7e8ca1628d520d5f3c2a3f",
         "sight_qliq": 66988,
         "symbol": "SI"
+      },
+      "0xf078e615e198d7fbe7bf02f0cf5c139dab483dc9": {
+        "done": [],
+        "first_price": 9.423e-05,
+        "first_seen": "2026-12-02T13:23:18Z",
+        "sight_pair": "0x92bfe75c81d3d0b483440aa1746b79f93c03c7c51968f456f7c78bc90125561f",
+        "sight_qliq": 1,
+        "symbol": "LYX ECOSYSTEM "
       },
       "0xf6bc065ea6bca032218591e118e6f6e4eb30a1ac": {
         "done": [
@@ -10092,6 +10107,12 @@
         "reason": "real_depth",
         "symbol": "RITUAL",
         "until": "2026-12-03T04:58:17Z"
+      },
+      "0x2571591f5e9d287c356acfc9b959854eafa05b10": {
+        "at": "2026-12-02T13:23:18Z",
+        "reason": "real_depth",
+        "symbol": "FLOAT",
+        "until": "2026-12-03T13:23:18Z"
       },
       "0x25721b3fe3505c08d9454d005dd0988369698e99": {
         "at": "2026-12-01T16:48:23Z",
@@ -18492,6 +18513,12 @@
         "reason": "missing:liq_usd",
         "symbol": "LCRO",
         "until": "2026-12-03T09:13:25Z"
+      },
+      "0x7796038638270e655cc313babd264bcbb4a9fc01": {
+        "at": "2026-12-02T13:23:18Z",
+        "reason": "real_depth",
+        "symbol": "FFT",
+        "until": "2026-12-03T13:23:18Z"
       },
       "0x77a4cc48c91b2017eebd6fd8f01de2e430ac4235": {
         "at": "2026-12-02T07:58:18Z",
@@ -29761,6 +29788,12 @@
         "symbol": "CRYSTALSTONES",
         "until": "2026-12-03T08:48:21Z"
       },
+      "0xf078e615e198d7fbe7bf02f0cf5c139dab483dc9": {
+        "at": "2026-12-02T13:23:18Z",
+        "reason": "real_depth",
+        "symbol": "LYX ECOSYSTEM ",
+        "until": "2026-12-03T13:23:18Z"
+      },
       "0xf0bfbbdd5f1fbad15fb4f268034d1dae231270b6": {
         "at": "2026-12-02T01:13:17Z",
         "reason": "real_depth",
@@ -31168,9 +31201,9 @@
     },
     "watch": {
       "0x3a29b90a54f017e4dcd87db8675e0980f9e63b82": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2026-12-02T10:38:19Z",
-        "last_check": "2026-12-02T13:08:18Z",
+        "last_check": "2026-12-02T13:23:18Z",
         "symbol": "A\u200aB\u200aR"
       },
       "0x4183ee7a4661a601de5b365c64e97d29e2ab731e": {
@@ -31192,9 +31225,9 @@
         "symbol": "TRUMP2028"
       },
       "0xda7ad9dea9397cffddae2f8a052b82f1484252b3": {
-        "checks": 10,
+        "checks": 11,
         "first_seen": "2026-12-02T10:33:17Z",
-        "last_check": "2026-12-02T13:08:18Z",
+        "last_check": "2026-12-02T13:23:18Z",
         "symbol": "RIVER"
       }
     }
