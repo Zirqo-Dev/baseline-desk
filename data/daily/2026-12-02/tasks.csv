@@ -3528,3 +3528,16 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-12-02T17:08:19Z,desk,VERIFY,ACR,0x0a17d31917ffb58c1dc138aaa7aeab7b4f18530d,SKIP,real_depth,goplus=skipped until=2026-12-03T17:08:19Z b1=20 s1=2 b24=20 s24=2 liq=3132653 dex=uniswap:v4 qliq=117 pair_age=7 token_age=7
 2026-12-02T17:08:19Z,baseline,EXECUTE,ABR,0x3aa93c212718ac6e7b2cf71234a282713be21611,SKIP,loss_halt,"seed=202612021708 eligible=3 pick=1 pool=0cd920,3aa93c,52d10d desk=WATCH launchpad=other"
 2026-12-02T17:08:19Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=6 new=8 checked=14 passed=0 bought=0 held=0 deferred=0 dex_only=10 goplus=4 requests=26 secs=10.1 bl_positions=2 bl_due=1 bl_eligible=3 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=26 labels_done=26 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-12-02T17:13:22Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=195
+2026-12-02T17:13:22Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=195
+2026-12-02T17:13:22Z,desk,VERIFY,ABR,0x2d4d1acbc914a1e0d3c24952108bd8da670ed45a,WATCH,goplus_not_ready,"first_seen=2026-12-02T16:03:18Z checks=5 pending=honeypot,buy_tax_pct,sell_tax_pct,top10_pct,lp_locked_pct b1=8 s1=1 b24=18 s24=5 liq=261470 dex=uniswap:v4 qliq=260704 pair_age=72 token_age=72"
+2026-12-02T17:13:22Z,desk,VERIFY,ARB,0x53da26d85af0f3736b02cd91c4c90a126b00f958,WATCH,goplus_not_ready,"first_seen=2026-12-02T16:38:19Z checks=3 pending=dev_pct,top10_pct,lp_locked_pct b1=38 s1=1 b24=38 s24=1 liq=59885 dex=uniswap:v2 qliq=29955 pair_age=38 token_age=38"
+2026-12-02T17:13:22Z,desk,VERIFY,DISNAP,0xb2000000000000000000000adfebb7e0ee127616,SKIP,real_depth,goplus=skipped until=2026-12-03T17:13:22Z
+2026-12-02T17:13:22Z,desk,VERIFY,FLOAT,0x884aaf683f82a2988e49da3a637a23fdc9cb1978,SKIP,real_depth,goplus=skipped until=2026-12-03T17:13:22Z
+2026-12-02T17:13:22Z,desk,VERIFY,DEXDATA,0xac6ab0d6b2fd4c2dd99b90c4b567a0c4f2237118,SKIP,missing:liq_usd,goplus=skipped until=2026-12-03T17:13:22Z
+2026-12-02T17:13:22Z,desk,VERIFY,DISNAP,0xb2000000000000000000005ef2d85fb3acaa5477,SKIP,real_depth,goplus=skipped until=2026-12-03T17:13:22Z
+2026-12-02T17:13:22Z,desk,VERIFY,IP,0x2fabdb1ec4366635ea446ab615428a1a868ce35d,SKIP,real_depth,goplus=skipped until=2026-12-03T17:13:22Z
+2026-12-02T17:13:22Z,desk,VERIFY,SPACEX,0xb00013ab4285026f8cec4822df61743b528cdee4,SKIP,real_depth,goplus=skipped until=2026-12-03T17:13:22Z
+2026-12-02T17:13:22Z,desk,VERIFY,BURGER,0x7f0b430bc7fe94fc490adeab8999c92390d61e27,SKIP,missing:price,goplus=skipped until=2026-12-03T17:13:22Z
+2026-12-02T17:13:22Z,baseline,EXECUTE,ARB,0x53da26d85af0f3736b02cd91c4c90a126b00f958,SKIP,loss_halt,"seed=202612021713 eligible=2 pick=1 pool=2d4d1a,53da26 desk=WATCH launchpad=other"
+2026-12-02T17:13:22Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=2 new=7 checked=9 passed=0 bought=0 held=0 deferred=0 dex_only=7 goplus=2 requests=19 secs=6.3 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=1 labels_done=1 labels_calls=1 live=ok alerts=none alerts_sent=0
