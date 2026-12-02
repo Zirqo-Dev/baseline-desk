@@ -53,7 +53,7 @@ VERIFY   core/verify.py universe_skip() the universe both books share (BL-31): d
 VERIFY   core/leads.py             24h skip memory + GoPlus watchlist ("leads" in data/state.json)
 VERIFY   prompts/x_read.py         optional Grok X-read (GROK_ENABLED, GROK_DAILY_CAP)   -> GO or SKIP
 EXECUTE  core/desk.py              limits -> size off balance -> paper fill minus friction
-EXIT     core/exits.py             liquidity pull, hard stop, ladder, trail, time stop
+EXIT     core/exits.py             liquidity pull, hard stop, ladder, trail, time stop; no_quote_dead (BL-51)
 BASELINE core/baseline.py          random twin, book "baseline": 1 random lead every 12 ticks from universe_skip() (BL-8, BL-31)
 BOOK     core/book.py              weekly refill to 50 USD cash, both books, BOOK REFILL rows, never P&L (BL-31)
 REPORT   core/report.py            desk vs random baseline -> data/report.json, in the tick on the UTC day roll
@@ -321,7 +321,7 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   terminal and Paper equity card byte-identical (screenshots and sha256 pins). Telegram daily adds "<book> refilled +$x
   (not P&L)" (from state.json report.equity), "Gate B since ... · random N closes · kill at 200" and a per-trade line per
   book; every BL-3 line stays; no BL-34 line (core/ never reads backtest/, test) (docs/NOTES.md "BL-43").
-  Tests: stdlib unittest, `python -m unittest` (702 pass on 3.13.18).
+  Tests: stdlib unittest, `python -m unittest` (720 pass on 3.13.18).
 - cron-job.org token "baseline-desk cron" (it dispatches tick.yml and costs.yml) EXPIRES Thu 2027-01-21: renew by early
   January or the desk and the cost meter stop silently.
 - Technical detail per card, GoPlus diagnosis, BL-20 budget and full open items: docs/NOTES.md.
@@ -517,8 +517,16 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   and core/exits.py:54-56 logs EXIT HOLD no_quote every tick. GeckoTerminal shows both pools at reserve_in_usd 0.0 and 0
   h24 transactions (dead by the owner's rule); its prices (0.0001826, 7.703e-05) are not sellable. Why DexScreener stopped
   listing them is unverified (docs/NOTES.md "BL-51 probe").
-- Next step: the owner decides BL-51 from the probe; the exit rule is not built, and non-negotiable 7 applies to the
-  positions already open (their exits are not edited). BL-39 is retired by its stage 1 run (spec v2.1: "A stage that fails 2, 3 or 4 is retired"); stage 2
+- BL-51 built (2026-12-02, the owner's choice A, DECISIONS): positions entered from now on carry no_quote_exit and
+  close at 0 USD (EXIT SELL no_quote_dead, -100%) after NO_QUOTE_DEAD_TICKS = 12 (core/config.py) ticks in a row with
+  no quote (no price or no liq_usd; a fallback quote is a quote), desk and twin alike, counted like liq_pull. Positions
+  open at the deploy (no mark) are never sold (non-negotiable 7) and are valued at 0 in liq_value, live.json
+  (no_quote: true) and report after 12 such ticks, display only. State per position: no_quote_exit, no_quote_ticks;
+  HOLD no_quote rows carry no_quote_ticks=N. Hypothesis in LEARNINGS (docs/NOTES.md "BL-51").
+  Known gap: quote() also returns None on a fetch error (429, 5xx, timeout: adapters/base.py:526 and :536), so a DexScreener outage of 1 h or more counts toward no_quote_dead and would close new positions at -100% in both books. Paper only; fix in its own story before any real money (before-live list).
+- Next step: chat checks the first ticks after the BL-51 deploy (HOLD no_quote rows count no_quote_ticks up to 12; then
+  the twin's live.json value about 10.57 USD lower, MARSBASE and Zelleinu still open with no_quote: true, no SELL row
+  for them). BL-39 is retired by its stage 1 run (spec v2.1: "A stage that fails 2, 3 or 4 is retired"); stage 2
   (Mondays Sep 7 .. Oct 26) is never read and stays unspent; no "stage 1 pass" row, no stage 2 run, no rerun (Q12
   no_rerun: any rerun is its own reviewed story and never replaces the first result); no changed spec is ever tested
   on stage 1's weeks. Chat reads the verdict.
@@ -538,7 +546,7 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   its returns exist only in its stage 1 result, stage 2's weeks are unread); the execution design is researched in
   parallel (no wallet code). BL-38..BL-42 are candidates only (DECISIONS 2026-11-04). The owner checks the deployed site
   and the first Telegram daily summary with the BL-43 lines.
-- Last updated: 2026-12-02 (BL-51 probe).
+- Last updated: 2026-12-02 (BL-51 built).
 
 ## 12. Glossary
 - Lead: a token the scanner found. Survivor: a lead that passed every hard skip.

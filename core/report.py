@@ -80,9 +80,18 @@ def liq_value(book):
 
 def sell_value(p):
     """(fill, pct) of selling all of position p at its last quote now (BL-32: friction.exit_depth() on the last
-    mark's qliq, else the entry qliq, else thin_pct). report.liq_value() and live.json share it."""
+    mark's qliq, else the entry qliq, else thin_pct). report.liq_value() and live.json share it.
+    BL-51 (display only): a position with no quote for config.NO_QUOTE_DEAD_TICKS ticks in a row is worth 0 (fill 0)."""
+    if no_quote_dead(p):
+        return 0.0, 100.0
     depth, _ = friction.exit_depth(p.get("last_qliq"), p.get("entry_qliq"))
     return friction.sell_fill(p["last_price"], p["qty"], depth, p["launchpad"])
+
+
+def no_quote_dead(p):
+    """BL-51: True once position p had no quote for config.NO_QUOTE_DEAD_TICKS ticks in a row (state no_quote_ticks).
+    Only a position open at the BL-51 deploy (no no_quote_exit mark) stays open like this; it is never sold."""
+    return p.get("no_quote_ticks", 0) >= config.NO_QUOTE_DEAD_TICKS
 
 
 GATE_RESTART = "BL-32"  # report state "gate_restart": the last Gate B restart that ran (BL-32)

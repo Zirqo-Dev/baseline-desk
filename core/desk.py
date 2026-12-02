@@ -117,6 +117,7 @@ def buy(book, address, facts, now, note="", buy_note=""):
         "last_price": facts["price"], "peak_price": facts["price"],
         "ladder_done": [],
         "entry_qliq": qliq,  # BL-27 display; BL-32: the exit friction's fallback depth (no exit rule reads it)
+        "no_quote_exit": True,  # BL-51: entered under no_quote_dead; a position without it was open at the deploy
     }
     book.positions[address] = pos
     book.trade(now, {"side": "BUY", "symbol": sym, "address": address, "qty": qty,

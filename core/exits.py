@@ -43,8 +43,12 @@ def check(book, quote, now):
 
     quote(address) -> {"price": float, "liq_usd": float, "source": "pool" | "fallback", "qliq"} or None.
     qliq (BL-32) prices the sell's friction only; no exit rule reads it (liq_pull still reads liq_usd).
-    A missing number means HOLD (reason "no_quote"); the position is checked again next run.
+    A missing number means HOLD (reason "no_quote", detail no_quote_ticks=N); the position is checked again next run.
     A fallback quote (our pool is gone) adds "quote=fallback" to the EXIT row and the trade row.
+    BL-51: no_quote_ticks counts ticks in a row with no price or no liq_usd (a fallback quote is a quote and resets it
+    to 0). A position marked no_quote_exit at entry closes at quote 0 (no_quote_dead, -100%) on its
+    config.NO_QUOTE_DEAD_TICKS-th; an unmarked one (open at the deploy) is never sold: non-negotiable 7, its exits stay
+    as they were, and report.sell_value() values it at 0 (display only).
     Returns the number of SELL rows logged (BL-27's live.json last_tick.exits; nothing reads it for a decision).
     """
     sold = 0
@@ -53,8 +57,16 @@ def check(book, quote, now):
         q = quote(address) or {}
         price, liq = q.get("price"), q.get("liq_usd")
         if price is None or liq is None:
-            book.task(now, "EXIT", pos["symbol"], address, "HOLD", "no_quote")
+            n = pos["no_quote_ticks"] = pos.get("no_quote_ticks", 0) + 1
+            if pos.get("no_quote_exit") and n >= config.NO_QUOTE_DEAD_TICKS:
+                desk.sell(book, address, 0.0, None, "no_quote_dead", None, now, intended=0.0)
+                book.task(now, "EXIT", pos["symbol"], address, "SELL", "no_quote_dead",
+                          f"pct=-100.00 intended=0 quote=0 no_quote_ticks={n}")
+                sold += 1
+                continue
+            book.task(now, "EXIT", pos["symbol"], address, "HOLD", "no_quote", f"no_quote_ticks={n}")
             continue
+        pos["no_quote_ticks"] = 0
         note = "quote=fallback" if q.get("source") == "fallback" else ""
         book.mark(address, price, liq, q.get("qliq"))
         pct = (price / pos["entry_fill"] - 1) * 100

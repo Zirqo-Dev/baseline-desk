@@ -3443,3 +3443,50 @@ Classification, by the owner's rule (alive elsewhere = pool exists, reserve > 0 
 What a GeckoTerminal-based mark would be now (reported only, never written to state, not a sellable price): MARSBASE base_token_price_usd 0.0001825783831 (state last mark 0.0001806), Zelleinu 0.00007703259064 (state last mark 7.723e-05). Both come from pools with reserve_in_usd 0.0, so no quantity could be sold at them; the real exit value of both positions is not known from these answers.
 
 Non-negotiable 7 applies to both positions: their exits are not edited. No exit rule for a pool that no source lists is built.
+
+
+## BL-51
+
+Built 2026-12-02 from the BL-51 probe (above) and the owner's choice A; DECISIONS 2026-12-02 BL-51; hypothesis in
+docs/LEARNINGS.md (2026-W49).
+
+Design:
+- Marker: core/desk.py buy() stores `no_quote_exit: true` on every new position. Both books buy through desk.buy()
+  (the twin via core/baseline.py), so the desk and the twin are marked alike. A position without the key was open at
+  the BL-51 deploy.
+- Counter: core/exits.py check() keeps `no_quote_ticks` per position. A tick where quote() gives no price or no
+  liq_usd adds 1; a quote (a fallback quote counts: it carries both numbers) sets it to 0. No backfill: positions open
+  at the deploy start at 0 with the first tick after it.
+- The number: `NO_QUOTE_DEAD_TICKS = 12` in core/config.py, beside EXIT (the owner sets numbers there). It is not in
+  live.json's "exit" block (live.EXIT_KEYS unchanged; test).
+- Marked position at 12: desk.sell() at quote 0, intended 0, liq_usd empty: fill 0, proceeds 0, pnl = minus the
+  remaining cost (after any ladder), one trades.csv SELL row reason no_quote_dead (the friction_pct column is the
+  normal sell friction on a 0 USD side; with no qliq at all it is base + thin_pct and the note reads
+  impact_pct=na qliq=na qliq_src=none; no error), one tasks.csv EXIT SELL no_quote_dead row with detail
+  `pct=-100.00 intended=0 quote=0 no_quote_ticks=12`, the BL-31 re-entry cooldown like any exit. report.book_stats()
+  and per_trade() count it like liq_pull (exits_by_rule gets the key through .get(); report.RULES unchanged, so the
+  key appears once it first happens, and the site's rule list is unchanged). The desk SELL alert fires from these rows
+  ("price -100.00%").
+- Unmarked position at 12 or more: never sold, exits untouched (non-negotiable 7), still EXIT HOLD no_quote every
+  tick. report.no_quote_dead(p) (no_quote_ticks >= 12) makes report.sell_value() return fill 0, so report.liq_value()
+  (book value, report.json, the equity entry at the day roll) and live.json's position value_usd and book value_usd
+  are 0 for it; its live.json entry adds `no_quote: true`. Display only: Book.value() (the loss halt) still uses the
+  last mark, and no rule reads the flag. When a quote returns the counter resets and the value comes back.
+- Logging: every EXIT HOLD no_quote row now carries detail `no_quote_ticks=N` (logging only; reason and row count
+  unchanged; report._kv() and alerts read the same rows, test).
+
+- Known gap: quote() also returns None on a fetch error (429, 5xx, timeout: adapters/base.py:526 and :536), so a DexScreener outage of 1 h or more counts toward no_quote_dead and would close new positions at -100% in both books. Paper only; fix in its own story before any real money (before-live list).
+
+State keys (data/state.json, per position): `no_quote_exit` (true, set at entry from BL-51 on) and `no_quote_ticks`
+(int, set by the first exits.check() after the deploy).
+
+Expected effect: the twin's two positions open at the deploy (MARSBASE and Zelleinu, both no_quote since their pools
+emptied) reach 12 no-quote ticks within about 1 h of the deploy; from then the twin's displayed value (live.json,
+report value) drops by about 10.57 USD, their frozen marks. They stay open and keep logging HOLD no_quote; no SELL
+row, no P&L, no change to per-trade stats or Gate B counts for them.
+
+Tests: tests/test_bl51.py (18): marker in both books, counter +1 (no price, no liq_usd, None) and reset, a fallback
+quote resets, an old position starts at the deploy, HOLD rows parse as before, a marked position closes on the 12th
+tick at 0 (desk and twin), the no-qliq close, stats/per-trade/alert, an unmarked position never sold and valued at 0
+(exits unchanged), the value before 12 and after a quote returns, live.json value 0 and no_quote: true, the day-roll
+equity entry, state round-trip, live.json exit block unchanged. Suite 720.

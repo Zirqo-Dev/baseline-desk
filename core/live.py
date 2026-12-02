@@ -42,7 +42,7 @@ def position(address, p, now):
     fill, _ = report.sell_value(p)  # BL-32: same depth rule as report.liq_value()
     value, entry = p["qty"] * fill, _t(p["entry_ts"])
     qliq = p.get("entry_qliq")
-    return {
+    out = {
         "symbol": p["symbol"], "address": address, "entry_ts": p["entry_ts"],
         "age_min": max(0, int((now - entry).total_seconds() // 60)),  # never negative on a skewed clock
         "cost_usd": round(cost, 4), "value_usd": round(value, 4),
@@ -52,6 +52,9 @@ def position(address, p, now):
         "ladders_done": [f"ladder_{i + 1}" for i in sorted(p["ladder_done"])],
         "time_stop_at": ts(entry + timedelta(minutes=config.EXIT["time_stop_min"])),
     }
+    if report.no_quote_dead(p):  # BL-51, display only: valued at 0 above, never sold
+        out["no_quote"] = True
+    return out
 
 
 def book_card(b, now):

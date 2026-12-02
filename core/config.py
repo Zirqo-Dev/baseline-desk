@@ -44,6 +44,8 @@ EXIT = {
     "time_stop_min_pct": 10,
     "liq_drop_pct": 40,
 }
+NO_QUOTE_DEAD_TICKS = 12  # BL-51: ticks in a row with no quote; a position entered after BL-51 closes at 0 (no_quote_dead),
+                          # one open at the BL-51 deploy is never sold but valued at 0 (display only)
 
 # Friction per side (CLAUDE.md section 6; BL-32): base_pct + launchpad pool fee + price impact 100 x side USD / qliq
 FRICTION = {
