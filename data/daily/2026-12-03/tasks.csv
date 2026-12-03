@@ -1039,3 +1039,10 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-12-03T08:03:19Z,desk,VERIFY,SABR,0x4438c5e641ac51cfaf88fcaca0222267bcf192eb,SKIP,real_depth,goplus=skipped until=2026-12-04T08:03:19Z b1=6 s1=0 b24=6 s24=0 liq=147395 dex=uniswap:v4 qliq=5 pair_age=10 token_age=10
 2026-12-03T08:03:19Z,baseline,EXECUTE,NOF,0x286669c0a0238f57cbd5b2f2583ed47074f10e3d,SKIP,size,seed=202612030803 eligible=1 pick=0 pool=286669 desk=WATCH launchpad=other
 2026-12-03T08:03:19Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=2 new=6 checked=8 passed=0 bought=0 held=0 deferred=0 dex_only=7 goplus=1 requests=17 secs=3.9 bl_positions=2 bl_due=1 bl_eligible=1 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=5 labels_done=5 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-12-03T08:08:19Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=374
+2026-12-03T08:08:19Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=374
+2026-12-03T08:08:19Z,desk,VERIFY,SBAR,0xd78217e96fa7d385359a7a7757506428d9b3c792,WATCH,goplus_not_ready,"first_seen=2026-12-03T08:08:19Z checks=1 pending=mint_open,freeze_or_blacklist,honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct,risk_flags b1=6 s1=0 b24=6 s24=0 liq=48325 dex=uniswap:v2 qliq=24173 pair_age=4 token_age=4"
+2026-12-03T08:08:19Z,desk,VERIFY,LAPTOP,0xc18a348ff0fa5e5bbdb7c79b9c6e61cf464fdb6d,SKIP,real_depth,goplus=skipped until=2026-12-04T08:08:19Z
+2026-12-03T08:08:19Z,desk,VERIFY,VRF,0xefe6a54e91283aea099ad21ccfa0fac880f4118d,SKIP,missing:liq_usd,goplus=skipped until=2026-12-04T08:08:19Z
+2026-12-03T08:08:19Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
+2026-12-03T08:08:19Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=3 checked=3 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=1 requests=11 secs=2.6 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=none labels_due=0 labels_done=0 labels_calls=0 live=ok alerts=none alerts_sent=0
