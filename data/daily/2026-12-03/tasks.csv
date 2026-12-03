@@ -1999,3 +1999,10 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-12-03T14:18:19Z,desk,VERIFY,,0x9e37a45d17e34b1dbc40322bb533db8801b5753f,SKIP,missing:symbol,goplus=skipped until=2026-12-04T14:18:19Z
 2026-12-03T14:18:19Z,baseline,EXECUTE,INO,0x67e595e6ca38dacc09ee837fa5f322f2aef2d777,SKIP,size,"seed=202612031418 eligible=2 pick=1 pool=4c3d61,67e595 desk=WATCH launchpad=other"
 2026-12-03T14:18:19Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=21 rechecks=3 new=2 checked=5 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=3 requests=16 secs=8.0 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=3 labels_done=3 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-12-03T14:23:20Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=449
+2026-12-03T14:23:20Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=449
+2026-12-03T14:23:20Z,desk,VERIFY,LaBRADOR,0xe12a2623def96addba26b1302dc55b14ced54777,WATCH,goplus_not_ready,"first_seen=2026-12-03T14:23:20Z checks=1 pending=honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct b1=78 s1=42 b24=78 s24=42 liq=21279 dex=uniswap:v4 qliq=10640 pair_age=15 token_age=15"
+2026-12-03T14:23:20Z,desk,VERIFY,ORVYN,0x8d024a1d8f47d44e56478b0df83222cf754dcccc,SKIP,real_depth,goplus=skipped until=2026-12-04T14:23:20Z
+2026-12-03T14:23:20Z,desk,VERIFY,LaBRADOR,0x20c343554d5fb30000bf012f680d75b43d974777,SKIP,missing:liq_usd,goplus=skipped until=2026-12-04T14:23:20Z
+2026-12-03T14:23:20Z,baseline,EXECUTE,LaBRADOR,0xe12a2623def96addba26b1302dc55b14ced54777,SKIP,size,seed=202612031423 eligible=1 pick=0 pool=e12a26 desk=WATCH launchpad=other
+2026-12-03T14:23:20Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=3 checked=3 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=1 requests=12 secs=3.8 bl_positions=2 bl_due=1 bl_eligible=1 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=19 labels_done=19 labels_calls=1 live=ok alerts=none alerts_sent=0
