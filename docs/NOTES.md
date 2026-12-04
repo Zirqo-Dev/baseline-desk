@@ -3490,3 +3490,129 @@ quote resets, an old position starts at the deploy, HOLD rows parse as before, a
 tick at 0 (desk and twin), the no-qliq close, stats/per-trade/alert, an unmarked position never sold and valued at 0
 (exits unchanged), the value before 12 and after a quote returns, live.json value 0 and no_quote: true, the day-roll
 equity entry, state round-trip, live.json exit block unchanged. Suite 720.
+
+
+## BL-52 gate
+- Step 0, counts only (2026-12-04, the owner's go; spec v1.2's entry rule): python -m tools.bl52 --count. Read: the
+  development days' tasks.csv (desk VERIFY rows of the logging set, Oct 31 - Nov 7, cut 2026-11-08T00:00Z) and the
+  eight development-day candle files, from those only line metadata and candle start times (every other candle value is
+  dropped as the line is loaded; outcomes.csv is not read). No price, return, P&L or OHLC value was read, computed or
+  printed. Run under an open() seal guard (backtest/liquid/, backtest/costs/, backtest/results/, candle files and
+  data/daily/ after 2026-11-07 refused): 0 hits.
+- The tool's output, verbatim:
+
+  ```
+  BL-52 counts-only gate (development days 2026-10-31 .. 2026-11-07, cut 2026-11-08T00:00Z; tasks.csv check rows and candle start times only)
+  candle files: 2026-10-31.open.jsonl.gz 2026-11-01.open.jsonl.gz 2026-11-02.open.jsonl.gz 2026-11-03.open.jsonl.gz 2026-11-04.open.jsonl.gz 2026-11-05.open.jsonl.gz 2026-11-06.jsonl.gz 2026-11-07.jsonl.gz
+
+  Check rows surviving each filter (cumulative, rows):
+  | day        | check rows | qliq>=10k | s1>0 | pool age 0.25-48h | asset ok | match ok | missing pool age |
+  |------------|------------|-----------|------|-------------------|----------|----------|------------------|
+  | 2026-10-31 |       1438 |       236 |  142 |                47 |       47 |       47 |               84 |
+  | 2026-11-01 |       1527 |       231 |  155 |                47 |       47 |       47 |              100 |
+  | 2026-11-02 |       1972 |       237 |  158 |                63 |       63 |       63 |               77 |
+  | 2026-11-03 |       2074 |       266 |  178 |               154 |      154 |      154 |                0 |
+  | 2026-11-04 |       1845 |       365 |  294 |               243 |      243 |      243 |                0 |
+  | 2026-11-05 |       1804 |       572 |  380 |               361 |      361 |      361 |                0 |
+  | 2026-11-06 |       1094 |       495 |  303 |                31 |       31 |       31 |              239 |
+  | 2026-11-07 |        451 |       316 |  146 |                32 |       32 |       32 |              102 |
+  | total      |      12205 |      2718 | 1756 |               978 |      978 |      978 |              602 |
+
+  Same, by match class of the row's own line (missing pool age counted after s1>0):
+  | match class | check rows | qliq>=10k | s1>0 | pool age 0.25-48h | asset ok | match ok | missing pool age |
+  |-------------|------------|-----------|------|-------------------|----------|----------|------------------|
+  | exact       |       1906 |      1045 |  690 |                43 |       43 |       43 |              602 |
+  | single      |       9585 |      1371 |  900 |               811 |      811 |      811 |                0 |
+  | age         |        674 |       263 |  131 |               124 |      124 |      124 |                0 |
+  | dex         |          0 |         0 |    0 |                 0 |        0 |        0 |                0 |
+  | guess       |         40 |        39 |   35 |                 0 |        0 |        0 |                0 |
+  | other       |          0 |         0 |    0 |                 0 |        0 |        0 |                0 |
+  | none        |          0 |         0 |    0 |                 0 |        0 |        0 |                0 |
+
+  Entries (first row per address passing every filter), by the entry row's day:
+  | day        | entries (addresses) | no_data | no_fill | fills | off-grid fills | covered fills | sight_fallback |
+  |------------|---------------------|---------|---------|-------|----------------|---------------|----------------|
+  | 2026-10-31 |                  12 |       0 |       4 |     8 |              0 |             8 |              1 |
+  | 2026-11-01 |                   6 |       0 |       0 |     6 |              0 |             6 |              0 |
+  | 2026-11-02 |                   7 |       0 |       0 |     7 |              0 |             7 |              0 |
+  | 2026-11-03 |                  23 |       0 |       0 |    23 |              0 |            23 |              2 |
+  | 2026-11-04 |                  34 |       0 |       0 |    34 |              0 |            34 |              0 |
+  | 2026-11-05 |                  60 |       0 |       1 |    59 |              0 |            12 |              0 |
+  | 2026-11-06 |                   0 |       0 |       0 |     0 |              0 |             0 |              0 |
+  | 2026-11-07 |                   3 |       0 |       0 |     3 |              0 |             0 |              0 |
+  | total      |                 145 |       0 |       5 |   140 |              0 |            90 |              3 |
+
+  Entries by match class:
+  | match class | entries (addresses) | no_data | no_fill | fills | off-grid fills | covered fills | sight_fallback |
+  |-------------|---------------------|---------|---------|-------|----------------|---------------|----------------|
+  | exact       |                   3 |       0 |       0 |     3 |              0 |             0 |              0 |
+  | single      |                 117 |       0 |       5 |   112 |              0 |            90 |              3 |
+  | age         |                  25 |       0 |       0 |    25 |              0 |             0 |              0 |
+
+  10% park rule: otherwise-eligible addresses with a covered fill 111; skipped for missing pool age 21 (18.9%)
+  covered fills: 90 (>= 30: wait for the owner's build)
+  ```
+
+- Why coverage stops on Nov 5: the Oct 31 - Nov 5 candle files are .open files fetched about Nov 6 22:39 - Nov 7
+  02:52Z, and a line ends at min(sight + 7 d, fetch time) (tools/candles.py:327), so only 12 of the 59 Nov 5 fills
+  are covered and none on Nov 6 - 7. All 90 covered fills are class single (exact and age: 0 covered; age lines exist
+  only from Nov 5). All missing pool age is class exact (602 rows: exact lines with no GeckoTerminal pool_created). The
+  asset filter removed 0 rows: asset tokens are gate kills (goplus=skipped), never logging-set check rows.
+- The 10% park rule fires (21 of 111 otherwise-eligible addresses with a covered fill, 18.9%), so the verdict can only
+  be killed or parked (the owner's decision (e), DECISIONS 2026-12-03). Off-grid fills 0; sight_fallback 3.
+
+## BL-52
+- Build (2026-12-04, the owner's "build"; spec v1.2 with the owner's two wording changes): tools/bl52.py, offline,
+  stdlib, by hand only, never on the tick path (core/ never imports it, test). tools/backtest.py is unchanged
+  (sha256 70c1322ff7ab..., pinned by tests/test_bl52.py, and bl52 assigns no backtest attribute), so BL-34's outputs
+  cannot move. No --run in this story.
+- Spec frozen: backtest/specs/bl52-exit-screen-v1.2.md, sha256
+  01354130337fbe6d4da697b71b4043c7ead394df5d697a7dd51ea586e78980bc (pinned as SPEC_SHA256 in the tool). It is the
+  owner's v1.2 text verbatim with two replacements before the freeze: the silence sentence ("a candle starting at the
+  stamp is a trade at the stamp (silence 0, its open is the sale price)") and the Reviews line ("one wording change
+  before the freeze (silence edge, the owner, 2026-12-03)").
+- Entries: select() applies the entry rule of the gate above (cumulative funnel, first row per address passing every
+  filter); the decision's own line = backtest.Candles.pick(address, t, the row's first_seen, else its ts). Entries are
+  frozen once (address, check row, line, fill) and R, H1 and H2 run on exactly those, through backtest.simulate()
+  (unchanged), on the normal path and the close-only path (the backtest.py:846 transform, close_only()). A run stops
+  (Bug) on an off-grid fill, a pending trade, or a fill or line that differs from the frozen entry.
+- Exits (EXITS): R = core/config.py EXIT (test: equal today) + max_hold_h 48; H1 = R without time_stop_min and
+  time_stop_min_pct; H2 = ladder [[100, 0.5]], trail 25, no time stop; all three -25% hard stop, liq_drop_pct 40,
+  max hold 48 h. liq_pull reads the logged total liquidity after the decision (View.last "liq"), as sim_trade().
+- Fees (class Fees): per side friction.side_pct(side USD, depth, "other") + 1% flat: the buy at the check row's
+  qliq, each sale at the depth simulate() passes (friction.exit_depth(): View.last "qliq" after the fill, incl. a
+  label's best_qliq, else the entry qliq); the sell side capped at 100%.
+- Silence (silence_of(), value()): at a time_stop or max_hold sale, 0 when a candle starts at the stamp, else the
+  stamp minus the end (start + 300 s) of the last candle that ended at or before it; over 6 h (strictly) = that sale's
+  proceeds are 0 on the verdict path (pnl_verdict), the last-close value kept (pnl_last_close). Applied on both paths
+  (the owner, 2026-12-03). Earlier ladder sales are never zeroed.
+- Verdict (verdict()), per hypothesis: (0) under 30 paired closed fills = parked; (1) killed if any of own mean <= 0,
+  own mean without its top 2 <= 0, paired mean (H - R) <= 0, paired mean without the 2 largest differences <= 0 holds
+  on the normal or the close-only path (unrounded); (2) else survives, unless the missing-pool-age share is over 10%
+  (then parked). Reported, never the verdict: the same tests at last-close values and any flip, the H1 no-bite line
+  (H1's closed entries ending max_hold, zeroed ones included, per path; "follows" only when under 10% on both
+  paths), exit-reason mix, median hold, zeroed sales, timed exits with 1-6 h of silence, entry statuses per day,
+  missing pool age and match-class skips by class, asset skips, sight_fallback, the park-rule numbers.
+- Run gate (refusal(), as tools/bl39.py), the first failing step wins: the spec exists and hashes to SPEC_SHA256; a
+  docs/DECISIONS.md BL-52 row whose decision cell starts "run approved" and is marked "(the owner)"; that row names
+  "tools/bl52.py sha256 <12+ hex>" and "spec sha256 <12+ hex>" of the current files; no
+  backtest/results/bl52-exit-screen-v1.2/; no attempt record (bl52-exit-screen-v1.2.attempt.json beside it: an aborted
+  attempt refuses a retry). Only the spec and the tool are hashed and DECISIONS read before the gate passes (test, open()
+  spy). run() writes the attempt record (mode x: tool and spec sha256, git HEAD, the approval row) before the first data
+  read, then summary.json and sales.csv (every sale leg, both paths, all three books) in a folder made once.
+  --check prints the hashes and the gate's answer and reads no data file.
+- Tests: tests/test_bl52.py (35, fixtures in temp dirs): backtest.py pin and no patching; the spec bytes, its two
+  replaced sentences; core never imports bl52; R = config EXIT, H1 and H2 exits; fees 3 + 1 + impact, the 100% cap,
+  sale depth exit vs entry; same entries for all three; the entry rule's first passing row and every filter; no_fill,
+  no_coverage and the exact coverage edge; an off-grid fill stops the run; a pending trade or a moved fill stops it;
+  sight_fallback; rungs at the rung level, 0.33 for R and H1, 0.5 for H2; R's time stop vs H1/H2 max hold; liq_pull
+  identical in all three; the close-only transform and a wick that stops only the normal path; silence edges (a candle
+  at the stamp = 0 and its open is the price, ended exactly at the stamp = 0, 6 h not zeroed, 47 h zeroed, both paths,
+  a rung kept when the rest is zeroed); verdict order (parked under 30 first, exactly 10% survives, 18.9% parks, a
+  close-only-only kill, each kill test, unrounded, last-close flips); the no-bite line counting a zeroed cap exit; the
+  park-rule share; --count never reads a candle value other than its start time (tripwire) nor outcomes.csv; only
+  development days opened; every gate refusal opens no data file and creates nothing; the attempt record before the
+  first data read, the result once, a stopped run keeps its attempt and refuses a retry; --check reads no data.
+- Suite under the seal guard (stdlib unittest, Python 3.13.18): before 720 run, 708 pass, 12 blocked by the seal;
+  after 755 run, 743 pass, 12 blocked by the seal (the same 12 tests and paths: test_bl39 4, test_costs 5,
+  test_snapshot 2, test_bl43 1; they open closed paths), 0 other.

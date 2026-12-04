@@ -84,6 +84,11 @@ BL39     tools/bl39.py              by hand only (BL-39): the spec v2.1 run tool
                                    names "tools/bl39.py sha256 <12 hex>"; an attempt record before the first data read,
                                    an aborted attempt refuses a retry; each stage once -> backtest/results/; --check prints
                                    hashes and timestamps only; CHOICES filled (the owner, 2026-11-24); peek guard
+BL52     tools/bl52.py              by hand only (BL-52): spec v1.2 exit screen (R vs H1-short vs H2, 48 h paired, kill only)
+                                   on development days Oct 31 - Nov 7 cut at Nov 8, offline, stdlib; reuses backtest.py
+                                   unchanged (sha256 70c1322ff7ab pinned); --count (line metadata + candle start times only),
+                                   --check, --run once after a DECISIONS BL-52 "run approved" row (the owner) naming the tool
+                                   and spec sha256; attempt record before the first data read -> backtest/results/
 TICK     core/tick.py              one run: roll day (+report, +machine cards, then twin restart once + weekly refills),
                                    exits (desk, baseline), scan -> verify -> buy, baseline buy,
                                    outcome labels (own try), live.json (own try, not on a crash), alerts (own try, also on a crash),
@@ -92,13 +97,15 @@ TICK     core/tick.py              one run: roll day (+report, +machine cards, t
 Folders:
 - core/: config.py, book.py, desk.py, verify.py, leads.py, exits.py, friction.py, tick.py, baseline.py, report.py, labels.py, live.py, alerts.py
 - tools/: replay.py (BL-29, offline replay by hand), backtest.py and candles.py (BL-33), liquid.py (BL-39 part 1),
-  costs.py + costprobe.sol + costprobe.hex (BL-45), snapshot.py (BL-46), bl39.py (BL-39 run tool); never imported by core/,
+  costs.py + costprobe.sol + costprobe.hex (BL-45), snapshot.py (BL-46), bl39.py (BL-39 run tool), bl52.py (BL-52 exit screen); never imported by core/,
   never on the tick path
 - backtest/: candles/ (<sight-day>.jsonl.gz written once when its 7-day windows closed, <day>.open.jsonl.gz until then,
   eth-<day>.jsonl.gz, twin-validation.jsonl.gz), specs/ (bl34-survivor-momentum-v3.md + .json, frozen; v1 and v2 superseded, never run;
-  bl39-max-momentum-v2.1.md, -family.json, -fees.json and -bl45-cost.json (Q9s), frozen, BL-39), results/<run>/
+  bl39-max-momentum-v2.1.md, -family.json, -fees.json and -bl45-cost.json (Q9s), frozen, BL-39;
+  bl52-exit-screen-v1.2.md, frozen, BL-52), results/<run>/
   (summary.json, trades.csv; BL-39: bl39-max-momentum-v2.1-stage<N>/ summary.json + legs.csv, written once, and
-  bl39-max-momentum-v2.1-stage<N>.attempt.json beside it), holdout.lock.json (BL-33; it also keeps the pass tests, BL-43), status.json (BL-43: which
+  bl39-max-momentum-v2.1-stage<N>.attempt.json beside it; BL-52: bl52-exit-screen-v1.2/ summary.json + sales.csv,
+  written once, and bl52-exit-screen-v1.2.attempt.json beside it), holdout.lock.json (BL-33; it also keeps the pass tests, BL-43), status.json (BL-43: which
   candle files exist + the twin-validation totals, for the site), liquid/ (BL-39 part 1: universe.json + daily.jsonl.gz,
   every candle day ended before CUT 2026-11-08; eth-daily.jsonl.gz, BL-39's ETH series, same CUT; liquid/snapshots/<UTC day>.json.gz, BL-46, forward records, no price,
   and liquid/snapshots/sealed/<UTC day>.json.gz, the seal's side file, read by nothing),
@@ -321,7 +328,8 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   terminal and Paper equity card byte-identical (screenshots and sha256 pins). Telegram daily adds "<book> refilled +$x
   (not P&L)" (from state.json report.equity), "Gate B since ... · random N closes · kill at 200" and a per-trade line per
   book; every BL-3 line stays; no BL-34 line (core/ never reads backtest/, test) (docs/NOTES.md "BL-43").
-  Tests: stdlib unittest, `python -m unittest` (720 pass on 3.13.18).
+  Tests: stdlib unittest, `python -m unittest` (755 on 3.13.18; under the BL-52 seal guard 743 pass, 12 blocked by the
+  seal because they open closed paths, docs/NOTES.md "BL-52").
 - cron-job.org token "baseline-desk cron" (it dispatches tick.yml and costs.yml) EXPIRES Thu 2027-01-21: renew by early
   January or the desk and the cost meter stop silently.
 - Technical detail per card, GoPlus diagnosis, BL-20 budget and full open items: docs/NOTES.md.
@@ -524,9 +532,22 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   (no_quote: true) and report after 12 such ticks, display only. State per position: no_quote_exit, no_quote_ticks;
   HOLD no_quote rows carry no_quote_ticks=N. Hypothesis in LEARNINGS (docs/NOTES.md "BL-51").
   Known gap: quote() also returns None on a fetch error (429, 5xx, timeout: adapters/base.py:526 and :536), so a DexScreener outage of 1 h or more counts toward no_quote_dead and would close new positions at -100% in both books. Paper only; fix in its own story before any real money (before-live list).
-- Next step: chat checks the first ticks after the BL-51 deploy (HOLD no_quote rows count no_quote_ticks up to 12; then
-  the twin's live.json value about 10.57 USD lower, MARSBASE and Zelleinu still open with no_quote: true, no SELL row
-  for them). BL-39 is retired by its stage 1 run (spec v2.1: "A stage that fails 2, 3 or 4 is retired"); stage 2
+  BL-51 Done (live check passed 2026-12-03 per chat: both stuck twin positions show 0 with no_quote, no forced exit).
+- BL-53 carded, not started: fetch errors must not count as no quote (the BL-51 known gap above).
+- BL-52 (2026-12-04, the owner's go and build, DECISIONS 2026-12-03 (a)-(e)): a cheap kill-only screen of two exit
+  hypotheses against today's exits R (H1-short: no 45-min time stop; H2: half at 2x + trail), 48 h paired, development
+  days only; a survivor earns only a pre-registered forward paper card, never money or a config change. Counts-only gate
+  (python -m tools.bl52 --count, timestamps and line metadata only): 145 entries, 140 fills, 0 off-grid, 90 covered
+  (Oct 31 8, Nov 1 6, Nov 2 7, Nov 3 23, Nov 4 34, Nov 5 12; all class single), sight_fallback 3; the 10%
+  missing-pool-age rule fires (21 of 111, 18.9%), so the verdict can only be killed or parked. Spec frozen:
+  backtest/specs/bl52-exit-screen-v1.2.md sha256 01354130337f... (the owner's v1.2 text with the two wording changes);
+  tools/bl52.py built (tools/backtest.py unchanged at 70c1322ff7ab, test pin), not run (docs/NOTES.md "BL-52 gate",
+  "BL-52").
+- Next step: BL-52 waits for the owner's run prompt: a docs/DECISIONS.md BL-52 row starting "run approved" marked
+  "(the owner)" that names "tools/bl52.py sha256 <first 12 hex>" and "spec sha256 01354130337f", then
+  python -m tools.bl52 --run once (python -m tools.bl52 --check says why it is refused now). Nothing under
+  backtest/results/bl52-exit-screen-v1.2/ exists until then.
+  BL-39 is retired by its stage 1 run (spec v2.1: "A stage that fails 2, 3 or 4 is retired"); stage 2
   (Mondays Sep 7 .. Oct 26) is never read and stays unspent; no "stage 1 pass" row, no stage 2 run, no rerun (Q12
   no_rerun: any rerun is its own reviewed story and never replaces the first result); no changed spec is ever tested
   on stage 1's weeks. Chat reads the verdict.
@@ -546,7 +567,7 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   its returns exist only in its stage 1 result, stage 2's weeks are unread); the execution design is researched in
   parallel (no wallet code). BL-38..BL-42 are candidates only (DECISIONS 2026-11-04). The owner checks the deployed site
   and the first Telegram daily summary with the BL-43 lines.
-- Last updated: 2026-12-02 (BL-51 built).
+- Last updated: 2026-12-04 (BL-52 built).
 
 ## 12. Glossary
 - Lead: a token the scanner found. Survivor: a lead that passed every hard skip.
