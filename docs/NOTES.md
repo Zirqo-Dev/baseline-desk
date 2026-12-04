@@ -3616,3 +3616,74 @@ equity entry, state round-trip, live.json exit block unchanged. Suite 720.
 - Suite under the seal guard (stdlib unittest, Python 3.13.18): before 720 run, 708 pass, 12 blocked by the seal;
   after 755 run, 743 pass, 12 blocked by the seal (the same 12 tests and paths: test_bl39 4, test_costs 5,
   test_snapshot 2, test_bl43 1; they open closed paths), 0 other.
+
+
+## BL-52 result
+- The one run (2026-12-04, the owner's go = the DECISIONS row "run approved, tools/bl52.py sha256 0b7b8fa57bab, spec
+  sha256 01354130337f ..."; the row was uncommitted at run time by design and lands with the attempt record and the
+  result): python -m tools.bl52 --check said "allowed", then python -m tools.bl52 --run once at 2026-12-04T00:41:27Z,
+  exit 0, no stop. Tool sha256 0b7b8fa57bab... and spec sha256 01354130337f... unchanged (checked before the run and
+  recorded by the tool); tools/backtest.py 70c1322ff7ab unchanged; git_head as recorded 3882d990 (a data tick on top of
+  the build commit 9f7c7bc3a). No code changed, no retry.
+- Seal: run under the open() seal guard used for the tests, with the seal's one exception for this story: the run's
+  own attempt record and backtest/results/bl52-exit-screen-v1.2/ (the test guard refuses all of backtest/results/,
+  which would have stopped the run at its attempt record). Every other closed path stayed refused: 0 hits.
+- Written by the tool: backtest/results/bl52-exit-screen-v1.2.attempt.json (written before the first data read) and
+  backtest/results/bl52-exit-screen-v1.2/ (summary.json, sales.csv: 599 sale legs, all three books, both paths).
+  The numbers below are copied from the tool's output and summary.json; nothing was re-sliced or queried. USD per
+  trade on a 5 USD ticket.
+
+  | hypothesis | verdict | paired closed fills | why |
+  |---|---|---|---|
+  | H1-short (no 45-min time stop) | killed | 90 | all four kill tests hold on both paths |
+  | H2 (0.5 at +100%, trail 25%) | killed | 90 | all four kill tests hold on both paths |
+
+- Kill tests (verdict path: timed exits after more than 6 h of silence valued at 0); every value <= 0, so every test
+  kills:
+
+  | | path | own mean net / trade | own mean w/o top 2 | paired mean H - R | paired mean w/o 2 largest diffs |
+  |---|---|---|---|---|---|
+  | H1-short | normal | -3.7470 | -3.9948 | -3.1701 | -3.2479 |
+  | H1-short | close-only | -3.7394 | -4.0619 | -3.2009 | -3.2784 |
+  | H2 | normal | -3.8262 | -4.1349 | -3.2494 | -3.3823 |
+  | H2 | close-only | -3.7590 | -4.1762 | -3.2205 | -3.3880 |
+
+  R's own mean, derived as own mean minus paired mean (the same 90 entries): -0.5768 normal, -0.5385 close-only.
+- Park reasons: under 30 paired closed fills does not apply (90 on both paths). The 10% missing-pool-age rule
+  (21 of 111 otherwise-eligible, 18.9%) applies only to a would-be survivor, and there is none; both are killed.
+- Last-close valuation (the same tests with every timed exit at its last close, never zeroed): both still killed, no
+  flip.
+
+  | | path | own mean | own w/o top 2 | paired mean | paired w/o 2 largest |
+  |---|---|---|---|---|---|
+  | H1-short | normal | -3.4608 | -3.7021 | -2.8839 | -3.0401 |
+  | H1-short | close-only | -3.4013 | -3.7161 | -2.9202 | -3.0757 |
+  | H2 | normal | -3.4250 | -3.7246 | -2.8482 | -3.0268 |
+  | H2 | close-only | -3.3059 | -3.7128 | -2.8248 | -3.0100 |
+
+- H1 no-bite line (an inference, not a test): H1 entries still holding at the 48 h cap, zeroed ones included:
+  normal 13 of 90 (14.4%), close-only 15 of 90 (16.7%): "10% or more: the 7-14 day long form stays parked".
+- Reported, never the verdict:
+  - Entries: 145 (first row per address passing every filter); covered 90, no_fill 5, no_coverage 50, no_data 0,
+    off-grid 0; sight_fallback 3 among the covered.
+  - Entries per day (covered): Oct 31 12 (8), Nov 1 6 (6), Nov 2 7 (7), Nov 3 23 (23), Nov 4 34 (34), Nov 5 60 (12),
+    Nov 6 0 (0), Nov 7 3 (0).
+  - Missing pool age by match class (check rows): exact 602, every other class 0. Match-class skips (rows past the
+    pool-age filter): 0 in every class. Asset skips: 0.
+  - Exit-reason mix (final sale):
+
+    | book | normal | close-only |
+    |---|---|---|
+    | R | time_stop 73, hard_stop 12, trail 4, liq_pull 1 | time_stop 73, hard_stop 12, max_hold 2, trail 2, liq_pull 1 |
+    | H1-short | hard_stop 72, max_hold 13, trail 4, liq_pull 1 | hard_stop 72, max_hold 15, trail 2, liq_pull 1 |
+    | H2 | hard_stop 74, max_hold 13, trail 2, liq_pull 1 | hard_stop 73, max_hold 15, trail 1, liq_pull 1 |
+
+  - Median hold (h): R 0.75 / 0.75; H1-short 1.58 / 1.63; H2 1.63 / 1.63 (normal / close-only).
+  - Timed exits valued at 0 (silence over 6 h): R 0 / 1; H1-short 5 / 6; H2 5 / 6 (normal / close-only).
+  - Capped exits (max_hold) with 1-6 h of silence: R 0 / 0; H1-short 8 / 8; H2 8 / 8; time stops with 1-6 h: 0 in
+    every book (normal / close-only).
+- Reading, as the spec frames it: on these 90 development-day entries (Oct 31 - Nov 5, all class single), dropping
+  the 45-min time stop (H1-short) or moving to half at 2x (H2) loses far more than today's exits on both paths, with
+  or without the zero valuation; both are killed and neither earns a forward paper card. The 7-14 day H1 long form
+  stays parked (no-bite share at or above 10%). The spec's caveats stand (4 of the 6 fill days not blind; liquidity
+  logged only to sight + 24 h; entries are universe picks).

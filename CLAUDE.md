@@ -541,12 +541,14 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   (Oct 31 8, Nov 1 6, Nov 2 7, Nov 3 23, Nov 4 34, Nov 5 12; all class single), sight_fallback 3; the 10%
   missing-pool-age rule fires (21 of 111, 18.9%), so the verdict can only be killed or parked. Spec frozen:
   backtest/specs/bl52-exit-screen-v1.2.md sha256 01354130337f... (the owner's v1.2 text with the two wording changes);
-  tools/bl52.py built (tools/backtest.py unchanged at 70c1322ff7ab, test pin), not run (docs/NOTES.md "BL-52 gate",
+  tools/bl52.py built (tools/backtest.py unchanged at 70c1322ff7ab, test pin), run once (below) (docs/NOTES.md "BL-52 gate",
   "BL-52").
-- Next step: BL-52 waits for the owner's run prompt: a docs/DECISIONS.md BL-52 row starting "run approved" marked
-  "(the owner)" that names "tools/bl52.py sha256 <first 12 hex>" and "spec sha256 01354130337f", then
-  python -m tools.bl52 --run once (python -m tools.bl52 --check says why it is refused now). Nothing under
-  backtest/results/bl52-exit-screen-v1.2/ exists until then.
+- BL-52 run done (2026-12-04, once, the owner's "run approved" row; tool 0b7b8fa57bab, spec 01354130337f): H1-short
+  killed and H2 killed (90 paired closed fills; all four kill tests hold on both paths; no flip at last close; H1
+  no-bite 14.4% / 16.7%, so the 7-14 day long form stays parked). Result backtest/results/bl52-exit-screen-v1.2/ +
+  its attempt record (docs/NOTES.md "BL-52 result").
+- Next step: chat reads the BL-52 verdict and the owner closes BL-52. No rerun (a rerun needs an owner line in
+  DECISIONS and never replaces this result).
   BL-39 is retired by its stage 1 run (spec v2.1: "A stage that fails 2, 3 or 4 is retired"); stage 2
   (Mondays Sep 7 .. Oct 26) is never read and stays unspent; no "stage 1 pass" row, no stage 2 run, no rerun (Q12
   no_rerun: any rerun is its own reviewed story and never replaces the first result); no changed spec is ever tested
@@ -567,7 +569,7 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   its returns exist only in its stage 1 result, stage 2's weeks are unread); the execution design is researched in
   parallel (no wallet code). BL-38..BL-42 are candidates only (DECISIONS 2026-11-04). The owner checks the deployed site
   and the first Telegram daily summary with the BL-43 lines.
-- Last updated: 2026-12-04 (BL-52 built).
+- Last updated: 2026-12-04 (BL-52 run: both killed).
 
 ## 12. Glossary
 - Lead: a token the scanner found. Survivor: a lead that passed every hard skip.
