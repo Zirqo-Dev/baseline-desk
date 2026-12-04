@@ -431,7 +431,8 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
     accepted and logged; attribution is done (BL-50). Same policy for Scout Raw Data and HoodScout (HS-129 credit line).
     Review item, not a Gate C blocker: before real-money trading reassess a paid plan and whether new raw data stays public.
     End goal: if the desk makes money the tool goes private for the owner, possibly off public GitHub Actions; until then
-    avoid new designs that depend on staying public. Rejected: private data repos now, moving files after BL-34's run,
+    avoid new designs that depend on staying public. Exception (the owner, 2026-12-04, DECISIONS BL-54):
+    Zirqo-Dev/signal-log, public and guarded. Rejected: private data repos now, moving files after BL-34's run,
     stopping GeckoTerminal.
   - BL-50 Done (closed by the owner 2026-11-19); docs/NOTES.md "BL-50".
 - BL-48 (2026-11-20, evidence only, docs only, counts only): ADS cluster check on the 22 ADS-paired tokens of
@@ -547,8 +548,11 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   killed and H2 killed (90 paired closed fills; all four kill tests hold on both paths; no flip at last close; H1
   no-bite 14.4% / 16.7%, so the 7-14 day long form stays parked). Result backtest/results/bl52-exit-screen-v1.2/ +
   its attempt record (docs/NOTES.md "BL-52 result").
-- Next step: chat reads the BL-52 verdict and the owner closes BL-52. No rerun (a rerun needs an owner line in
-  DECISIONS and never replaces this result).
+- Next step: BL-52 is closed (the owner, 2026-12-03); no rerun (a rerun needs an owner line in DECISIONS and never
+  replaces the result). No strategy candidate is queued; BL-53 comes before any real money. BL-54 (Signal log v1
+  build, code in Zirqo-Dev/signal-log) is in the Backlog: the owner creates the empty repo; the HoodScout overlap
+  check is cleared (the owner, 2026-12-04: H-0010 and H-0007 use no Base pools or scout-raw-data rows); the build
+  waits for the scout-raw-data CHANGES.md lines and the owner's approval of spec v1.
   BL-39 is retired by its stage 1 run (spec v2.1: "A stage that fails 2, 3 or 4 is retired"); stage 2
   (Mondays Sep 7 .. Oct 26) is never read and stays unspent; no "stage 1 pass" row, no stage 2 run, no rerun (Q12
   no_rerun: any rerun is its own reviewed story and never replaces the first result); no changed spec is ever tested
