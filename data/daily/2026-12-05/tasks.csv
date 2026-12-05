@@ -2321,3 +2321,10 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-12-05T17:23:17Z,desk,VERIFY,CIRBTC,0xb85cf0f3d97c16c3426eb4179d04463336c028c0,SKIP,real_depth,goplus=skipped until=2026-12-06T17:23:17Z
 2026-12-05T17:23:17Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-12-05T17:23:17Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=0 new=7 checked=7 passed=0 bought=0 held=0 deferred=0 dex_only=7 goplus=0 requests=15 secs=3.4 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=2 labels_done=2 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-12-05T17:28:19Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=1061
+2026-12-05T17:28:19Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=1061
+2026-12-05T17:28:19Z,desk,VERIFY,National Oil Fund,0x15bf0a9730f3e86a395575d72ddc699821fbcce1,WATCH,goplus_not_ready,"first_seen=2026-12-05T15:53:15Z checks=6 pending=honeypot,buy_tax_pct,sell_tax_pct,top10_pct,lp_locked_pct b1=6 s1=1 b24=21 s24=2 liq=26909 dex=uniswap:v4 qliq=26872 pair_age=102 token_age=102"
+2026-12-05T17:28:19Z,desk,VERIFY,Si,0x16008fa3958671d2af0ef935690203889a8d4bcb,WATCH,goplus_not_ready,first_seen=2026-12-05T16:53:17Z checks=3 pending=top10_pct b1=36 s1=1 b24=36 s24=1 liq=47325 dex=uniswap:v2 qliq=23659 pair_age=39 token_age=39
+2026-12-05T17:28:19Z,desk,VERIFY,REBOOT,0x1d36db0b75cf5c1ec32baa57501086d0cd37a8df,SKIP,real_depth,first_seen=2026-12-05T16:53:17Z checks=3 goplus=skipped until=2026-12-06T17:28:19Z
+2026-12-05T17:28:19Z,baseline,EXECUTE,National Oil Fund,0x15bf0a9730f3e86a395575d72ddc699821fbcce1,SKIP,size,"seed=202612051728 eligible=2 pick=0 pool=15bf0a,16008f desk=WATCH launchpad=other"
+2026-12-05T17:28:19Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=3 new=0 checked=3 passed=0 bought=0 held=0 deferred=0 dex_only=1 goplus=2 requests=13 secs=4.8 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=20 labels_done=20 labels_calls=1 live=ok alerts=none alerts_sent=0
