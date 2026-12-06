@@ -38,7 +38,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 1234,
+        "no_quote_ticks": 1235,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -57,7 +57,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 1234,
+        "no_quote_ticks": 1235,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -67,7 +67,7 @@
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 1165
+    "ticks_since_buy": 1166
   },
   "desk": {
     "cash": 50.0,
@@ -6011,7 +6011,9 @@
         "symbol": "U.S OIL EXCHANGE "
       },
       "0xa16e2221d8a842433a7682d5b4d771472ce86703": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.0001005,
         "first_seen": "2026-12-06T06:53:17Z",
         "sight_pair": "0x5d2d7a17f785e88d8a0a41ba853df645041efe94bd5ef03f1ab113fb3c3d7be1",
@@ -6286,6 +6288,14 @@
         "sight_qliq": 31,
         "symbol": "Oil Trust Fund"
       },
+      "0xd399f688dd2cebae687de8b249de5efc0f5c4a32": {
+        "done": [],
+        "first_price": 8.063e-06,
+        "first_seen": "2026-12-06T07:58:16Z",
+        "sight_pair": "0x3148b092ad1d5e1eca62450f8c2f4e54b23d4a3b",
+        "sight_qliq": 58820,
+        "symbol": "PATOSHI"
+      },
       "0xd5a7597454e45047335d85569e2a1053a0f308fb": {
         "done": [],
         "first_price": 2.477e-06,
@@ -6293,17 +6303,6 @@
         "sight_pair": "0x9493d8536e3fac66a4fe3256d2f9f32e83791cfcfe0d08de2f1e01a51d570efd",
         "sight_qliq": 36694,
         "symbol": "NOF"
-      },
-      "0xd932487e2db4702710152874e8da9b6d6b204777": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 2.082e-05,
-        "first_seen": "2026-12-05T07:53:20Z",
-        "sight_pair": "0x5ea8febfb5c84ba6147f2e1c84d8db9c4b9733f3833bbc5081040db0e52f418d",
-        "sight_qliq": 10272,
-        "symbol": "P=NIS"
       },
       "0xdc15e7487114d70c077ef58e9c19703877822777": {
         "done": [
@@ -8881,12 +8880,6 @@
         "symbol": "U\u200aS\u200aO\u200aE",
         "until": "2026-12-06T15:48:17Z"
       },
-      "0x24955e3a615c441d68322f50b1620968930b68a3": {
-        "at": "2026-12-05T07:53:20Z",
-        "reason": "goplus_timeout",
-        "symbol": "National Oil Fund",
-        "until": "2026-12-06T07:53:20Z"
-      },
       "0x24c149602d21abc1012be2cd18d53a0f459bbdb4": {
         "at": "2026-12-05T08:03:24Z",
         "reason": "real_depth",
@@ -10015,12 +10008,6 @@
         "symbol": "HOPE",
         "until": "2026-12-06T09:13:16Z"
       },
-      "0x3a1cd11974e961a50fb90b7f40e748306fe90684": {
-        "at": "2026-12-05T07:53:20Z",
-        "reason": "real_depth",
-        "symbol": "SPCX",
-        "until": "2026-12-06T07:53:20Z"
-      },
       "0x3a1eac3e69e0ccc6e64ab92c0a41ceb2381df1e8": {
         "at": "2026-12-05T13:38:24Z",
         "reason": "real_depth",
@@ -10662,6 +10649,12 @@
         "reason": "real_depth",
         "symbol": "1KTO100M",
         "until": "2026-12-07T06:48:19Z"
+      },
+      "0x4cde263c42258cbb6560aede129a91df20efe6a4": {
+        "at": "2026-12-06T07:58:16Z",
+        "reason": "missing:liq_usd",
+        "symbol": "gusd",
+        "until": "2026-12-07T07:58:16Z"
       },
       "0x4cfd931856b61526a6a1755078b9595d0bbe6777": {
         "at": "2026-12-05T20:03:17Z",
@@ -14500,21 +14493,21 @@
     },
     "watch": {
       "0x0ee17232ee884cccc770ff847b1d4ae49df96508": {
-        "checks": 10,
+        "checks": 11,
         "first_seen": "2026-12-06T05:03:17Z",
-        "last_check": "2026-12-06T07:43:16Z",
+        "last_check": "2026-12-06T07:58:16Z",
         "symbol": "United Stat\u200aes Oi\u200al Ind\u200aex"
       },
       "0x1925ac19961093468aefdaffd6abaca7adfbdc78": {
-        "checks": 10,
+        "checks": 11,
         "first_seen": "2026-12-06T05:08:26Z",
-        "last_check": "2026-12-06T07:43:16Z",
+        "last_check": "2026-12-06T07:58:16Z",
         "symbol": "PROJECT VIDA"
       },
       "0x2b589121f7fa23d31361d941ddd65c8e671a73db": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-06T07:23:19Z",
-        "last_check": "2026-12-06T07:43:16Z",
+        "last_check": "2026-12-06T07:58:16Z",
         "symbol": "OTF"
       },
       "0x3734b6c280d2b060ff246586998db6d510bba43e": {
@@ -14530,9 +14523,9 @@
         "symbol": "United States Dividend p"
       },
       "0x3ed163e44fce5058f363a760afd1e39e4342cf46": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-06T06:13:21Z",
-        "last_check": "2026-12-06T07:43:16Z",
+        "last_check": "2026-12-06T07:58:16Z",
         "symbol": "PROJECT VIDA"
       },
       "0x519043c2493d073d0f915cf91a779233342866be": {
@@ -14552,6 +14545,12 @@
         "first_seen": "2026-12-06T07:13:15Z",
         "last_check": "2026-12-06T07:48:29Z",
         "symbol": "GAYTES"
+      },
+      "0xd399f688dd2cebae687de8b249de5efc0f5c4a32": {
+        "checks": 1,
+        "first_seen": "2026-12-06T07:58:16Z",
+        "last_check": "2026-12-06T07:58:16Z",
+        "symbol": "PATOSHI"
       },
       "0xd5a7597454e45047335d85569e2a1053a0f308fb": {
         "checks": 4,
