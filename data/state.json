@@ -38,7 +38,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 1242,
+        "no_quote_ticks": 1243,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -57,7 +57,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 1242,
+        "no_quote_ticks": 1243,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -67,7 +67,7 @@
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 1173
+    "ticks_since_buy": 1174
   },
   "desk": {
     "cash": 50.0,
@@ -539,7 +539,9 @@
         "symbol": "USFF"
       },
       "0x04c7bc690ce12e9ee879d0b170b5f9f0738b8022": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.0001122,
         "first_seen": "2026-12-06T07:38:17Z",
         "sight_pair": "0xb46b88db2bd9744fb35ffaed8448f830b1677de6a317480f0204263ed1f46fee",
@@ -3309,6 +3311,14 @@
         "sight_qliq": 3456,
         "symbol": "National Oil Fund"
       },
+      "0x260da3bf5a59fc9e073ab7ad91dc20282a15be23": {
+        "done": [],
+        "first_price": 3.798e-06,
+        "first_seen": "2026-12-06T08:38:18Z",
+        "sight_pair": "0xb83e3f26ee2656da8dfad170f045cc3992d8eb1c",
+        "sight_qliq": 21108,
+        "symbol": "SABR"
+      },
       "0x2617876a49b92448ae981e52a84bfa7d8dcd501c": {
         "done": [
           1,
@@ -5637,7 +5647,9 @@
         "symbol": "BIDEN"
       },
       "0x519043c2493d073d0f915cf91a779233342866be": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 9.416e-06,
         "first_seen": "2026-12-06T07:33:19Z",
         "sight_pair": "0x210646aba3df64f787cdb5c5034f811ebb82c4ff",
@@ -7894,12 +7906,6 @@
         "reason": "real_depth",
         "symbol": "ANTS",
         "until": "2026-12-07T07:33:19Z"
-      },
-      "0x13e02a65deded2c7fb638df901bf426f744682f6": {
-        "at": "2026-12-05T08:38:18Z",
-        "reason": "real_depth",
-        "symbol": "ARC",
-        "until": "2026-12-06T08:38:18Z"
       },
       "0x140c27770c39b2690633c79ff4bade3b8d85a421": {
         "at": "2026-12-05T16:53:17Z",
@@ -11075,12 +11081,6 @@
         "symbol": "NO",
         "until": "2026-12-06T11:58:17Z"
       },
-      "0x5dbcd490daeb178316d983f78d88847d4bb5f775": {
-        "at": "2026-12-05T08:38:18Z",
-        "reason": "real_depth",
-        "symbol": "SI",
-        "until": "2026-12-06T08:38:18Z"
-      },
       "0x5ddb5a5692767e25055365eda96e827ca6852777": {
         "at": "2026-12-05T16:08:18Z",
         "reason": "missing:symbol",
@@ -11356,6 +11356,12 @@
         "reason": "real_depth",
         "symbol": "SNDKB",
         "until": "2026-12-06T08:43:17Z"
+      },
+      "0x70142a8909dbeacae33d454b2582a50ece43cccc": {
+        "at": "2026-12-06T08:38:18Z",
+        "reason": "real_depth",
+        "symbol": "MCELIECE",
+        "until": "2026-12-07T08:38:18Z"
       },
       "0x703171cb5db617eba9b484847146f0f9d824c122": {
         "at": "2026-12-06T04:23:16Z",
@@ -12892,12 +12898,6 @@
         "reason": "real_depth",
         "symbol": "BROEKI",
         "until": "2026-12-07T00:28:19Z"
-      },
-      "0xb20000000000000000000094fe22ed6d04e9f09a": {
-        "at": "2026-12-05T08:38:18Z",
-        "reason": "missing:liq_usd",
-        "symbol": "HOPE",
-        "until": "2026-12-06T08:38:18Z"
       },
       "0xb20000000000000000000095e9bc798aa7824684": {
         "at": "2026-12-06T06:43:17Z",
@@ -14611,6 +14611,12 @@
       }
     },
     "watch": {
+      "0x260da3bf5a59fc9e073ab7ad91dc20282a15be23": {
+        "checks": 1,
+        "first_seen": "2026-12-06T08:38:18Z",
+        "last_check": "2026-12-06T08:38:18Z",
+        "symbol": "SABR"
+      },
       "0x2982673ad48a9e7fbb4ae69f4b34155d6d2b4f0e": {
         "checks": 1,
         "first_seen": "2026-12-06T08:23:24Z",
