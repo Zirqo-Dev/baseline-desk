@@ -2307,3 +2307,10 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-12-06T16:58:18Z,desk,VERIFY,GLOBAL MPC,0x1ebec8631bb014148921de22223b06ca08d652ac,SKIP,real_depth,goplus=skipped until=2026-12-07T16:58:18Z b1=5 s1=0 b24=5 s24=0 liq=184580 dex=uniswap:v4 qliq=20 pair_age=7 token_age=7
 2026-12-06T16:58:18Z,baseline,EXECUTE,A B R,0x7e2ad9e2b5296f8d3e13ab9a49065745db142692,SKIP,size,"seed=202612061658 eligible=2 pick=0 pool=7e2ad9,c7caf5 desk=WATCH launchpad=other"
 2026-12-06T16:58:18Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=22 rechecks=9 new=8 checked=17 passed=0 bought=0 held=0 deferred=0 dex_only=8 goplus=9 requests=34 secs=20.2 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=10 labels_done=10 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-12-06T17:03:16Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=1344
+2026-12-06T17:03:16Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=1344
+2026-12-06T17:03:16Z,desk,VERIFY,REBOOT,0xbf1342e16e878613b656e6034106e08a505b05fb,WATCH,goplus_not_ready,"first_seen=2026-12-06T17:03:16Z checks=1 pending=mint_open,freeze_or_blacklist,honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct,risk_flags b1=7 s1=0 b24=7 s24=0 liq=118477 dex=uniswap:v2 qliq=59243 pair_age=2 token_age=2"
+2026-12-06T17:03:16Z,desk,VERIFY,USSF,0xff554c7ee788cfef592c5cd6592a8f9fe906da7d,SKIP,real_depth,goplus=skipped until=2026-12-07T17:03:16Z b1=12 s1=0 b24=12 s24=0 liq=98299 dex=uniswap:v4 qliq=16 pair_age=4 token_age=4
+2026-12-06T17:03:16Z,desk,VERIFY,USCR,0x81aa178cf07936e94676480b289f5c3fa5dcea23,SKIP,missing:liq_usd,goplus=skipped until=2026-12-07T17:03:16Z
+2026-12-06T17:03:16Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
+2026-12-06T17:03:16Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=22 rechecks=0 new=3 checked=3 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=1 requests=11 secs=2.8 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=none labels_due=0 labels_done=0 labels_calls=0 live=ok alerts=none alerts_sent=0
