@@ -38,7 +38,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 1256,
+        "no_quote_ticks": 1257,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -57,7 +57,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 1256,
+        "no_quote_ticks": 1257,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -67,7 +67,7 @@
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 1187
+    "ticks_since_buy": 1188
   },
   "desk": {
     "cash": 50.0,
@@ -6117,7 +6117,9 @@
         "symbol": "TRC20"
       },
       "0x9d0f80c2f90ac83a590d91f6257303dd07d9d534": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 9.652e-05,
         "first_seen": "2026-12-06T08:48:18Z",
         "sight_pair": "0xb5a961de780529f4a4192eced923d6d42d874a23d2a6e5b2bc989af09101e633",
@@ -8111,6 +8113,12 @@
         "reason": "real_depth",
         "symbol": "USOR OIL",
         "until": "2026-12-06T21:18:17Z"
+      },
+      "0x15f3ff6062bb93b383be4dd79435954977e251c7": {
+        "at": "2026-12-06T09:48:18Z",
+        "reason": "real_depth",
+        "symbol": "U\u200aS\u200aO\u200aE",
+        "until": "2026-12-07T09:48:18Z"
       },
       "0x16008fa3958671d2af0ef935690203889a8d4bcb": {
         "at": "2026-12-05T17:48:19Z",
@@ -11466,6 +11474,12 @@
         "symbol": "Blep",
         "until": "2026-12-06T17:23:17Z"
       },
+      "0x7289f76e96c983c064775272ed47c2e0cf620777": {
+        "at": "2026-12-06T09:48:18Z",
+        "reason": "missing:liq_usd",
+        "symbol": "SI",
+        "until": "2026-12-07T09:48:18Z"
+      },
       "0x72a11c614af872b53fb1b555591647829e2303b6": {
         "at": "2026-12-06T03:43:18Z",
         "reason": "real_depth",
@@ -14382,6 +14396,12 @@
         "symbol": "MUB",
         "until": "2026-12-06T16:38:18Z"
       },
+      "0xef804db79babb0de78d7871dba74e33c40413777": {
+        "at": "2026-12-06T09:48:18Z",
+        "reason": "missing:liq_usd",
+        "symbol": "\u30af\u30de",
+        "until": "2026-12-07T09:48:18Z"
+      },
       "0xefb3f6ed528a23837198ff0c46c9181753d0d6aa": {
         "at": "2026-12-05T21:58:15Z",
         "reason": "real_depth",
@@ -14636,16 +14656,10 @@
       }
     },
     "watch": {
-      "0x15f3ff6062bb93b383be4dd79435954977e251c7": {
-        "checks": 1,
-        "first_seen": "2026-12-06T09:33:16Z",
-        "last_check": "2026-12-06T09:33:16Z",
-        "symbol": "U\u200aS\u200aO\u200aE"
-      },
       "0x25060a6cfd6aabc52dab55351e91dc5a46fe8edd": {
-        "checks": 1,
+        "checks": 2,
         "first_seen": "2026-12-06T09:33:16Z",
-        "last_check": "2026-12-06T09:33:16Z",
+        "last_check": "2026-12-06T09:48:18Z",
         "symbol": "ACR"
       },
       "0x2583fe309b5dfd098407e68a4d80d7932bd62777": {
@@ -14655,9 +14669,9 @@
         "symbol": "SI"
       },
       "0x27897579bbc3d285f7d31136e83ca2b2ed0c24e7": {
-        "checks": 1,
+        "checks": 2,
         "first_seen": "2026-12-06T09:33:16Z",
-        "last_check": "2026-12-06T09:33:16Z",
+        "last_check": "2026-12-06T09:48:18Z",
         "symbol": "PROJECT VIDA"
       },
       "0x2b589121f7fa23d31361d941ddd65c8e671a73db": {
@@ -14691,9 +14705,9 @@
         "symbol": "NOF"
       },
       "0xfdb8af931fe85935edcf3e987f5193206553d89d": {
-        "checks": 1,
+        "checks": 2,
         "first_seen": "2026-12-06T09:33:16Z",
-        "last_check": "2026-12-06T09:33:16Z",
+        "last_check": "2026-12-06T09:48:18Z",
         "symbol": "ARC"
       }
     }
