@@ -38,7 +38,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 1298,
+        "no_quote_ticks": 1299,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -57,7 +57,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 1298,
+        "no_quote_ticks": 1299,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -67,7 +67,7 @@
     },
     "refill_week": "2026-W49",
     "refills_usd": 153.2150431396707,
-    "ticks_since_buy": 1229
+    "ticks_since_buy": 1230
   },
   "desk": {
     "cash": 50.0,
@@ -6512,7 +6512,9 @@
         "symbol": "U.S OIL EXCHANGE "
       },
       "0xfc686443dc7fb58958a77425eb1c021551a13309": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 3.021e-06,
         "first_seen": "2026-12-06T12:18:17Z",
         "sight_pair": "0x2c715f078d74ca86d00a87d24e757ba682877ed5",
@@ -10379,6 +10381,12 @@
         "symbol": "SPACEX",
         "until": "2026-12-06T18:28:16Z"
       },
+      "0x452b4f4e4fccc226d985bbf97217e747e1ea99ba": {
+        "at": "2026-12-06T13:18:17Z",
+        "reason": "real_depth",
+        "symbol": "LEAFY",
+        "until": "2026-12-07T13:18:17Z"
+      },
       "0x458089f9ca8b4c0341496b83d2abe40476cd138e": {
         "at": "2026-12-05T23:58:18Z",
         "reason": "real_depth",
@@ -10721,6 +10729,12 @@
         "symbol": "LIQUIDBGT",
         "until": "2026-12-07T11:48:19Z"
       },
+      "0x5725532e77bcca75bebfa76d327ed99d891de777": {
+        "at": "2026-12-06T13:18:17Z",
+        "reason": "real_depth",
+        "symbol": "AERO",
+        "until": "2026-12-07T13:18:17Z"
+      },
       "0x57524b71bbb64b68bd010196b01cb353f031cccc": {
         "at": "2026-12-05T14:58:21Z",
         "reason": "real_depth",
@@ -10972,6 +10986,12 @@
         "reason": "real_depth",
         "symbol": "LIQUIDBGT",
         "until": "2026-12-06T20:18:18Z"
+      },
+      "0x676fa144488f30d3ff8166e38f220ed2e341ed01": {
+        "at": "2026-12-06T13:18:17Z",
+        "reason": "missing:liq_usd",
+        "symbol": "TRX",
+        "until": "2026-12-07T13:18:17Z"
       },
       "0x6820e305f463f93adb5c4aad0c6d883ee6f880c6": {
         "at": "2026-12-05T14:38:17Z",
@@ -13145,6 +13165,12 @@
         "symbol": "VOID",
         "until": "2026-12-06T15:38:19Z"
       },
+      "0xba8c62f48b3d80f4c0dc6cf7b34bce90eb9a235d": {
+        "at": "2026-12-06T13:18:17Z",
+        "reason": "real_depth",
+        "symbol": "LEAFY",
+        "until": "2026-12-07T13:18:17Z"
+      },
       "0xbb01319e1a3ad3f3e0dfe0cd84b6622d33807ba3": {
         "at": "2026-12-05T15:08:25Z",
         "reason": "real_depth",
@@ -13366,12 +13392,6 @@
         "reason": "real_depth",
         "symbol": "988",
         "until": "2026-12-06T14:23:17Z"
-      },
-      "0xc5c268a43868c6c5a233b04b60323c052e61d777": {
-        "at": "2026-12-05T13:18:17Z",
-        "reason": "real_depth",
-        "symbol": "BFC",
-        "until": "2026-12-06T13:18:17Z"
       },
       "0xc5d06281b1a6bef1a57c9a0df1dd6e4c32d10777": {
         "at": "2026-12-05T18:53:17Z",
@@ -14444,15 +14464,15 @@
     },
     "watch": {
       "0x057e00320308f955cf05081f0e71942e035a8777": {
-        "checks": 5,
+        "checks": 6,
         "first_seen": "2026-12-06T11:53:16Z",
-        "last_check": "2026-12-06T13:03:16Z",
+        "last_check": "2026-12-06T13:18:17Z",
         "symbol": "Wilbur"
       },
       "0x253116a57851a5089b905e34af284e8afaf46777": {
-        "checks": 10,
+        "checks": 11,
         "first_seen": "2026-12-06T10:33:16Z",
-        "last_check": "2026-12-06T13:03:16Z",
+        "last_check": "2026-12-06T13:18:17Z",
         "symbol": "ber"
       },
       "0x27b03e439d2cdabf4e50fe612ce58b71def0d777": {
@@ -14468,27 +14488,27 @@
         "symbol": "AERO"
       },
       "0x4ed4d3ca394902fae537fd4b6ed3f8c1ca91f777": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-06T11:13:17Z",
-        "last_check": "2026-12-06T13:03:16Z",
+        "last_check": "2026-12-06T13:18:17Z",
         "symbol": "qPEPE"
       },
       "0x514565f5d7254884fa0aaae606c6f1ced0508777": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-06T12:13:15Z",
-        "last_check": "2026-12-06T13:03:16Z",
+        "last_check": "2026-12-06T13:18:17Z",
         "symbol": "Kaonashi"
       },
       "0x7ac3e0fbfca371f5be85da6c8bc4d785e5f1a777": {
-        "checks": 10,
+        "checks": 11,
         "first_seen": "2026-12-06T10:23:18Z",
-        "last_check": "2026-12-06T13:03:16Z",
+        "last_check": "2026-12-06T13:18:17Z",
         "symbol": "\u30af\u30de"
       },
       "0x7dabe042c059e7d3792fbf4b8a0307b395ca1777": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-06T11:33:19Z",
-        "last_check": "2026-12-06T13:03:16Z",
+        "last_check": "2026-12-06T13:18:17Z",
         "symbol": "Hampter"
       },
       "0x8199c1958743ddfca1ccce7cb5c90df3f60b4777": {
@@ -14498,15 +14518,15 @@
         "symbol": "\u706d\u9738"
       },
       "0x8f703a3274929f895492515b756d05c43c4ef1e7": {
-        "checks": 1,
+        "checks": 2,
         "first_seen": "2026-12-06T13:03:16Z",
-        "last_check": "2026-12-06T13:03:16Z",
+        "last_check": "2026-12-06T13:18:17Z",
         "symbol": "UODF"
       },
       "0x940a319b75861014a220d9c6c144d108552b089b": {
-        "checks": 10,
+        "checks": 11,
         "first_seen": "2026-12-06T10:33:16Z",
-        "last_check": "2026-12-06T13:03:16Z",
+        "last_check": "2026-12-06T13:18:17Z",
         "symbol": "DEUS"
       },
       "0xa1d0909b02184b8b7ef3bdefc5fbf08146d24777": {
@@ -14534,9 +14554,9 @@
         "symbol": "AERO"
       },
       "0xf20a1c4f82641d05d420d56f0214194754cc9777": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-06T12:03:18Z",
-        "last_check": "2026-12-06T12:58:17Z",
+        "last_check": "2026-12-06T13:18:17Z",
         "symbol": "Wilbur"
       }
     }
