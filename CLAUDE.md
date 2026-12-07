@@ -548,11 +548,13 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   killed and H2 killed (90 paired closed fills; all four kill tests hold on both paths; no flip at last close; H1
   no-bite 14.4% / 16.7%, so the 7-14 day long form stays parked). Result backtest/results/bl52-exit-screen-v1.2/ +
   its attempt record (docs/NOTES.md "BL-52 result").
+- BL-54 (2026-12-07, docs only): the Signal log v1 Base lane runs in the public Zirqo-Dev/signal-log (DECISIONS
+  2026-12-04 exception), live since 2026-12-04 19:25Z, hourly by cron-job.org (token "signal-log cron" EXPIRES
+  2027-03-04: renew by late February); first-days check 67 of 68 runs, all 20,491 due marks within 2 h; Building until
+  checks 6 and 7 count 14 days (docs/NOTES.md "BL-54").
 - Next step: BL-52 is closed (the owner, 2026-12-03); no rerun (a rerun needs an owner line in DECISIONS and never
-  replaces the result). No strategy candidate is queued; BL-53 comes before any real money. BL-54 (Signal log v1
-  build, code in Zirqo-Dev/signal-log) is in the Backlog: the owner creates the empty repo; the HoodScout overlap
-  check is cleared (the owner, 2026-12-04: H-0010 and H-0007 use no Base pools or scout-raw-data rows); the build
-  waits for the scout-raw-data CHANGES.md lines and the owner's approval of spec v1.
+  replaces the result). No strategy candidate is queued; BL-53 comes before any real money. BL-54 collects; checks 6 and 7
+  about Dec 18, then BL-54 can close, BL-55 starts and the outcome backfill is decided.
   BL-39 is retired by its stage 1 run (spec v2.1: "A stage that fails 2, 3 or 4 is retired"); stage 2
   (Mondays Sep 7 .. Oct 26) is never read and stays unspent; no "stage 1 pass" row, no stage 2 run, no rerun (Q12
   no_rerun: any rerun is its own reviewed story and never replaces the first result); no changed spec is ever tested
@@ -573,7 +575,7 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   its returns exist only in its stage 1 result, stage 2's weeks are unread); the execution design is researched in
   parallel (no wallet code). BL-38..BL-42 are candidates only (DECISIONS 2026-11-04). The owner checks the deployed site
   and the first Telegram daily summary with the BL-43 lines.
-- Last updated: 2026-12-04 (BL-52 run: both killed).
+- Last updated: 2026-12-07 (BL-54 Signal log live).
 
 ## 12. Glossary
 - Lead: a token the scanner found. Survivor: a lead that passed every hard skip.

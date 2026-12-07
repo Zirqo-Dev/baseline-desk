@@ -3687,3 +3687,30 @@ equity entry, state round-trip, live.json exit block unchanged. Suite 720.
   or without the zero valuation; both are killed and neither earns a forward paper card. The 7-14 day H1 long form
   stays parked (no-bite share at or above 10%). The spec's caveats stand (4 of the 6 fill days not blind; liquidity
   logged only to sight + 24 h; entries are universe picks).
+
+## BL-54
+- What it is: the Signal log v1 Base lane (spec v1, approved by the owner 2026-12-04) lives in the public repo
+  Zirqo-Dev/signal-log, under the DECISIONS 2026-12-04 BL-54 exception to BL-50's "avoid new designs that depend on
+  staying public". Nothing in this repo reads it, and nothing here changed in code or config. Its spec decisions are in
+  signal-log's docs/DECISIONS.md.
+- Code (signal-log): 641778e2 (ingest, outcomes, guard, manual workflow, entry backfill Oct 21 - Dec 4 from
+  scout-raw-data ec21d939, 0 API calls) and 80637c1a (marks also store quote_token_price_usd; 62 tests).
+- Upstream, scout-raw-data main 2026-12-04: 77c8779 (evidence rule) and a632d34 (new_pools paging until overlap,
+  new_paging in each meta file).
+- Done-when checks: 1-5 and 8 passed at build (chat, 2026-12-04; check 5 reported by Claude Code). Check 6 (14 days
+  of hourly ingest, at least 95% of runs) and check 7 (at least 95% of due marks within 2 h, each with a quote_status)
+  count from go-live, about 2026-12-18. BL-54 stays Building until then.
+- Go-live: 2026-12-04 19:25:27Z, the owner's first dispatch of ingest.yml, bot commit f5b080e (golive.json).
+  Everything before it, the entry backfill included, is practice data only.
+- Hourly trigger (the owner's go, 2026-12-04): cron-job.org job "signal-log ingest", POST workflow_dispatch
+  {"ref":"main"} at minute 40 of every hour UTC, first scheduled run 20:40Z. It uses its own fine-grained token
+  "signal-log cron" (signal-log only; Actions read and write, Metadata read), which EXPIRES 2027-03-04: renew by late
+  February or the ingest stops silently. No token value is written anywhere.
+- First-days check (chat, 2026-12-07, signal-log at c4bca5e, 15:43Z): 67 of 68 hourly runs landed (2026-12-05 16Z
+  missing, cause unverified). All 20,491 due marks (m0, +1 h, +6 h, +24 h) were filled within 2 h (median 13 min, max
+  74 min), each with a quote_status. 0 pool_gone and 0 fetch_error rows, so 0 single-pool calls so far.
+- Outcome backfill (about 4,000 calls): deferred to the 2026-12-18 revisit with BL-55 (the owner, 2026-12-07). Why: a
+  backfilled mark is fetched at run time and keeps that observed_ts, so an old signal's +1 h .. +14 d marks would be
+  one current snapshot; only the sampled candle paths carry history; all of it is practice only.
+- BL-55 (pipeline phase 2: a parallel test runner on the Signal log, then the Solana lane) is carded for 2026-12-18;
+  its gate is checks 6 and 7.
