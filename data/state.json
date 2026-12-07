@@ -1,6 +1,6 @@
 {
   "baseline": {
-    "cash": 36.85222746980687,
+    "cash": 31.85222746980687,
     "cooldown": {
       "a:0x02f7f206726e6b0b3a269ba8e4e764f596112a68": "2026-12-08T01:48:26Z",
       "a:0x08b2101865a3fcc3d8953ba279f90b5087c2a777": "2026-12-08T00:53:17Z",
@@ -46,7 +46,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 1636,
+        "no_quote_ticks": 1637,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -65,17 +65,34 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 1636,
+        "no_quote_ticks": 1637,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
         "qty": 88523.24468567828,
         "symbol": "Zelleinu"
+      },
+      "0xd1b2e8790a080fae9064415850cb68a16783848e": {
+        "cost_usd": 5.0,
+        "entry_fill": 6.985716277931637e-06,
+        "entry_intended": 6.781e-06,
+        "entry_liq_usd": 52716.09,
+        "entry_qliq": 26359,
+        "entry_ts": "2026-12-07T17:28:20Z",
+        "ladder_done": [],
+        "last_price": 6.781e-06,
+        "launchpad": "other",
+        "no_quote_exit": true,
+        "orig_qty": 715746.2171481752,
+        "pair": "0x94afbff6a54fc058d7ba5b51f12393b2f53154a7",
+        "peak_price": 6.781e-06,
+        "qty": 715746.2171481752,
+        "symbol": "Santoshi"
       }
     },
     "refill_week": "2026-W50",
     "refills_usd": 202.3361239022233,
-    "ticks_since_buy": 14
+    "ticks_since_buy": 0
   },
   "desk": {
     "cash": 50.0,
@@ -5454,7 +5471,9 @@
         "symbol": "Quantum Resistant Ledger"
       },
       "0x393b43102da66a0d6346a50f0c138bd0b8507777": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 2.069e-05,
         "first_seen": "2026-12-07T16:28:20Z",
         "sight_pair": "0x57ab56b11bafae8a5842ac7d4fa95b1911d06e01049ba1fb24d5257befd5207f",
@@ -8272,7 +8291,8 @@
       },
       "0xd9964f55a174ab3512b526d7c72034cae23ff777": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 2.328e-05,
         "first_seen": "2026-12-07T11:28:17Z",
@@ -11557,6 +11577,12 @@
         "symbol": "ACR",
         "until": "2026-12-07T23:28:19Z"
       },
+      "0x2c5208e36169828fba2efd060dd8ce1fcfa0cccc": {
+        "at": "2026-12-07T17:28:20Z",
+        "reason": "real_depth",
+        "symbol": "Jenkins",
+        "until": "2026-12-08T17:28:20Z"
+      },
       "0x2c620057d74121903d2951b2004292c141bda7ea": {
         "at": "2026-12-06T21:43:17Z",
         "reason": "real_depth",
@@ -12078,6 +12104,12 @@
         "reason": "real_depth",
         "symbol": "National Oil Fund",
         "until": "2026-12-08T15:43:21Z"
+      },
+      "0x350c25f1a8f3575e60c7e0703e25d29b9a2fe165": {
+        "at": "2026-12-07T17:28:20Z",
+        "reason": "real_depth",
+        "symbol": "BIDEN",
+        "until": "2026-12-08T17:28:20Z"
       },
       "0x355f41ac8b9b396a9436b250f47c093d92ed1b41": {
         "at": "2026-12-07T10:08:23Z",
@@ -14707,6 +14739,12 @@
         "symbol": "TRC20",
         "until": "2026-12-08T14:13:19Z"
       },
+      "0xa67f3418d66b21c231731017c98fd2cf8d5ead81": {
+        "at": "2026-12-07T17:28:20Z",
+        "reason": "missing:liq_usd",
+        "symbol": "AMMNt",
+        "until": "2026-12-08T17:28:20Z"
+      },
       "0xa68cfb75e9a2dfeb6a9c4ad73c7898604503bba3": {
         "at": "2026-12-07T00:03:18Z",
         "reason": "real_depth",
@@ -16039,6 +16077,12 @@
         "symbol": "AERO",
         "until": "2026-12-07T23:18:18Z"
       },
+      "0xc1962bca16996ad29727721ec0d5d3d5a308a777": {
+        "at": "2026-12-07T17:28:20Z",
+        "reason": "real_depth",
+        "symbol": "AERO",
+        "until": "2026-12-08T17:28:20Z"
+      },
       "0xc1d619db34a35da769e3eace46684e82a8901777": {
         "at": "2026-12-06T23:23:16Z",
         "reason": "real_depth",
@@ -17223,12 +17267,6 @@
         "last_check": "2026-12-07T17:18:20Z",
         "symbol": "AERO"
       },
-      "0x350c25f1a8f3575e60c7e0703e25d29b9a2fe165": {
-        "checks": 1,
-        "first_seen": "2026-12-07T17:08:29Z",
-        "last_check": "2026-12-07T17:08:29Z",
-        "symbol": "BIDEN"
-      },
       "0x393b43102da66a0d6346a50f0c138bd0b8507777": {
         "checks": 4,
         "first_seen": "2026-12-07T16:28:20Z",
@@ -17236,9 +17274,9 @@
         "symbol": "AERO"
       },
       "0x3d00536fbd7d905e1c22c1a5185335b8c9a8ccc0": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-07T16:43:17Z",
-        "last_check": "2026-12-07T17:08:29Z",
+        "last_check": "2026-12-07T17:28:20Z",
         "symbol": "PROJECT VIDA"
       },
       "0x4ca0afc083097662da8e766623b305a51ade3777": {
@@ -17254,15 +17292,15 @@
         "symbol": "Staq"
       },
       "0x77d0dfb8cdb3fc88f1ea88c57946f6ae5a3aa777": {
-        "checks": 1,
+        "checks": 2,
         "first_seen": "2026-12-07T17:08:29Z",
-        "last_check": "2026-12-07T17:08:29Z",
+        "last_check": "2026-12-07T17:28:20Z",
         "symbol": "Staq"
       },
       "0x928a5059d1daaedce11df689d53431bb2ac90777": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-07T16:53:18Z",
-        "last_check": "2026-12-07T17:08:29Z",
+        "last_check": "2026-12-07T17:28:20Z",
         "symbol": "AERO"
       },
       "0x9b1ea398856448918b22ca8b6413a6e0d2495777": {
@@ -17290,9 +17328,9 @@
         "symbol": "A\u200aB\u200aR"
       },
       "0xd1b2e8790a080fae9064415850cb68a16783848e": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-07T16:53:18Z",
-        "last_check": "2026-12-07T17:08:29Z",
+        "last_check": "2026-12-07T17:28:20Z",
         "symbol": "Santoshi"
       }
     }
@@ -17838,7 +17876,7 @@
     "gate_restart": "BL-32",
     "machine_due": "",
     "max_dd_pct": {
-      "baseline": 377.28329194120096,
+      "baseline": 377.69138911950506,
       "desk": 9.811123120222184
     },
     "peak": {
