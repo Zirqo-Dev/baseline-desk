@@ -1,6 +1,6 @@
 {
   "baseline": {
-    "cash": 17.71928784088213,
+    "cash": 12.719287840882131,
     "cooldown": {
       "a:0x051ff2954b92f2e21a26f7126d0f712739508ae7": "2026-12-10T05:53:18Z",
       "a:0x067c9423ae73460a2aad32848ed5445dc4217854": "2026-12-10T04:23:18Z",
@@ -36,12 +36,29 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 2085,
+        "no_quote_ticks": 2086,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
         "qty": 22491.761282341395,
         "symbol": "MARSBASE"
+      },
+      "0x26ac486c825162017567900857106aac47318777": {
+        "cost_usd": 5.0,
+        "entry_fill": 0.00011108261111111111,
+        "entry_intended": 0.0001078,
+        "entry_liq_usd": 22177.96,
+        "entry_qliq": 11088,
+        "entry_ts": "2026-12-09T07:13:18Z",
+        "ladder_done": [],
+        "last_price": 0.0001078,
+        "launchpad": "other",
+        "no_quote_exit": true,
+        "orig_qty": 45011.54546141085,
+        "pair": "0xb89727ed408fe6f3d80a29ce316297a17a2d609d01ab9cc9ee938f2f7ecf5965",
+        "peak_price": 0.0001078,
+        "qty": 45011.54546141085,
+        "symbol": "AERO"
       },
       "0xa97d8577fef865b9717b7bc4102df9a24c940080": {
         "cost_usd": 5.0,
@@ -55,7 +72,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 2085,
+        "no_quote_ticks": 2086,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -65,7 +82,7 @@
     },
     "refill_week": "2026-W50",
     "refills_usd": 202.3361239022233,
-    "ticks_since_buy": 12
+    "ticks_since_buy": 0
   },
   "desk": {
     "cash": 50.0,
@@ -3895,6 +3912,14 @@
         "sight_qliq": 14353,
         "symbol": "UBF"
       },
+      "0x3492eff80a4fc0731208717df04e8f702aee1777": {
+        "done": [],
+        "first_price": 9.049e-05,
+        "first_seen": "2026-12-09T07:13:18Z",
+        "sight_pair": "0x5dde04cee273c852025e5c58b9549ac6c0bf47ac8f938030e187e3a56d01d2a7",
+        "sight_qliq": 10228,
+        "symbol": "AERO"
+      },
       "0x34ac7c6f48de29901e3388c4cac5025359d60757": {
         "done": [
           1,
@@ -5484,7 +5509,8 @@
       },
       "0x799726df643d7d8a7fe719c38008c5a4ae986868": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 6.093e-06,
         "first_seen": "2026-12-09T01:13:18Z",
@@ -5666,7 +5692,8 @@
       },
       "0x8742fd97bc48319e170696e740bc45ebc2b92777": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 9.896e-05,
         "first_seen": "2026-12-09T01:13:18Z",
@@ -13145,6 +13172,12 @@
         "symbol": "AERO",
         "until": "2026-12-09T13:28:20Z"
       },
+      "0x810e7553588760fba340898dc79dd82407e2e0e1": {
+        "at": "2026-12-09T07:13:18Z",
+        "reason": "real_depth",
+        "symbol": "AVAX",
+        "until": "2026-12-10T07:13:18Z"
+      },
       "0x81136176aa7cdb71781fe62d4794ec9f51990777": {
         "at": "2026-12-08T10:58:19Z",
         "reason": "missing:liq_usd",
@@ -17942,21 +17975,21 @@
     },
     "watch": {
       "0x01da8bc5bee791a97ac03016013a5fea39ebea5c": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-09T06:18:18Z",
-        "last_check": "2026-12-09T06:53:27Z",
+        "last_check": "2026-12-09T07:13:18Z",
         "symbol": "UBF"
       },
       "0x0700138b51ca892db8973e02b5c110b19492b777": {
-        "checks": 1,
+        "checks": 2,
         "first_seen": "2026-12-09T06:53:27Z",
-        "last_check": "2026-12-09T06:53:27Z",
+        "last_check": "2026-12-09T07:13:18Z",
         "symbol": "AERO"
       },
       "0x1760a19d95c5ac0877acabe76c0f6fc70ded164b": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-09T06:13:22Z",
-        "last_check": "2026-12-09T06:53:27Z",
+        "last_check": "2026-12-09T07:13:18Z",
         "symbol": "United Stat\u200aes Oi\u200al Ind\u200aex"
       },
       "0x25fd00bd7120af752ed70498c53dd0eaf12c3648": {
@@ -17966,9 +17999,9 @@
         "symbol": "United Stat\u200aes Oi\u200al Ind\u200aex"
       },
       "0x26ac486c825162017567900857106aac47318777": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-09T06:23:17Z",
-        "last_check": "2026-12-09T06:53:27Z",
+        "last_check": "2026-12-09T07:13:18Z",
         "symbol": "AERO"
       },
       "0x3283475b7a53801c7450c69a16c60709b7e390fa": {
@@ -17977,10 +18010,16 @@
         "last_check": "2026-12-09T07:08:19Z",
         "symbol": "BOOTR"
       },
+      "0x3492eff80a4fc0731208717df04e8f702aee1777": {
+        "checks": 1,
+        "first_seen": "2026-12-09T07:13:18Z",
+        "last_check": "2026-12-09T07:13:18Z",
+        "symbol": "AERO"
+      },
       "0x353f1695291f1e639d0479d5c7dc53350c678019": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-09T06:13:22Z",
-        "last_check": "2026-12-09T06:53:27Z",
+        "last_check": "2026-12-09T07:13:18Z",
         "symbol": "NOF"
       },
       "0x638d0cbbc78c2ae939c464f07ddba02e6c911777": {
@@ -17994,12 +18033,6 @@
         "first_seen": "2026-12-09T04:23:18Z",
         "last_check": "2026-12-09T07:08:19Z",
         "symbol": "AERO"
-      },
-      "0x810e7553588760fba340898dc79dd82407e2e0e1": {
-        "checks": 2,
-        "first_seen": "2026-12-09T06:38:18Z",
-        "last_check": "2026-12-09T06:53:27Z",
-        "symbol": "AVAX"
       },
       "0x8e6bc249e78f4118395db7de019fb0fcdadae777": {
         "checks": 10,
@@ -18020,9 +18053,9 @@
         "symbol": "BOOTR"
       },
       "0xb4f7108c56670ce505b532c2a2ed314341cf2777": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-09T06:03:18Z",
-        "last_check": "2026-12-09T06:53:27Z",
+        "last_check": "2026-12-09T07:13:18Z",
         "symbol": "AERO"
       },
       "0xc774a872a483db5e4939e07cbcab711406e5b777": {
@@ -18032,15 +18065,15 @@
         "symbol": "AERO"
       },
       "0xddf89b5a6a2ea63cb30c110fd86daa9c2982c777": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-09T06:38:18Z",
-        "last_check": "2026-12-09T06:53:27Z",
+        "last_check": "2026-12-09T07:13:18Z",
         "symbol": "AERO"
       },
       "0xf1ba0caa126aa432b78ec229282ce5e17194b777": {
-        "checks": 5,
+        "checks": 6,
         "first_seen": "2026-12-09T05:43:19Z",
-        "last_check": "2026-12-09T06:53:27Z",
+        "last_check": "2026-12-09T07:13:18Z",
         "symbol": "AERO"
       },
       "0xf5894d6acaca48b50fcc41574dbb94675ce8c777": {
@@ -18626,7 +18659,7 @@
     "gate_restart": "BL-32",
     "machine_due": "",
     "max_dd_pct": {
-      "baseline": 409.5088799411117,
+      "baseline": 409.74485917549987,
       "desk": 9.811123120222184
     },
     "peak": {
