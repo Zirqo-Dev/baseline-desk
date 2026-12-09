@@ -2700,3 +2700,12 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-12-09T15:43:22Z,desk,VERIFY,SPCX,0xefa7db6ae800e4feb425936c4a999545a1da8bfb,SKIP,real_depth,goplus=skipped until=2026-12-10T15:43:22Z b1=3 s1=0 b24=3 s24=0 liq=251941 dex=uniswap:v4 qliq=40 pair_age=5 token_age=5
 2026-12-09T15:43:22Z,desk,VERIFY,NOTF,0x018bb20c6dbb16aad5a7b97ccf798cb489060ce5,SKIP,real_depth,goplus=skipped until=2026-12-10T15:43:22Z b1=2 s1=0 b24=2 s24=0 liq=67279 dex=uniswap:v4 qliq=2314 pair_age=5 token_age=5
 2026-12-09T15:43:22Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=8 new=7 checked=15 passed=0 bought=0 held=0 deferred=0 dex_only=7 goplus=8 requests=32 secs=18.0 bl_positions=2 bl_due=0 bl_eligible=8 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=22 labels_done=22 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-12-09T15:48:24Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=2189
+2026-12-09T15:48:24Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=2189
+2026-12-09T15:48:24Z,desk,VERIFY,AERO,0x83cf21ba92d4dedcd79de528c4eb99bac8516777,WATCH,goplus_not_ready,"first_seen=2026-12-09T15:33:19Z checks=2 pending=honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct b1=103 s1=48 b24=103 s24=48 liq=23107 dex=uniswap:v4 qliq=11552 pair_age=20 token_age=20"
+2026-12-09T15:48:24Z,desk,VERIFY,CHIPS,0xd8f47a84024a66134acf1c32e0c7660898200777,SKIP,real_depth,goplus=skipped until=2026-12-10T15:48:24Z
+2026-12-09T15:48:24Z,desk,VERIFY,FTMW,0x4460b975d3ba03eae5fbc970b1f7782d9bea5a8e,SKIP,real_depth,goplus=skipped until=2026-12-10T15:48:24Z
+2026-12-09T15:48:24Z,desk,VERIFY,CPVL,0xe857d6caa84917798773885fdae530558dd43023,SKIP,missing:liq_usd,goplus=skipped until=2026-12-10T15:48:24Z
+2026-12-09T15:48:24Z,baseline,EXECUTE,,,HALT,loss_halt,value=17.18 day_start=29.60
+2026-12-09T15:48:24Z,baseline,EXECUTE,AERO,0x83cf21ba92d4dedcd79de528c4eb99bac8516777,SKIP,loss_halt,seed=202612091548 eligible=1 pick=0 pool=83cf21 desk=WATCH launchpad=other
+2026-12-09T15:48:24Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=1 new=3 checked=4 passed=0 bought=0 held=0 deferred=0 dex_only=3 goplus=1 requests=13 secs=2.9 bl_positions=2 bl_due=1 bl_eligible=1 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=3 labels_done=3 labels_calls=1 live=ok alerts=none alerts_sent=0
