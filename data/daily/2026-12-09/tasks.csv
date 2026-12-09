@@ -3680,3 +3680,9 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-12-09T20:33:21Z,desk,VERIFY,,0xc7489275f93bc8dfd01ebdbb697f977380a0658b,RETRY,fetch_error,first_seen=2026-12-09T20:13:20Z try=2 hosts=ds_pairs goplus=skipped
 2026-12-09T20:33:21Z,baseline,EXECUTE,ACR,0x1528fb1ff9e721470d95de4e9c9c2926b86dc669,SKIP,loss_halt,"seed=202612092033 eligible=2 pick=1 pool=12e4fc,1528fb desk=WATCH launchpad=other"
 2026-12-09T20:33:21Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=5 new=0 checked=5 passed=0 bought=0 held=0 deferred=0 dex_only=2 goplus=3 requests=16 secs=134.5 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=8 labels_done=0 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-12-09T20:38:19Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=2247
+2026-12-09T20:38:19Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=2247
+2026-12-09T20:38:19Z,desk,VERIFY,,0x0bd66a50f47fa4c13cb70fc3822587465bfe7777,SKIP,fetch_error_x3,first_seen=2026-12-09T18:33:19Z try=3 hosts=ds_pairs goplus=skipped until=2026-12-10T20:38:19Z
+2026-12-09T20:38:19Z,desk,VERIFY,BTF,0xc7489275f93bc8dfd01ebdbb697f977380a0658b,WATCH,goplus_not_ready,"first_seen=2026-12-09T20:13:20Z checks=2 pending=dev_pct,top10_pct b1=35 s1=2 b24=35 s24=2 liq=62976 dex=uniswap:v2 qliq=31487 pair_age=58 token_age=58"
+2026-12-09T20:38:19Z,baseline,EXECUTE,BTF,0xc7489275f93bc8dfd01ebdbb697f977380a0658b,SKIP,loss_halt,seed=202612092038 eligible=1 pick=0 pool=c74892 desk=WATCH launchpad=other
+2026-12-09T20:38:19Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=20 rechecks=2 new=0 checked=2 passed=0 bought=0 held=0 deferred=0 dex_only=1 goplus=1 requests=11 secs=93.5 bl_positions=2 bl_due=1 bl_eligible=1 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=10 labels_done=0 labels_calls=1 live=ok alerts=none alerts_sent=0

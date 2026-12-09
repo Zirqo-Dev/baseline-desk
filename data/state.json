@@ -44,7 +44,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 2246,
+        "no_quote_ticks": 2247,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -63,7 +63,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 2246,
+        "no_quote_ticks": 2247,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -73,7 +73,7 @@
     },
     "refill_week": "2026-W50",
     "refills_usd": 202.3361239022233,
-    "ticks_since_buy": 69
+    "ticks_since_buy": 70
   },
   "desk": {
     "cash": 50.0,
@@ -6336,16 +6336,7 @@
     }
   },
   "leads": {
-    "retry": {
-      "0x0bd66a50f47fa4c13cb70fc3822587465bfe7777": {
-        "last": "2026-12-09T20:33:21Z",
-        "tries": 2
-      },
-      "0xc7489275f93bc8dfd01ebdbb697f977380a0658b": {
-        "last": "2026-12-09T20:33:21Z",
-        "tries": 2
-      }
-    },
+    "retry": {},
     "skips": {
       "0x0000006238e3c7797ae71827da303560bae1b125": {
         "at": "2026-12-09T04:08:23Z",
@@ -6928,6 +6919,12 @@
         "reason": "missing:liq_usd",
         "symbol": "SMDW",
         "until": "2026-12-10T15:28:18Z"
+      },
+      "0x0bd66a50f47fa4c13cb70fc3822587465bfe7777": {
+        "at": "2026-12-09T20:38:19Z",
+        "reason": "fetch_error_x3",
+        "symbol": "",
+        "until": "2026-12-10T20:38:19Z"
       },
       "0x0bec5c6d3653490350242cd260e6477851382dec": {
         "at": "2026-12-09T20:13:20Z",
@@ -15937,12 +15934,6 @@
       }
     },
     "watch": {
-      "0x0bd66a50f47fa4c13cb70fc3822587465bfe7777": {
-        "checks": 6,
-        "first_seen": "2026-12-09T18:33:19Z",
-        "last_check": "2026-12-09T20:13:20Z",
-        "symbol": "AERO"
-      },
       "0x0dfeae6473f2782eca9b10311397d20e89199414": {
         "checks": 10,
         "first_seen": "2026-12-09T17:43:18Z",
@@ -16004,9 +15995,9 @@
         "symbol": "AERO"
       },
       "0xc7489275f93bc8dfd01ebdbb697f977380a0658b": {
-        "checks": 1,
+        "checks": 2,
         "first_seen": "2026-12-09T20:13:20Z",
-        "last_check": "2026-12-09T20:13:20Z",
+        "last_check": "2026-12-09T20:38:19Z",
         "symbol": "BTF"
       },
       "0xdeaea79c2bf3cfaa60830435d8418a988b32e777": {
