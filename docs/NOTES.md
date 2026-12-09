@@ -3475,7 +3475,7 @@ Design:
 - Logging: every EXIT HOLD no_quote row now carries detail `no_quote_ticks=N` (logging only; reason and row count
   unchanged; report._kv() and alerts read the same rows, test).
 
-- Known gap: quote() also returns None on a fetch error (429, 5xx, timeout: adapters/base.py:526 and :536), so a DexScreener outage of 1 h or more counts toward no_quote_dead and would close new positions at -100% in both books. Paper only; fix in its own story before any real money (before-live list).
+- Known gap (CLOSED by BL-53, 2026-12-09; see "BL-53"): quote() also returns None on a fetch error (429, 5xx, timeout: adapters/base.py:526 and :536), so a DexScreener outage of 1 h or more counts toward no_quote_dead and would close new positions at -100% in both books. Paper only; fix in its own story before any real money (before-live list).
 
 State keys (data/state.json, per position): `no_quote_exit` (true, set at entry from BL-51 on) and `no_quote_ticks`
 (int, set by the first exits.check() after the deploy).
@@ -3714,3 +3714,61 @@ equity entry, state round-trip, live.json exit block unchanged. Suite 720.
   one current snapshot; only the sampled candle paths carry history; all of it is practice only.
 - BL-55 (pipeline phase 2: a parallel test runner on the Signal log, then the Solana lane) is carded for 2026-12-18;
   its gate is checks 6 and 7.
+
+
+## BL-53
+Built 2026-12-09 (the owner's go; DECISIONS 2026-12-09 BL-53): closes the BL-51 known gap. A failed quote request is
+no longer a no-quote answer, so only real no-quote answers count toward no_quote_dead.
+
+Design:
+- adapters/base.py quote(): when the saved-pool read (/latest/dex/pairs/base/<pair>) or the fallback read
+  (/token-pairs/v1/base/<address>) gets FETCH_ERROR from Client.get, quote() returns that same sentinel
+  (base.FETCH_ERROR), not None. As before, a failed saved-pool read does not go on to the fallback (1 request).
+  Unchanged: a 200 with no pair for the token (None after the fallback), a 4xx (the pool counts as gone: fallback, then
+  None if the fallback has no pair), a missing number (the key is left out of the dict). The CLI
+  (python -m adapters.base quote ...) prints "fetch_error" for it.
+- What counts as a fetch error is Client.get's existing sorting, unchanged: HTTP 429 and any 5xx, a timeout, and also
+  a bad answer that is not JSON (ValueError) and any connection error (URLError / OSError: DNS failure, connection
+  refused, reset). All of these log fetch_error, not no_quote. Any other 4xx stays a real answer (None).
+- core/exits.py check(): if quote() returns FETCH_ERROR, one tasks.csv row EXIT HOLD reason fetch_error, detail
+  no_quote_ticks=N, where N is the position's stored count (0 if the key is absent; the key is not created). No count,
+  no reset, no mark (last_price, peak_price, last_liq_usd, last_qliq untouched), no sell, no exit rule; the position is
+  checked again next tick. Desk and twin alike (both quote through the same lambda in core/tick.py, unchanged).
+  exits.py imports FETCH_ERROR from adapters.base (core/tick.py and core/labels.py already import adapters.base).
+- A real no-quote still adds 1 and still closes a marked position at 0 (no_quote_dead) on the 12th real one; fetch
+  errors between real no-quotes neither add nor reset, so the 12 need not be consecutive ticks, only consecutive
+  answers. A real quote still resets to 0.
+- Unmarked positions (open before BL-51) are still never sold; report.no_quote_dead() / sell_value() and live.json read
+  the same no_quote_ticks, so a fetch error neither brings their display value to 0 nor back from it.
+- No new request, no config.py change, no threshold change, no Telegram or alert change. report._kv() reads the new
+  row's detail like a no_quote row; alerts never read HOLD rows; report and live.json count no HOLD reason.
+- While a fetch error lasts no exit rule can fire (no stop, trail, time stop or liq_pull), the same as for no_quote
+  before; that is unchanged.
+
+Open question for the owner (before-live list; no code in BL-53):
+- A fetch-error-streak alert, and the persistent-error case: a position whose pair keeps getting a 5xx or a bad answer
+  (not a general outage) never counts toward no_quote_dead, so it is held forever and live.json and the report keep
+  its last mark (its real value may be far lower). Options: a cap on consecutive fetch errors (after K in a row they
+  count, or the position is treated like no_quote_dead), a Telegram alert on a streak, or both. The owner picks the
+  rule and the number; it is a new story.
+- Before-live list (no single list existed before; named here): this question joins the items already marked "before
+  live" elsewhere (stale-checkout tick misses, DECISIONS 2026-11-06; the BL-50 paid-plan reassessment).
+
+Tests: tests/test_bl53.py (16): urllib's urlopen is replaced, so the real Client.get sorts each answer. quote(): 429,
+5xx and timeout on the saved pool (1 request, no fallback) and on the fallback (with and without a saved pool) return
+FETCH_ERROR; bad JSON and a refused connection too; empty answers, a 404 and a missing number unchanged. exits.check():
+every fetch-error kind holds without counting, marking or selling; the HOLD row carries the unchanged count; a first
+fetch error creates no counter; no sell at 11 during a 24-tick outage (desk and twin); an empty answer still counts and
+closes on the 12th (desk and twin); 11 real no-quotes interleaved with 11 errors stay open and close on the 12th real
+one; recovery (errors between no-quotes neither add nor reset; a real quote after errors resets to 0 and the rules run;
+an error after the reset keeps 0); an unmarked position is never sold and its display value is neither reached nor
+cleared by errors; HOLD rows parse (report._kv, no alert, no close); state round-trip.
+Changed existing test: tests/test_tick.py test_fetch_error_is_no_quote asserted quote() returns None on a fetch error,
+the behaviour BL-53 changes; renamed test_fetch_error_is_not_no_quote, it now expects base.FETCH_ERROR.
+tests/test_bl51.py unchanged and passing.
+Suite (stdlib unittest, Python 3.13.18) under the strict seal guard (an open() guard, not committed: all of
+backtest/ and data/daily/ closed, any outcomes.csv refused): 771 run, 696 pass, 75 blocked, 0 other; the same 75
+before and after (before BL-53: 755 run, 680 pass, 75 blocked). The 75: test_bl34 13, test_bl34_fixes 6, test_bl34_v3
+18, test_bl39 4, test_bl43 5, test_bl52 22, test_costs 5, test_snapshot 2. The guard is stricter than BL-52's (which let
+backtest/specs/, status.json, early candle files and data/daily/ up to 2026-11-07 through). The 63 beyond BL-52's 12 are in test_bl34, test_bl34_fixes, test_bl34_v3, test_bl43 and test_bl52; none of them calls quote() or exits.check() (adapters.base is loaded through other imports, and core.exits in test_bl43 only through its tests.test_site import; test_site runs and passes); the BL-52-style guard (12 blocked) was not rerun. Every
+open the guard caught was refused, so no sealed file was read.

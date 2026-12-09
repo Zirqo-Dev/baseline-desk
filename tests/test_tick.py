@@ -62,8 +62,9 @@ class QuoteTest(unittest.TestCase):
         c = FakeClient({"token-pairs": load("dexscreener_fresh")})
         self.assertEqual(base.quote(FRESH, "", c)["source"], "fallback")
 
-    def test_fetch_error_is_no_quote(self):
-        self.assertIsNone(base.quote(FRESH, FRESH_PAIR, FakeClient({})))
+    def test_fetch_error_is_not_no_quote(self):
+        # BL-53: a failed request returns FETCH_ERROR, told apart from a real no-quote answer (None)
+        self.assertIs(base.quote(FRESH, FRESH_PAIR, FakeClient({})), base.FETCH_ERROR)
 
     def test_missing_liquidity_stays_missing_no_fallback(self):
         pairs = load("dexscreener_fresh")

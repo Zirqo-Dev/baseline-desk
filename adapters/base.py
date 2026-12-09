@@ -33,6 +33,7 @@ DexScreener side (and GeckoTerminal age), GoPlus is not called and the facts car
 
 quote(address, pair) prices a held token for EXIT (DECISIONS 2026-10-23, BL-7 B): the pool we
 bought in, else the deepest Base pool ("fallback") only when that pool is gone. 1 request, 2 on fallback.
+A failed request on either read returns FETCH_ERROR, told apart from a real no-quote answer (None) (BL-53).
 
 token_batch(addresses) (BL-26 outcome labels, logging only): one DexScreener /tokens/v1/base request for up to
 30 addresses. It answers ONE pair per token (the deepest; probe 2026-10-30), not every Base pair.
@@ -514,8 +515,10 @@ def quote(address, pair="", client=None):
     qliq (BL-32, friction only, never an exit rule) = quote_liq() of the pair read, left out when "na".
 
     Reads the pool we bought in. Only when that pool is gone (no pair in the answer, or a 4xx)
-    falls back to the highest-liquidity Base pair. A failed request (429, 5xx, timeout) or a
-    missing number is left out, so exits.check() logs HOLD no_quote.
+    falls back to the highest-liquidity Base pair. A missing number is left out and no pair at all
+    is None, so exits.check() logs HOLD no_quote. BL-53: a failed request on either read (FETCH_ERROR:
+    429, 5xx, timeout, connection error or bad JSON) returns FETCH_ERROR itself, never None, so
+    exits.check() logs HOLD fetch_error and does not count it toward no_quote_dead.
     """
     c = client or Client()
     address, pair = _lower(address), _lower(pair)
@@ -523,7 +526,7 @@ def quote(address, pair="", client=None):
     if pair:
         body = c.get("ds_pairs", f"{DS}/latest/dex/pairs/base/{pair}")
         if body is FETCH_ERROR:
-            return None
+            return FETCH_ERROR  # BL-53: a failed request is not a no-quote answer
         body = body if isinstance(body, dict) else {}
         pairs = body.get("pairs") if isinstance(body.get("pairs"), list) else []
         found, side = pick_pair(pairs + [body.get("pair")], address)
@@ -533,7 +536,7 @@ def quote(address, pair="", client=None):
         source = "fallback"
         body = c.get("ds_pairs", f"{DS}/token-pairs/v1/base/{address}")
         if body is FETCH_ERROR:
-            return None
+            return FETCH_ERROR  # BL-53: a failed request is not a no-quote answer
         found, side = pick_pair(body, address)
     if not found:
         return None
@@ -568,7 +571,8 @@ def main(argv):
         return 0
     if len(argv) in (2, 3) and argv[0] == "quote":
         c = Client()
-        print(quote(argv[1], argv[2] if len(argv) == 3 else "", c))
+        q = quote(argv[1], argv[2] if len(argv) == 3 else "", c)
+        print("fetch_error" if q is FETCH_ERROR else q)
         print(f"requests: {len(c.calls)} " + ", ".join(str(s) for _, s in c.calls))
         return 0
     if argv == ["scan"]:

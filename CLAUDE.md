@@ -53,7 +53,8 @@ VERIFY   core/verify.py universe_skip() the universe both books share (BL-31): d
 VERIFY   core/leads.py             24h skip memory + GoPlus watchlist ("leads" in data/state.json)
 VERIFY   prompts/x_read.py         optional Grok X-read (GROK_ENABLED, GROK_DAILY_CAP)   -> GO or SKIP
 EXECUTE  core/desk.py              limits -> size off balance -> paper fill minus friction
-EXIT     core/exits.py             liquidity pull, hard stop, ladder, trail, time stop; no_quote_dead (BL-51)
+EXIT     core/exits.py             liquidity pull, hard stop, ladder, trail, time stop; no_quote_dead (BL-51);
+                                   a failed quote request is HOLD fetch_error, never counted (BL-53)
 BASELINE core/baseline.py          random twin, book "baseline": 1 random lead every 12 ticks from universe_skip() (BL-8, BL-31)
 BOOK     core/book.py              weekly refill to 50 USD cash, both books, BOOK REFILL rows, never P&L (BL-31)
 REPORT   core/report.py            desk vs random baseline -> data/report.json, in the tick on the UTC day roll
@@ -328,8 +329,12 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   terminal and Paper equity card byte-identical (screenshots and sha256 pins). Telegram daily adds "<book> refilled +$x
   (not P&L)" (from state.json report.equity), "Gate B since ... · random N closes · kill at 200" and a per-trade line per
   book; every BL-3 line stays; no BL-34 line (core/ never reads backtest/, test) (docs/NOTES.md "BL-43").
-  Tests: stdlib unittest, `python -m unittest` (755 on 3.13.18; under the BL-52 seal guard 743 pass, 12 blocked by the
-  seal because they open closed paths, docs/NOTES.md "BL-52").
+  Tests: stdlib unittest, `python -m unittest` (771 on 3.13.18). Suite under the strict seal guard (all of backtest/
+  and data/daily/ closed, any outcomes.csv refused): 771 run, 696 pass, 75 blocked, 0 other; the same 75 before and
+  after BL-53. The 63 beyond BL-52's 12 are in test_bl34, test_bl34_fixes, test_bl34_v3, test_bl43 and test_bl52; none
+  of them calls quote() or exits.check() (adapters.base is loaded through other imports, and core.exits in test_bl43
+  only through its tests.test_site import; test_site runs and passes); the BL-52-style guard (12 blocked) was not
+  rerun (docs/NOTES.md "BL-53").
 - cron-job.org token "baseline-desk cron" (it dispatches tick.yml and costs.yml) EXPIRES Thu 2027-01-21: renew by early
   January or the desk and the cost meter stop silently.
 - Technical detail per card, GoPlus diagnosis, BL-20 budget and full open items: docs/NOTES.md.
@@ -532,9 +537,17 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   open at the deploy (no mark) are never sold (non-negotiable 7) and are valued at 0 in liq_value, live.json
   (no_quote: true) and report after 12 such ticks, display only. State per position: no_quote_exit, no_quote_ticks;
   HOLD no_quote rows carry no_quote_ticks=N. Hypothesis in LEARNINGS (docs/NOTES.md "BL-51").
-  Known gap: quote() also returns None on a fetch error (429, 5xx, timeout: adapters/base.py:526 and :536), so a DexScreener outage of 1 h or more counts toward no_quote_dead and would close new positions at -100% in both books. Paper only; fix in its own story before any real money (before-live list).
+  Known gap, CLOSED by BL-53 (2026-12-09): quote() also returned None on a fetch error (429, 5xx, timeout), so a
+  DexScreener outage of 1 h or more counted toward no_quote_dead and would have closed new positions at -100% in both books.
   BL-51 Done (live check passed 2026-12-03 per chat: both stuck twin positions show 0 with no_quote, no forced exit).
-- BL-53 carded, not started: fetch errors must not count as no quote (the BL-51 known gap above).
+- BL-53 (2026-12-09, the owner's go): adapters/base.py quote() returns FETCH_ERROR (not None) when either read (saved
+  pool or fallback) fails: 429, 5xx, timeout, and also bad JSON and connection errors (DNS, refused), as Client.get
+  already sorts them. core/exits.py check() logs EXIT HOLD fetch_error no_quote_ticks=N with N unchanged (no count,
+  no reset, no mark, no sell, no rule), desk and twin alike; a real empty answer, a 4xx or a missing number still counts
+  as no_quote, and a real quote still resets to 0. Unmarked positions and the report / live.json display rules are
+  unchanged; no new request, no config, threshold or alert change. Open (before live): a pair that keeps failing
+  never counts toward no_quote_dead, so it is held forever on its last mark; a cap on consecutive fetch errors, an alert,
+  or both is the owner's question (docs/NOTES.md "BL-53").
 - BL-52 (2026-12-04, the owner's go and build, DECISIONS 2026-12-03 (a)-(e)): a cheap kill-only screen of two exit
   hypotheses against today's exits R (H1-short: no 45-min time stop; H2: half at 2x + trail), 48 h paired, development
   days only; a survivor earns only a pre-registered forward paper card, never money or a config change. Counts-only gate
@@ -553,7 +566,8 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   2027-03-04: renew by late February); first-days check 67 of 68 runs, all 20,491 due marks within 2 h; Building until
   checks 6 and 7 count 14 days (docs/NOTES.md "BL-54").
 - Next step: BL-52 is closed (the owner, 2026-12-03); no rerun (a rerun needs an owner line in DECISIONS and never
-  replaces the result). No strategy candidate is queued; BL-53 comes before any real money. BL-54 collects; checks 6 and 7
+  replaces the result). No strategy candidate is queued. BL-53 is built; chat checks the first EXIT HOLD fetch_error rows
+  (if any) and the owner answers its before-live question (a fetch-error cap, an alert, or both). BL-54 collects; checks 6 and 7
   about Dec 18, then BL-54 can close, BL-55 starts and the outcome backfill is decided.
   BL-39 is retired by its stage 1 run (spec v2.1: "A stage that fails 2, 3 or 4 is retired"); stage 2
   (Mondays Sep 7 .. Oct 26) is never read and stays unspent; no "stage 1 pass" row, no stage 2 run, no rerun (Q12
@@ -575,7 +589,7 @@ buy_tax_pct, sell_tax_pct, lp_locked_pct, dev_pct, top10_pct, launchpad, risk_fl
   its returns exist only in its stage 1 result, stage 2's weeks are unread); the execution design is researched in
   parallel (no wallet code). BL-38..BL-42 are candidates only (DECISIONS 2026-11-04). The owner checks the deployed site
   and the first Telegram daily summary with the BL-43 lines.
-- Last updated: 2026-12-07 (BL-54 Signal log live).
+- Last updated: 2026-12-09 (BL-53 fetch errors are not no-quote).
 
 ## 12. Glossary
 - Lead: a token the scanner found. Survivor: a lead that passed every hard skip.

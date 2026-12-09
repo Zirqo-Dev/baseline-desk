@@ -7,6 +7,7 @@ price (where the rule should have fired) next to the fill (stop slippage).
 """
 from datetime import datetime, timezone
 
+from adapters.base import FETCH_ERROR
 from core import config, desk
 
 
@@ -41,7 +42,7 @@ def decide(pos, price, liq_usd, now):
 def check(book, quote, now):
     """Run the exit rules on every open position.
 
-    quote(address) -> {"price": float, "liq_usd": float, "source": "pool" | "fallback", "qliq"} or None.
+    quote(address) -> {"price": float, "liq_usd": float, "source": "pool" | "fallback", "qliq"}, None or FETCH_ERROR.
     qliq (BL-32) prices the sell's friction only; no exit rule reads it (liq_pull still reads liq_usd).
     A missing number means HOLD (reason "no_quote", detail no_quote_ticks=N); the position is checked again next run.
     A fallback quote (our pool is gone) adds "quote=fallback" to the EXIT row and the trade row.
@@ -49,12 +50,20 @@ def check(book, quote, now):
     to 0). A position marked no_quote_exit at entry closes at quote 0 (no_quote_dead, -100%) on its
     config.NO_QUOTE_DEAD_TICKS-th; an unmarked one (open at the deploy) is never sold: non-negotiable 7, its exits stay
     as they were, and report.sell_value() values it at 0 (display only).
+    BL-53: a failed request (quote() returns FETCH_ERROR: 429, 5xx, timeout, connection error, bad JSON) is not a
+    no-quote answer: HOLD (reason "fetch_error", detail no_quote_ticks=N), N left as it was (not counted, not reset, the
+    key not created), no mark, no sell, no rule; the position is checked again next run. Desk and twin alike.
     Returns the number of SELL rows logged (BL-27's live.json last_tick.exits; nothing reads it for a decision).
     """
     sold = 0
     for address in list(book.positions):
         pos = book.positions[address]
-        q = quote(address) or {}
+        q = quote(address)
+        if q is FETCH_ERROR:  # BL-53: neither counts toward no_quote_dead nor resets the count
+            book.task(now, "EXIT", pos["symbol"], address, "HOLD", "fetch_error",
+                      f"no_quote_ticks={pos.get('no_quote_ticks', 0)}")
+            continue
+        q = q or {}
         price, liq = q.get("price"), q.get("liq_usd")
         if price is None or liq is None:
             n = pos["no_quote_ticks"] = pos.get("no_quote_ticks", 0) + 1
