@@ -3915,3 +3915,10 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-12-10T23:23:19Z,desk,VERIFY,HANDS,0x5b882f6845ee62bda4c7ed698f0a191e9c8b5628,SKIP,real_depth,goplus=skipped until=2026-12-11T23:23:19Z
 2026-12-10T23:23:19Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-12-10T23:23:19Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=22 rechecks=0 new=4 checked=4 passed=0 bought=0 held=0 deferred=0 dex_only=3 goplus=1 requests=13 secs=3.0 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=1 labels_done=1 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-12-10T23:28:21Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=2564
+2026-12-10T23:28:21Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=2564
+2026-12-10T23:28:21Z,desk,VERIFY,bob,0x4c680fd2f00c152f589fcc1fe3360ff13aa248b8,SKIP,goplus_timeout,first_seen=2026-12-10T20:23:19Z checks=11 until=2026-12-11T23:28:21Z b1=0 s1=0 b24=120 s24=94 liq=20259 dex=uniswap:v4 qliq=10405 pair_age=190 token_age=190
+2026-12-10T23:28:21Z,desk,VERIFY,BOX,0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5,WATCH,goplus_not_ready,first_seen=2026-12-10T21:28:21Z checks=8 pending=honeypot b1=136 s1=84 b24=1368 s24=890 liq=59218 dex=uniswap:v4 qliq=23386 pair_age=134 token_age=134
+2026-12-10T23:28:21Z,desk,VERIFY,SI,0x78b34bc5b5668de166b201bb8fd441b6f5ab57c6,SKIP,real_depth,first_seen=2026-12-10T23:08:20Z checks=2 goplus=skipped until=2026-12-11T23:28:21Z
+2026-12-10T23:28:21Z,baseline,EXECUTE,BOX,0xd97aa2d0bcee6a5461552e50bf5f1fd12a72b0c5,SKIP,loss_halt,seed=202612102328 eligible=1 pick=0 pool=d97aa2 desk=WATCH launchpad=other
+2026-12-10T23:28:21Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=22 rechecks=3 new=0 checked=3 passed=0 bought=0 held=0 deferred=0 dex_only=1 goplus=2 requests=12 secs=4.3 bl_positions=2 bl_due=1 bl_eligible=1 bl_bought=0 report=none machine=none bl_error=none labels=none labels_due=0 labels_done=0 labels_calls=0 live=ok alerts=none alerts_sent=0
