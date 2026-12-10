@@ -46,7 +46,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 2533,
+        "no_quote_ticks": 2534,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -65,7 +65,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 2533,
+        "no_quote_ticks": 2534,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -75,7 +75,7 @@
     },
     "refill_week": "2026-W50",
     "refills_usd": 202.3361239022233,
-    "ticks_since_buy": 206
+    "ticks_since_buy": 207
   },
   "desk": {
     "cash": 50.0,
@@ -395,7 +395,9 @@
         "symbol": "ABR"
       },
       "0x0525f1c196b17705e6ecac6ba2aa106316d4def1": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 9.065e-06,
         "first_seen": "2026-12-10T19:53:25Z",
         "sight_pair": "0x651c9ace9332ec6120f08e2aee72c5c5b08c78dd",
@@ -3299,7 +3301,9 @@
         "symbol": "VIDA"
       },
       "0x2fc4b3183668004b3d76dcfe8bf455a9034c08c0": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.0001506,
         "first_seen": "2026-12-10T19:53:25Z",
         "sight_pair": "0x8045be6870eda2fbcf740b33a4ed8dc6c02c368ef2df9f380238ca5c36e6c53f",
@@ -6165,6 +6169,14 @@
         "sight_qliq": 10317,
         "symbol": "PI"
       },
+      "0xe1ac8e6e0ac4ab91f13afc03a7beeace1ae84c1e": {
+        "done": [],
+        "first_price": 0.1029,
+        "first_seen": "2026-12-10T20:58:19Z",
+        "sight_pair": "0xc6bd869a0291672a971aafbce142250f42bc0654cef6e5063fd9575c874aa1be",
+        "sight_qliq": 5050,
+        "symbol": "ELSA"
+      },
       "0xe1d011e301fec0d57901f72cc7970dc4f10f47a5": {
         "done": [
           1,
@@ -8077,6 +8089,12 @@
         "reason": "missing:liq_usd",
         "symbol": "SHRINCS",
         "until": "2026-12-11T08:58:21Z"
+      },
+      "0x1a8c9dff81c093986031524e7e0eccce373658c5": {
+        "at": "2026-12-10T20:58:19Z",
+        "reason": "real_depth",
+        "symbol": "RobRun",
+        "until": "2026-12-11T20:58:19Z"
       },
       "0x1a9d695774b5e3c8248b90858cfa38abf394a22a": {
         "at": "2026-12-10T10:33:20Z",
@@ -15062,6 +15080,12 @@
         "symbol": "SNDKB",
         "until": "2026-12-10T21:48:26Z"
       },
+      "0xe1ac8e6e0ac4ab91f13afc03a7beeace1ae84c1e": {
+        "at": "2026-12-10T20:58:19Z",
+        "reason": "real_depth",
+        "symbol": "ELSA",
+        "until": "2026-12-11T20:58:19Z"
+      },
       "0xe1d011e301fec0d57901f72cc7970dc4f10f47a5": {
         "at": "2026-12-10T11:38:22Z",
         "reason": "goplus_timeout",
@@ -15367,6 +15391,12 @@
         "reason": "real_depth",
         "symbol": "ZORB",
         "until": "2026-12-11T06:13:19Z"
+      },
+      "0xeda96d415d961c0e576e645dfe0909c63761c701": {
+        "at": "2026-12-10T20:58:19Z",
+        "reason": "real_depth",
+        "symbol": "loopcat",
+        "until": "2026-12-11T20:58:19Z"
       },
       "0xede0e515f05e240b2a439ab1889b6630d0729fda": {
         "at": "2026-12-09T23:53:18Z",
@@ -15755,9 +15785,9 @@
     },
     "watch": {
       "0x008d59d62f3486aba1bde821540765197f2c70ce": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-12-10T18:33:21Z",
-        "last_check": "2026-12-10T20:38:21Z",
+        "last_check": "2026-12-10T20:58:19Z",
         "symbol": "STC"
       },
       "0x0db6b4b621ed15438fbd1bbad988f752aa916340": {
@@ -15773,15 +15803,15 @@
         "symbol": "CALLOOOR"
       },
       "0x2bef08d3d5563c1feb4142abc7a688c0d0496360": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-10T19:43:20Z",
-        "last_check": "2026-12-10T20:38:21Z",
+        "last_check": "2026-12-10T20:58:19Z",
         "symbol": "CALLOOOR"
       },
       "0x4b84b6be21eb43a059959df4761fe644dfd52931": {
-        "checks": 10,
+        "checks": 11,
         "first_seen": "2026-12-10T18:03:19Z",
-        "last_check": "2026-12-10T20:38:21Z",
+        "last_check": "2026-12-10T20:58:19Z",
         "symbol": "CHATGPT"
       },
       "0x4c680fd2f00c152f589fcc1fe3360ff13aa248b8": {
@@ -15791,21 +15821,21 @@
         "symbol": "bob"
       },
       "0x5b99edd035dd35a271c8e48dca4a1e879648376a": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-12-10T18:38:25Z",
-        "last_check": "2026-12-10T20:38:21Z",
+        "last_check": "2026-12-10T20:58:19Z",
         "symbol": "UOX"
       },
       "0x5d7c524225b6fc89f538adf43fd20ad6b80b8793": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-12-10T18:38:25Z",
-        "last_check": "2026-12-10T20:38:21Z",
+        "last_check": "2026-12-10T20:58:19Z",
         "symbol": "TSLA"
       },
       "0x6089422cbc8aafca0021930e6a8afbb174398e9c": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-10T19:58:21Z",
-        "last_check": "2026-12-10T20:38:21Z",
+        "last_check": "2026-12-10T20:58:19Z",
         "symbol": "AVAX"
       },
       "0x7c549702f4299f12b2fff91642b420bc56cf3135": {
@@ -15815,9 +15845,9 @@
         "symbol": "subagent"
       },
       "0x8985159a85c8f0767956f78862c430132b0a147e": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-10T18:48:23Z",
-        "last_check": "2026-12-10T20:38:21Z",
+        "last_check": "2026-12-10T20:58:19Z",
         "symbol": "RI"
       },
       "0x9ff71585fc224f34619550c83cf8c2fb0fa96703": {
@@ -15833,9 +15863,9 @@
         "symbol": "STRKFUN"
       },
       "0xba37660bf0c68b7dc607ad288648444f16bd93a2": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2026-12-10T18:13:22Z",
-        "last_check": "2026-12-10T20:38:21Z",
+        "last_check": "2026-12-10T20:58:19Z",
         "symbol": "CNT"
       },
       "0xd8318c6e97f998f743c976c41a41bf40fd7873de": {
@@ -15845,9 +15875,9 @@
         "symbol": "TWO"
       },
       "0xe417fa3643d045a3fba8bbd92bead13fa262c2d8": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-10T19:58:21Z",
-        "last_check": "2026-12-10T20:38:21Z",
+        "last_check": "2026-12-10T20:58:19Z",
         "symbol": "AVAX"
       },
       "0xedfd1910f03dff77c58576c176c3bf378dd2866d": {
