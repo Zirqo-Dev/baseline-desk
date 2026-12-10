@@ -46,7 +46,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 2391,
+        "no_quote_ticks": 2392,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -65,7 +65,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 2391,
+        "no_quote_ticks": 2392,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -75,7 +75,7 @@
     },
     "refill_week": "2026-W50",
     "refills_usd": 202.3361239022233,
-    "ticks_since_buy": 64
+    "ticks_since_buy": 65
   },
   "desk": {
     "cash": 50.0,
@@ -3224,7 +3224,8 @@
       },
       "0x310b96538a84547a7d1229d4e3cd2180301bfe8e": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 8.838e-05,
         "first_seen": "2026-12-10T03:03:18Z",
@@ -4555,6 +4556,14 @@
         "sight_qliq": 0,
         "symbol": "USOV Oil"
       },
+      "0x5ebdb9b246daa304fed702385b9fc32d12cae64a": {
+        "done": [],
+        "first_price": 9.677e-05,
+        "first_seen": "2026-12-10T09:03:19Z",
+        "sight_pair": "0x1d559c4cb653627c688b09dec579b9009994247605efde069988be7112c19a18",
+        "sight_qliq": 10636,
+        "symbol": "quantmas"
+      },
       "0x60422b8217f6702ee6cc23aa1ee42307f3667ecb": {
         "done": [
           1,
@@ -4912,17 +4921,6 @@
         "sight_pair": "0xc152152743f8e78d799f59a74693dd1d8be9df05e9dae2a5f96d77391f4bfd5c",
         "sight_qliq": 1,
         "symbol": "LIANG RIP"
-      },
-      "0x7b84129e2d73b95ab42ee8316da057295b7a8036": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.0003155,
-        "first_seen": "2026-12-09T09:03:18Z",
-        "sight_pair": "0x1b076229a91d123e5e5a18372c8c0328ffaa2ee22037641d00ba84e0f58b050d",
-        "sight_qliq": 1,
-        "symbol": "UBF"
       },
       "0x7db921eca6c0729e6253b9cb62e655e77e95b7dc": {
         "done": [
@@ -6014,17 +6012,6 @@
         "sight_qliq": 10398,
         "symbol": "\u4f60\u597d"
       },
-      "0xd50f794dd737474a5da6bfb83b54db2ad8abc777": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 9.648e-05,
-        "first_seen": "2026-12-09T09:03:18Z",
-        "sight_pair": "0x0530ac016ba7dee84cc247d1237b4bdbe42a9829a8ae4ae7be3df0060702fe9d",
-        "sight_qliq": 10506,
-        "symbol": "AERO"
-      },
       "0xd58265a87a1fef91deeadfd9ca4b345926324692": {
         "done": [
           1,
@@ -6282,6 +6269,14 @@
         "sight_pair": "0x4150d31c60691329ac2698415af823f19eaa3d1127d5271bf72b80a63e3848c4",
         "sight_qliq": 5050,
         "symbol": "ELSA"
+      },
+      "0xe80ed11ca3eaa1e0689f143e472e4adce5a9731e": {
+        "done": [],
+        "first_price": 4.097e-06,
+        "first_seen": "2026-12-10T09:03:19Z",
+        "sight_pair": "0xcd60e5404caeef96b3158a8edbe439b6cb684010",
+        "sight_qliq": 26986,
+        "symbol": "DEBTDOG"
       },
       "0xe90b2003f4a74733d6f868fa1bf716ce5a4ded10": {
         "done": [
@@ -8636,6 +8631,12 @@
         "reason": "goplus_timeout",
         "symbol": "AERO",
         "until": "2026-12-10T12:43:25Z"
+      },
+      "0x25a63f110b2cc471ff0909cccafa277f45e844d5": {
+        "at": "2026-12-10T09:03:19Z",
+        "reason": "real_depth",
+        "symbol": "DEBTDOG",
+        "until": "2026-12-11T09:03:19Z"
       },
       "0x25b70734f20afd6eb0d10f09d5374c989a69703c": {
         "at": "2026-12-10T06:28:20Z",
@@ -11433,12 +11434,6 @@
         "symbol": "STRN",
         "until": "2026-12-10T10:03:18Z"
       },
-      "0x7b84129e2d73b95ab42ee8316da057295b7a8036": {
-        "at": "2026-12-09T09:03:18Z",
-        "reason": "real_depth",
-        "symbol": "UBF",
-        "until": "2026-12-10T09:03:18Z"
-      },
       "0x7ba88100999a4d5e67d3e7d9acd779eb66b83882": {
         "at": "2026-12-10T06:18:28Z",
         "reason": "real_depth",
@@ -12794,12 +12789,6 @@
         "reason": "missing:liq_usd",
         "symbol": "STILL",
         "until": "2026-12-10T10:03:18Z"
-      },
-      "0xb2000000000000000000000eb7062c2109267358": {
-        "at": "2026-12-09T09:03:18Z",
-        "reason": "real_depth",
-        "symbol": "OTEROSH",
-        "until": "2026-12-10T09:03:18Z"
       },
       "0xb2000000000000000000000ecfe3d301148c5e0e": {
         "at": "2026-12-10T03:18:19Z",
@@ -15561,12 +15550,6 @@
         "symbol": "AERO",
         "until": "2026-12-11T05:28:20Z"
       },
-      "0xeff074e093b4c1de3f93343eb3de1d4c086d413c": {
-        "at": "2026-12-09T09:03:18Z",
-        "reason": "real_depth",
-        "symbol": "M1",
-        "until": "2026-12-10T09:03:18Z"
-      },
       "0xf02e7f863f859fbf0dacdd3b3cc803e0c1a99ebb": {
         "at": "2026-12-10T08:58:21Z",
         "reason": "real_depth",
@@ -15983,6 +15966,12 @@
         "last_check": "2026-12-10T08:53:22Z",
         "symbol": "satoshipad"
       },
+      "0x5ebdb9b246daa304fed702385b9fc32d12cae64a": {
+        "checks": 1,
+        "first_seen": "2026-12-10T09:03:19Z",
+        "last_check": "2026-12-10T09:03:19Z",
+        "symbol": "quantmas"
+      },
       "0xa33e357d058633cdb6dc1508c633491a651e5f85": {
         "checks": 8,
         "first_seen": "2026-12-10T06:53:18Z",
@@ -16006,6 +15995,12 @@
         "first_seen": "2026-12-10T08:33:21Z",
         "last_check": "2026-12-10T08:58:21Z",
         "symbol": "NEURABOOK"
+      },
+      "0xe80ed11ca3eaa1e0689f143e472e4adce5a9731e": {
+        "checks": 1,
+        "first_seen": "2026-12-10T09:03:19Z",
+        "last_check": "2026-12-10T09:03:19Z",
+        "symbol": "DEBTDOG"
       }
     }
   },
