@@ -25,9 +25,9 @@
       "s:USOV": "2026-12-10T03:03:21Z",
       "s:\u4f60\u597d": "2026-12-10T13:33:20Z"
     },
-    "day": "2026-12-09",
-    "day_start_value": 29.600725053709574,
-    "halted_day": "2026-12-09",
+    "day": "2026-12-10",
+    "day_start_value": 17.183273337027778,
+    "halted_day": "",
     "positions": {
       "0x0b455a80139f9642bb47f2cb5afabbd8809a24af": {
         "cost_usd": 1.6999999999999997,
@@ -44,7 +44,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 2283,
+        "no_quote_ticks": 2284,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -63,7 +63,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 2283,
+        "no_quote_ticks": 2284,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -73,11 +73,11 @@
     },
     "refill_week": "2026-W50",
     "refills_usd": 202.3361239022233,
-    "ticks_since_buy": 107
+    "ticks_since_buy": 108
   },
   "desk": {
     "cash": 50.0,
-    "day": "2026-12-09",
+    "day": "2026-12-10",
     "day_start_value": 50.0,
     "halted_day": "",
     "positions": {},
@@ -704,7 +704,8 @@
       },
       "0x0c8dada38a133aa77ccc0ba3c76c814b7094543a": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.08427,
         "first_seen": "2026-12-09T18:03:18Z",
@@ -2739,7 +2740,8 @@
       },
       "0x32b496e7088f039e64f8b8b3fde29b550116e215": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.000741,
         "first_seen": "2026-12-09T18:03:18Z",
@@ -4269,7 +4271,8 @@
       },
       "0x793a6d566b7d9f7dc62606661209c16109945d19": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.0001979,
         "first_seen": "2026-12-09T18:03:18Z",
@@ -4375,7 +4378,8 @@
       },
       "0x8135ad42910505c2ac7f8ec8060cba7b06c5a155": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 1.135e-05,
         "first_seen": "2026-12-09T18:03:18Z",
@@ -15886,6 +15890,13 @@
           "open": 2,
           "refills_usd": 202.336124,
           "value_usd": 18.702063
+        },
+        {
+          "cash_usd": 6.284611,
+          "day": "2026-12-09",
+          "open": 2,
+          "refills_usd": 202.336124,
+          "value_usd": 6.284611
         }
       ],
       "desk": [
@@ -16167,6 +16178,13 @@
           "open": 0,
           "refills_usd": 2.392231,
           "value_usd": 50.0
+        },
+        {
+          "cash_usd": 50.0,
+          "day": "2026-12-09",
+          "open": 0,
+          "refills_usd": 2.392231,
+          "value_usd": 50.0
         }
       ]
     },
@@ -16185,35 +16203,35 @@
     "totals": {
       "funnel": {
         "buy": 1,
-        "gate": 2760,
+        "gate": 2894,
         "safety": 1,
-        "scan": 56118
+        "scan": 57686
       },
       "kills": {
         "gate": {
           "asset:quote": 10,
           "asset:stable": 44,
           "asset:wrapped": 45,
-          "fetch_error_x3": 3,
+          "fetch_error_x3": 6,
           "liquidity": 8614,
-          "missing:age_min": 3,
-          "missing:liq_usd": 5171,
-          "missing:price": 316,
-          "missing:symbol": 495,
-          "real_depth": 38657
+          "missing:age_min": 4,
+          "missing:liq_usd": 5327,
+          "missing:price": 317,
+          "missing:symbol": 499,
+          "real_depth": 39926
         },
         "safety": {
           "dev_pct": 1,
           "goplus_partial": 48,
-          "goplus_timeout": 2163,
+          "goplus_timeout": 2277,
           "lp_locked": 6,
-          "mint_open": 67,
+          "mint_open": 69,
           "nobody_can_sell": 46,
           "too_old": 7,
-          "top10_pct": 35
+          "top10_pct": 36
         }
       },
-      "through": "2026-12-08"
+      "through": "2026-12-09"
     }
   }
 }
