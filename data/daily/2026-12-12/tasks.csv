@@ -1397,3 +1397,13 @@ ts,book,stage,symbol,address,action,reason,detail
 2026-12-12T08:43:33Z,desk,VERIFY,AERO,0xff3e9ce43ceb7144649873b2dcf764c4a57a0777,SKIP,real_depth,goplus=skipped until=2026-12-13T08:43:33Z
 2026-12-12T08:43:33Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2026-12-12T08:43:33Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=18 rechecks=3 new=5 checked=8 passed=0 bought=0 held=0 deferred=0 dex_only=6 goplus=2 requests=18 secs=5.9 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=6 labels_done=6 labels_calls=1 live=ok alerts=none alerts_sent=0
+2026-12-12T08:48:20Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=2964
+2026-12-12T08:48:20Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=2964
+2026-12-12T08:48:20Z,desk,VERIFY,CLAUDIA,0x7b13a40dd1cc43d8b68df914804772805b46b593,WATCH,goplus_not_ready,"first_seen=2026-12-12T08:33:16Z checks=2 pending=honeypot,buy_tax_pct,sell_tax_pct,top10_pct,lp_locked_pct b1=54 s1=1 b24=54 s24=1 liq=140117 dex=uniswap:v2 qliq=70064 pair_age=16 token_age=16"
+2026-12-12T08:48:20Z,desk,VERIFY,UNI-V2,0x4b6cd11dce09417bd5857a41edc06db357d2bbc0,SKIP,real_depth,goplus=skipped until=2026-12-13T08:48:20Z
+2026-12-12T08:48:20Z,desk,VERIFY,AERO,0x595243768fb74f24d0095517e021beb8c724a777,SKIP,missing:liq_usd,goplus=skipped until=2026-12-13T08:48:20Z
+2026-12-12T08:48:20Z,desk,VERIFY,UNI-V2,0x18be8b618243201c6d77f4f9b6e15f4e740855e2,SKIP,real_depth,goplus=skipped until=2026-12-13T08:48:20Z
+2026-12-12T08:48:20Z,desk,VERIFY,GOAT,0xc7b817206828be8f5ac9e8f3eb0ad78994f431ff,SKIP,real_depth,goplus=skipped until=2026-12-13T08:48:20Z
+2026-12-12T08:48:20Z,desk,VERIFY,ELSA,0x4090ff5ab0edd6b19655791893bf2727e9494777,SKIP,missing:liq_usd,goplus=skipped until=2026-12-13T08:48:20Z
+2026-12-12T08:48:20Z,baseline,EXECUTE,CLAUDIA,0x7b13a40dd1cc43d8b68df914804772805b46b593,SKIP,size,seed=202612120848 eligible=1 pick=0 pool=7b13a4 desk=WATCH launchpad=other
+2026-12-12T08:48:20Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=17 rechecks=1 new=5 checked=6 passed=0 bought=0 held=0 deferred=0 dex_only=5 goplus=1 requests=15 secs=3.5 bl_positions=2 bl_due=1 bl_eligible=1 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=2 labels_done=2 labels_calls=1 live=ok alerts=none alerts_sent=0
