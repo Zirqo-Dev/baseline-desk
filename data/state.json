@@ -44,7 +44,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 3573,
+        "no_quote_ticks": 3574,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -59,9 +59,12 @@
         "entry_qliq": 11277,
         "entry_ts": "2026-12-14T11:33:20Z",
         "ladder_done": [],
+        "last_liq_usd": 22553.77,
         "last_price": 8.719e-05,
+        "last_qliq": 11277,
         "launchpad": "other",
         "no_quote_exit": true,
+        "no_quote_ticks": 0,
         "orig_qty": 55651.797095292015,
         "pair": "0xc0291d27c38d113b6b4bff9c1280537c02fa3092d027b25791d969502792950e",
         "peak_price": 8.719e-05,
@@ -80,7 +83,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 3573,
+        "no_quote_ticks": 3574,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -90,7 +93,7 @@
     },
     "refill_week": "2026-W51",
     "refills_usd": 251.39109146080685,
-    "ticks_since_buy": 0
+    "ticks_since_buy": 1
   },
   "desk": {
     "cash": 50.0,
@@ -5080,7 +5083,9 @@
         "symbol": "DOGE"
       },
       "0x5fa9be0f0efe6f474c5bb083dcf8d7f102d5be48": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 1.642e-05,
         "first_seen": "2026-12-14T10:38:28Z",
         "sight_pair": "0x3cf3fada3fae23e826e86a20dee621060aed1418",
@@ -5571,7 +5576,8 @@
       },
       "0x89ee46f09f142431ebe6db024130566bcfcec1c9": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 6.656e-06,
         "first_seen": "2026-12-14T05:38:19Z",
@@ -6885,7 +6891,9 @@
         "symbol": "CALYPSO"
       },
       "0xf94427d4dbf0741402dd8692e21d64012f3f553b": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 4.924e-06,
         "first_seen": "2026-12-14T10:38:28Z",
         "sight_pair": "0x248e11b25c7db1de9ebb2e803acf5c4970774d6f",
@@ -8613,6 +8621,12 @@
         "symbol": "United Stat\u200aes Oi\u200al Ind\u200aex",
         "until": "2026-12-15T05:38:19Z"
       },
+      "0x15a4eb80736967dbd7fe2b10c67a2646aae5826d": {
+        "at": "2026-12-14T11:38:28Z",
+        "reason": "real_depth",
+        "symbol": "FRONTIER",
+        "until": "2026-12-15T11:38:28Z"
+      },
       "0x15cfaef8913c0ac2208f380cf93a31da60faceb3": {
         "at": "2026-12-14T04:48:20Z",
         "reason": "real_depth",
@@ -8654,12 +8668,6 @@
         "reason": "real_depth",
         "symbol": "TWO",
         "until": "2026-12-14T20:23:18Z"
-      },
-      "0x16b0a07218eed303571bb1c49ccdc6b840f2c627": {
-        "at": "2026-12-13T11:38:19Z",
-        "reason": "real_depth",
-        "symbol": "UOF",
-        "until": "2026-12-14T11:38:19Z"
       },
       "0x16d7b00f215cfe0970006a4dbf151284a2f77ed5": {
         "at": "2026-12-14T08:33:22Z",
@@ -12633,12 +12641,6 @@
         "symbol": "CORE",
         "until": "2026-12-14T16:53:22Z"
       },
-      "0x51560db448f1b7bbab119451e02fb6b6a5b58201": {
-        "at": "2026-12-13T11:38:19Z",
-        "reason": "real_depth",
-        "symbol": "PUPPY",
-        "until": "2026-12-14T11:38:19Z"
-      },
       "0x5160fb613dd991795c84f5c87836358b05c51931": {
         "at": "2026-12-13T16:43:19Z",
         "reason": "real_depth",
@@ -13340,6 +13342,12 @@
         "reason": "real_depth",
         "symbol": "WRWC",
         "until": "2026-12-15T02:18:20Z"
+      },
+      "0x61fb35e61298ff021e709b8275beedf17b1470f3": {
+        "at": "2026-12-14T11:38:28Z",
+        "reason": "real_depth",
+        "symbol": "BTC",
+        "until": "2026-12-15T11:38:28Z"
       },
       "0x620b973ce014c4d7a5bb1b1811851fbf91d8aba3": {
         "at": "2026-12-14T02:48:19Z",
@@ -15579,12 +15587,6 @@
         "symbol": "\u25ce",
         "until": "2026-12-15T04:08:20Z"
       },
-      "0x9c6a1006ea0de5c6911aef90fec3395236c9aa58": {
-        "at": "2026-12-13T11:38:19Z",
-        "reason": "goplus_timeout",
-        "symbol": "YARANAIKA",
-        "until": "2026-12-14T11:38:19Z"
-      },
       "0x9c8fc75e6e69c9a338afa32fdad924e14b6ef324": {
         "at": "2026-12-14T06:38:19Z",
         "reason": "real_depth",
@@ -15806,12 +15808,6 @@
         "reason": "goplus_timeout",
         "symbol": "Pochi",
         "until": "2026-12-14T15:48:19Z"
-      },
-      "0xa3275956efc5153828ca55f6b3f2ae9a202bdce8": {
-        "at": "2026-12-13T11:38:19Z",
-        "reason": "real_depth",
-        "symbol": "DUG",
-        "until": "2026-12-14T11:38:19Z"
       },
       "0xa3ae38650f319c3a9eed928dd4fd9bf5d37e4db4": {
         "at": "2026-12-13T15:38:20Z",
@@ -16268,6 +16264,12 @@
         "reason": "real_depth",
         "symbol": "snowball",
         "until": "2026-12-14T21:23:18Z"
+      },
+      "0xae7505ffb8120b4aa7123a4c65ccb97938d13470": {
+        "at": "2026-12-14T11:38:28Z",
+        "reason": "real_depth",
+        "symbol": "FRONTIER",
+        "until": "2026-12-15T11:38:28Z"
       },
       "0xae75886fcd6af195a1afe83bbcc107df06f455d9": {
         "at": "2026-12-14T05:48:22Z",
@@ -18038,6 +18040,12 @@
         "reason": "real_depth",
         "symbol": "MI",
         "until": "2026-12-14T15:13:18Z"
+      },
+      "0xc0d94a31d9f93ba162bcaafaed2049810b34ae73": {
+        "at": "2026-12-14T11:38:28Z",
+        "reason": "real_depth",
+        "symbol": "BTC",
+        "until": "2026-12-15T11:38:28Z"
       },
       "0xc10e6d4266b9b061d74dc79f2b6d0a6be26e82c9": {
         "at": "2026-12-13T12:53:20Z",
@@ -20718,9 +20726,9 @@
     },
     "watch": {
       "0x00f4b59c068660f96b6d5f714e3cb11865ddff80": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-14T10:43:19Z",
-        "last_check": "2026-12-14T11:18:27Z",
+        "last_check": "2026-12-14T11:38:28Z",
         "symbol": "United Stat\u200aes Oi\u200al Ind\u200aex"
       },
       "0x049a78d4d35316e5277d6f128d3938d0c8b9d793": {
