@@ -1,11 +1,10 @@
 {
   "baseline": {
-    "cash": 25.222555984938122,
+    "cash": 29.90893328582486,
     "cooldown": {
       "a:0x061be6c47c13e2b463c40fbb9baaac5bbb02e377": "2026-12-16T03:08:21Z",
       "a:0x127b6480d69c01527db5a5d6d345b4dd28d400a7": "2026-12-16T01:58:28Z",
       "a:0x197c99acf91270ec1f6ab99984fa0c51e1b6701a": "2026-12-15T13:23:20Z",
-      "a:0x2556cea5d75165d6c91d3186aaaf263d08ad7453": "2026-12-15T06:03:20Z",
       "a:0x26f066b4d26cbbd5667c28b19ec9d1325ccc6ad4": "2026-12-15T08:33:22Z",
       "a:0x29d0c9f9964f707b125a1953057c27dc5533a10a": "2026-12-16T05:03:23Z",
       "a:0x484211dbec325d79f043cd750c5e3c0380eae99c": "2026-12-15T16:33:22Z",
@@ -15,7 +14,7 @@
       "a:0x9faf74d0411babebefee1a54c15c5a0ccad9235a": "2026-12-16T04:03:34Z",
       "a:0xa08ff7138221553572cfdc87942de18b68cb7db7": "2026-12-15T11:18:27Z",
       "a:0xa7410d1f5e86a691022a0a91cdbdd7c1da28d6fd": "2026-12-15T15:38:27Z",
-      "a:0xb987ee35e2e6329ef641b42cac247d8d6b1a10dc": "2026-12-15T05:03:24Z",
+      "a:0xbf612dbccacff685b05a612714fb45457a403250": "2026-12-16T06:13:24Z",
       "a:0xc463e33310c1db00485a70c113378ca4576fdb14": "2026-12-15T08:18:29Z",
       "a:0xe75eae6c380e7f256980d62fccae10c092253fc2": "2026-12-15T14:33:22Z",
       "a:0xea4f0051e3a2d99d6729334f1b19fb290b7645d1": "2026-12-15T07:08:19Z",
@@ -25,6 +24,7 @@
       "s:FEELESS": "2026-12-15T08:18:29Z",
       "s:FRONTIER": "2026-12-16T04:03:34Z",
       "s:HUMANS": "2026-12-15T16:33:22Z",
+      "s:IRR": "2026-12-16T06:13:24Z",
       "s:JEPA": "2026-12-15T10:13:27Z",
       "s:NANODISCO": "2026-12-15T11:18:27Z",
       "s:NBR": "2026-12-15T14:33:22Z",
@@ -32,9 +32,7 @@
       "s:NOF": "2026-12-16T03:08:21Z",
       "s:SKYNET": "2026-12-16T01:58:28Z",
       "s:TWO": "2026-12-15T13:23:20Z",
-      "s:UGR": "2026-12-15T05:03:24Z",
       "s:USOV": "2026-12-15T15:38:27Z",
-      "s:WST": "2026-12-15T06:03:20Z",
       "s:ZAZU": "2026-12-15T07:08:19Z"
     },
     "day": "2026-12-15",
@@ -56,7 +54,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 3796,
+        "no_quote_ticks": 3797,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -75,37 +73,17 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 3796,
+        "no_quote_ticks": 3797,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
         "qty": 88523.24468567828,
         "symbol": "Zelleinu"
-      },
-      "0xbf612dbccacff685b05a612714fb45457a403250": {
-        "cost_usd": 5.0,
-        "entry_fill": 1.417552194967558e-05,
-        "entry_intended": 1.376e-05,
-        "entry_liq_usd": 50538.34,
-        "entry_qliq": 25276,
-        "entry_ts": "2026-12-15T05:28:20Z",
-        "ladder_done": [],
-        "last_liq_usd": 50351.0,
-        "last_price": 1.371e-05,
-        "last_qliq": 25179,
-        "launchpad": "other",
-        "no_quote_exit": true,
-        "no_quote_ticks": 0,
-        "orig_qty": 352720.69823957555,
-        "pair": "0x12e2317807f8a2c6a4048a146785fac86ca0a517",
-        "peak_price": 1.377e-05,
-        "qty": 352720.69823957555,
-        "symbol": "IRR"
       }
     },
     "refill_week": "2026-W51",
     "refills_usd": 251.39109146080685,
-    "ticks_since_buy": 8
+    "ticks_since_buy": 9
   },
   "desk": {
     "cash": 50.0,
@@ -6270,6 +6248,12 @@
         "symbol": "NBR",
         "until": "2026-12-15T09:38:19Z"
       },
+      "0x0052d68a9b62f89d5982bdf8154eafaf4e066989": {
+        "at": "2026-12-15T06:13:24Z",
+        "reason": "real_depth",
+        "symbol": "BAGSPAY",
+        "until": "2026-12-16T06:13:24Z"
+      },
       "0x007a8a37f1a2b4dc8b31b61095797d5784400642": {
         "at": "2026-12-14T08:03:19Z",
         "reason": "real_depth",
@@ -6635,6 +6619,12 @@
         "reason": "real_depth",
         "symbol": "ERC20",
         "until": "2026-12-15T06:33:19Z"
+      },
+      "0x067c82e1ac7064cc1733b04d34df7d26cbd933d3": {
+        "at": "2026-12-15T06:13:24Z",
+        "reason": "real_depth",
+        "symbol": "BAGSPAY",
+        "until": "2026-12-16T06:13:24Z"
       },
       "0x068b107c0ec36947d4c45f097bc16e2b11efbc28": {
         "at": "2026-12-14T07:33:19Z",
@@ -13854,6 +13844,12 @@
         "symbol": "EDEN",
         "until": "2026-12-15T07:08:19Z"
       },
+      "0x9990e54218f0cb2a56bac14d04824dcbb255a18e": {
+        "at": "2026-12-15T06:13:24Z",
+        "reason": "real_depth",
+        "symbol": "PATOSHI",
+        "until": "2026-12-16T06:13:24Z"
+      },
       "0x99922ce0e1b9f192a14ad307ebc1826dca24ded9": {
         "at": "2026-12-14T10:33:21Z",
         "reason": "goplus_timeout",
@@ -18384,6 +18380,12 @@
         "symbol": "NIXY",
         "until": "2026-12-15T14:33:22Z"
       },
+      "0xfa5b525754c08206f3385ef829aca2598a720fa2": {
+        "at": "2026-12-15T06:13:24Z",
+        "reason": "real_depth",
+        "symbol": "ENERGY",
+        "until": "2026-12-16T06:13:24Z"
+      },
       "0xfa6136009cccb7e174e6040bc0b58c0c3449cccc": {
         "at": "2026-12-14T22:03:20Z",
         "reason": "missing:liq_usd",
@@ -18633,33 +18635,33 @@
         "symbol": "United Stat\u200aes Oi\u200al Ind\u200aex"
       },
       "0x0752701aeac4f9065a17f61d859a1cc728118e3f": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-15T04:08:21Z",
-        "last_check": "2026-12-15T05:53:28Z",
+        "last_check": "2026-12-15T06:13:24Z",
         "symbol": "wQBT"
       },
       "0x0a13546eca813e6137f8391d621f0836688e0410": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-15T04:13:18Z",
-        "last_check": "2026-12-15T05:53:28Z",
+        "last_check": "2026-12-15T06:13:24Z",
         "symbol": "Estela"
       },
       "0x0e8e95d469883558c02930aaa954fcf94f4d047b": {
-        "checks": 5,
+        "checks": 6,
         "first_seen": "2026-12-15T04:28:20Z",
-        "last_check": "2026-12-15T05:53:28Z",
+        "last_check": "2026-12-15T06:13:24Z",
         "symbol": "ANT"
       },
       "0x10666a82aac0384d61141b23c4396abb3b2d3c57": {
-        "checks": 5,
+        "checks": 6,
         "first_seen": "2026-12-15T04:43:18Z",
-        "last_check": "2026-12-15T05:53:28Z",
+        "last_check": "2026-12-15T06:13:24Z",
         "symbol": "American Crypto Reserv\u200ae"
       },
       "0x1f2ae0dddfc8311a7565bd22d8c1a33c04cc4a23": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-12-15T03:43:18Z",
-        "last_check": "2026-12-15T05:53:28Z",
+        "last_check": "2026-12-15T06:13:24Z",
         "symbol": "NOF"
       },
       "0x2044a946a13de391d554fab06ca5823efc1a39ce": {
@@ -18669,9 +18671,9 @@
         "symbol": "United Stat\u200aes Oi\u200al Ind\u200aex"
       },
       "0x29d0c9f9964f707b125a1953057c27dc5533a10a": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-15T03:58:21Z",
-        "last_check": "2026-12-15T05:53:28Z",
+        "last_check": "2026-12-15T06:13:24Z",
         "symbol": "Estela"
       },
       "0x2e908e60aa09a40bc4cbe9d4a612aaed75b5dfe7": {
@@ -18722,28 +18724,22 @@
         "last_check": "2026-12-15T06:08:21Z",
         "symbol": "POKEX"
       },
-      "0x9990e54218f0cb2a56bac14d04824dcbb255a18e": {
-        "checks": 1,
-        "first_seen": "2026-12-15T05:58:22Z",
-        "last_check": "2026-12-15T05:58:22Z",
-        "symbol": "PATOSHI"
-      },
       "0xa3b3ff527886eb75a905cc81a06843f5cb003047": {
-        "checks": 5,
+        "checks": 6,
         "first_seen": "2026-12-15T04:38:20Z",
-        "last_check": "2026-12-15T05:53:28Z",
+        "last_check": "2026-12-15T06:13:24Z",
         "symbol": "NOF"
       },
       "0xa5a0b64068de0d0f0321cbbf506fb4a516124f4b": {
-        "checks": 5,
+        "checks": 6,
         "first_seen": "2026-12-15T04:38:20Z",
-        "last_check": "2026-12-15T05:53:28Z",
+        "last_check": "2026-12-15T06:13:24Z",
         "symbol": "GLOW"
       },
       "0xc91abe20cc65c8af759202800bf6e83b5d795654": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-15T03:58:21Z",
-        "last_check": "2026-12-15T05:53:28Z",
+        "last_check": "2026-12-15T06:13:24Z",
         "symbol": "Estela"
       },
       "0xeadbb28e9e447ffdd4a751c41d4c879b9332b798": {
@@ -19407,7 +19403,7 @@
     "gate_restart": "BL-32",
     "machine_due": "",
     "max_dd_pct": {
-      "baseline": 470.9969912939029,
+      "baseline": 471.00272127671843,
       "desk": 9.811123120222184
     },
     "peak": {
