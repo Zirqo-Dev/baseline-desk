@@ -68,7 +68,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 4171,
+        "no_quote_ticks": 4172,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -83,12 +83,15 @@
         "entry_qliq": 49658,
         "entry_ts": "2026-12-16T13:23:25Z",
         "ladder_done": [],
-        "last_price": 0.000299,
+        "last_liq_usd": 116538.79,
+        "last_price": 0.000309,
+        "last_qliq": 51407,
         "launchpad": "other",
         "no_quote_exit": true,
+        "no_quote_ticks": 0,
         "orig_qty": 16233.76065080076,
         "pair": "0xa6291b9327021f9f8dbd40409342ab3e840306933e19506fd0d67839c2020c2f",
-        "peak_price": 0.000299,
+        "peak_price": 0.000309,
         "qty": 16233.76065080076,
         "symbol": "AGI"
       },
@@ -104,7 +107,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 4171,
+        "no_quote_ticks": 4172,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -114,7 +117,7 @@
     },
     "refill_week": "2026-W51",
     "refills_usd": 251.39109146080685,
-    "ticks_since_buy": 0
+    "ticks_since_buy": 1
   },
   "desk": {
     "cash": 50.0,
@@ -4811,7 +4814,8 @@
       },
       "0xe9fbaaef73c3ab29ce4531f1495665a355ff2f7e": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.0002157,
         "first_seen": "2026-12-16T07:23:27Z",
@@ -5015,7 +5019,8 @@
       },
       "0xfb9d1bd66f6ed38630acf9277e9433135c4f412f": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.09958,
         "first_seen": "2026-12-16T07:28:20Z",
@@ -8933,6 +8938,12 @@
         "symbol": "FRONTIER",
         "until": "2026-12-17T03:38:20Z"
       },
+      "0x677fda2e411cca8130cea8be6dd2bcddaf07a117": {
+        "at": "2026-12-16T13:28:25Z",
+        "reason": "real_depth",
+        "symbol": "AgenC",
+        "until": "2026-12-17T13:28:25Z"
+      },
       "0x678b28a48993ef1b25952bd08934c9001dab4f29": {
         "at": "2026-12-16T03:28:26Z",
         "reason": "real_depth",
@@ -10756,6 +10767,12 @@
         "reason": "real_depth",
         "symbol": "SPACEX",
         "until": "2026-12-17T09:33:20Z"
+      },
+      "0x9e3bc0743da37c7d14f59d4fc70b0c4058e74ba3": {
+        "at": "2026-12-16T13:28:25Z",
+        "reason": "missing:liq_usd",
+        "symbol": "GREEK",
+        "until": "2026-12-17T13:28:25Z"
       },
       "0x9e933f7e49efb889fa67efb102c82279d86b0e67": {
         "at": "2026-12-15T16:28:24Z",
@@ -14009,6 +14026,12 @@
         "symbol": "BiancaBot",
         "until": "2026-12-16T15:13:20Z"
       },
+      "0xef47e5d0b20108d2fb0c1bfa433ec3c5ca195ba3": {
+        "at": "2026-12-16T13:28:25Z",
+        "reason": "missing:liq_usd",
+        "symbol": "TURTL",
+        "until": "2026-12-17T13:28:25Z"
+      },
       "0xef6be07ed94b03f1ce153372c20c9d7b6013fd5d": {
         "at": "2026-12-15T16:28:24Z",
         "reason": "real_depth",
@@ -14540,9 +14563,9 @@
     },
     "watch": {
       "0x07d3bc5563e852f66e12dfe78d39d50b9f8de466": {
-        "checks": 1,
+        "checks": 2,
         "first_seen": "2026-12-16T13:13:20Z",
-        "last_check": "2026-12-16T13:13:20Z",
+        "last_check": "2026-12-16T13:28:25Z",
         "symbol": "BROK"
       },
       "0x1002ce82a190a35e958998c539d403a349f061b2": {
@@ -14558,9 +14581,9 @@
         "symbol": "Matrioshka"
       },
       "0x1e4ab30fe1efb04cc15a6395bc90c2b626b2ed09": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-16T12:13:20Z",
-        "last_check": "2026-12-16T13:08:25Z",
+        "last_check": "2026-12-16T13:28:25Z",
         "symbol": "Matrioshka"
       },
       "0x2533f0d5fd14140245f7ecd5998f914bb3361a4f": {
@@ -14588,15 +14611,15 @@
         "symbol": "BROK"
       },
       "0x5181593695d269dd44d375f5f70bb2c4a0e71085": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-16T12:18:20Z",
-        "last_check": "2026-12-16T13:13:20Z",
+        "last_check": "2026-12-16T13:28:25Z",
         "symbol": "Matrioshka"
       },
       "0x58f14f79857543c90767fa55396d22898575ee73": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-16T12:13:20Z",
-        "last_check": "2026-12-16T13:08:25Z",
+        "last_check": "2026-12-16T13:28:25Z",
         "symbol": "Matrioshka"
       },
       "0x5bf57882ee2de65eb2d7863946e70f7fd89fd1b0": {
@@ -14630,21 +14653,21 @@
         "symbol": "GPU"
       },
       "0xa8082b8b2180c20ba9db902f218545a7317d4105": {
-        "checks": 5,
+        "checks": 6,
         "first_seen": "2026-12-16T11:58:23Z",
-        "last_check": "2026-12-16T13:08:25Z",
+        "last_check": "2026-12-16T13:28:25Z",
         "symbol": "TITS"
       },
       "0xb0bff0429e11bcfcf288eddd991e4e8e393bd7a7": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-16T12:13:20Z",
-        "last_check": "2026-12-16T13:08:25Z",
+        "last_check": "2026-12-16T13:28:25Z",
         "symbol": "SALARY"
       },
       "0xb9ffefc3c6617e25cdd837bea94a7ade4791ca0c": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-16T12:18:20Z",
-        "last_check": "2026-12-16T13:13:20Z",
+        "last_check": "2026-12-16T13:28:25Z",
         "symbol": "Matrioshka"
       },
       "0xc1212ab6cf5c0327df0ac0b264ac85d23a953217": {
@@ -14684,9 +14707,9 @@
         "symbol": "GPU"
       },
       "0xe5152ec4ff984ba7964976a24ddee9a23522a0ee": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-16T12:18:20Z",
-        "last_check": "2026-12-16T13:13:20Z",
+        "last_check": "2026-12-16T13:28:25Z",
         "symbol": "Matrioshka"
       },
       "0xe87ff2b9cf73a0a39fc6259bf401d981c0e79f85": {
@@ -14714,9 +14737,9 @@
         "symbol": "jobcoin"
       },
       "0xfd230c23ba79663d11ab42cf1fa94037ffb18b32": {
-        "checks": 5,
+        "checks": 6,
         "first_seen": "2026-12-16T11:53:19Z",
-        "last_check": "2026-12-16T13:03:29Z",
+        "last_check": "2026-12-16T13:28:25Z",
         "symbol": "Matrioshka"
       },
       "0xffe28c767e7e8bc8c640cba9e8fe4794322344c7": {
