@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-16T00:03:19Z",
-  "day": "2026-12-15",
+  "as_of": "2026-12-17T00:03:20Z",
+  "day": "2026-12-16",
   "start_balance": 50.0,
-  "desk_lead_usd": 274.55,
+  "desk_lead_usd": 288.09,
   "gate_b": {
     "since": "2026-11-06T20:33:15Z",
     "desk_closes": 0,
-    "baseline_closes": 213,
+    "baseline_closes": 228,
     "target": 100,
     "kill": 200
   },
-  "summary": "2026-12-15: desk 50.00 USD (1 closes, 0 open), baseline 24.45 USD (320 closes, 2 open), desk lead +274.55 USD. Gate B: 0/100 desk closes since 2026-11-06T20:33:15Z (per trade: desk +0.00, baseline -1.06 USD; kill at 200 without beating the baseline).",
+  "summary": "2026-12-16: desk 50.00 USD (1 closes, 0 open), baseline 10.91 USD (335 closes, 2 open), desk lead +288.09 USD. Gate B: 0/100 desk closes since 2026-11-06T20:33:15Z (per trade: desk +0.00, baseline -1.05 USD; kill at 200 without beating the baseline).",
   "desk": {
     "value_usd": 50.0,
     "cash_usd": 50.0,
@@ -209,6 +209,10 @@
       {
         "day": "2026-12-15",
         "value_usd": 50.0
+      },
+      {
+        "day": "2026-12-16",
+        "value_usd": 50.0
       }
     ],
     "open": 0,
@@ -237,11 +241,11 @@
     }
   },
   "baseline": {
-    "value_usd": 24.45,
-    "cash_usd": 24.45,
-    "net_pnl_usd": -276.94,
-    "net_pnl_pct": -91.89,
-    "multiple": 0.0811,
+    "value_usd": 10.91,
+    "cash_usd": 10.91,
+    "net_pnl_usd": -290.48,
+    "net_pnl_pct": -96.38,
+    "multiple": 0.0362,
     "equity_daily": [
       {
         "day": "2026-10-29",
@@ -434,168 +438,175 @@
       {
         "day": "2026-12-15",
         "value_usd": 24.45
+      },
+      {
+        "day": "2026-12-16",
+        "value_usd": 10.91
       }
     ],
     "open": 2,
-    "max_dd_pct": 480.15,
-    "closes": 320,
-    "closes_day": 23,
-    "win_rate": 8.75,
+    "max_dd_pct": 502.82,
+    "closes": 335,
+    "closes_day": 15,
+    "win_rate": 8.36,
     "avg_win_pct": 62.59,
-    "avg_loss_pct": -24.63,
+    "avg_loss_pct": -24.31,
     "stop_slip_pct": -11.06,
     "exits_by_rule": {
-      "liq_pull": 68,
+      "liq_pull": 70,
       "hard_stop": 8,
       "ladder_1": 25,
       "ladder_2": 14,
       "trail": 14,
-      "time_stop": 230
+      "time_stop": 243
     },
     "refills_usd": 251.39,
     "per_trade": {
       "since": "2026-11-06T20:33:15Z",
-      "n": 213,
-      "net_usd": -224.9,
-      "net_per_trade_usd": -1.0559,
-      "net_per_trade_pct": -21.12
+      "n": 228,
+      "net_usd": -238.43,
+      "net_per_trade_usd": -1.0458,
+      "net_per_trade_pct": -20.92
     }
   },
   "machine": {
-    "day": "2026-12-15",
-    "as_of": "2026-12-16T00:03:19Z",
+    "day": "2026-12-16",
+    "as_of": "2026-12-17T00:03:20Z",
     "last_tick": {
-      "ts": "2026-12-15T23:58:19Z",
-      "seen": 15,
-      "new": 10,
-      "checked": 15,
-      "dex_only": 6,
+      "ts": "2026-12-16T23:58:26Z",
+      "seen": 16,
+      "new": 9,
+      "checked": 13,
+      "dex_only": 4,
       "goplus": 9,
       "passed": 0,
       "bought": 0,
-      "requests": 35,
-      "secs": 20.0
+      "requests": 37,
+      "secs": 20.7
     },
     "funnel": {
-      "from": "2026-12-15",
-      "to": "2026-12-15",
-      "scan": 1701,
-      "gate": 200,
+      "from": "2026-12-16",
+      "to": "2026-12-16",
+      "scan": 1595,
+      "gate": 251,
       "safety": 0,
       "buy": 0,
       "exits_open": 0
     },
     "funnel_since": {
       "from": "2026-10-29",
-      "to": "2026-12-15",
+      "to": "2026-12-16",
       "buy": 1,
-      "gate": 3662,
+      "gate": 3913,
       "safety": 1,
-      "scan": 69598
+      "scan": 71193
     },
     "kills": {
-      "from": "2026-12-15",
-      "to": "2026-12-15",
+      "from": "2026-12-16",
+      "to": "2026-12-16",
       "gate": {
-        "real_depth": 1400,
-        "missing:liq_usd": 90,
-        "missing:price": 2,
-        "missing:symbol": 5,
-        "asset:stable": 3,
-        "asset:wrapped": 1
+        "real_depth": 1253,
+        "missing:liq_usd": 84,
+        "asset:stable": 2,
+        "missing:symbol": 2,
+        "asset:wrapped": 1,
+        "missing:price": 1,
+        "asset:quote": 1
       },
       "safety": {
-        "goplus_timeout": 168,
-        "nobody_can_sell": 1,
-        "goplus_partial": 1
+        "goplus_timeout": 222,
+        "goplus_partial": 2,
+        "mint_open": 1,
+        "top10_pct": 1,
+        "nobody_can_sell": 1
       }
     },
     "kills_since": {
       "from": "2026-10-29",
-      "to": "2026-12-15",
+      "to": "2026-12-16",
       "gate": {
-        "asset:quote": 10,
-        "asset:stable": 47,
-        "asset:wrapped": 49,
+        "asset:quote": 11,
+        "asset:stable": 49,
+        "asset:wrapped": 50,
         "fetch_error_x3": 6,
         "liquidity": 8614,
         "missing:age_min": 4,
-        "missing:liq_usd": 6043,
-        "missing:price": 339,
-        "missing:symbol": 533,
-        "real_depth": 50291
+        "missing:liq_usd": 6127,
+        "missing:price": 340,
+        "missing:symbol": 535,
+        "real_depth": 51544
       },
       "safety": {
         "dev_pct": 1,
-        "goplus_partial": 64,
-        "goplus_timeout": 2919,
+        "goplus_partial": 66,
+        "goplus_timeout": 3141,
         "lp_locked": 6,
-        "mint_open": 72,
-        "nobody_can_sell": 55,
+        "mint_open": 73,
+        "nobody_can_sell": 56,
         "too_old": 8,
-        "top10_pct": 38
+        "top10_pct": 39
       }
     },
     "kill_log": [
       {
-        "ts": "2026-12-15T23:58:19Z",
-        "symbol": "HI-001",
+        "ts": "2026-12-16T23:58:26Z",
+        "symbol": "stonks",
         "stage": "gate",
         "reason": "real_depth"
       },
       {
-        "ts": "2026-12-15T23:58:19Z",
-        "symbol": "HI-001",
+        "ts": "2026-12-16T23:58:26Z",
+        "symbol": "SPCX",
         "stage": "gate",
         "reason": "real_depth"
       },
       {
-        "ts": "2026-12-15T23:58:19Z",
-        "symbol": "HI001",
+        "ts": "2026-12-16T23:58:26Z",
+        "symbol": "VIKE",
         "stage": "gate",
         "reason": "real_depth"
       },
       {
-        "ts": "2026-12-15T23:58:19Z",
-        "symbol": "HI-001",
+        "ts": "2026-12-16T23:58:26Z",
+        "symbol": "meme",
         "stage": "gate",
         "reason": "real_depth"
       },
       {
-        "ts": "2026-12-15T23:58:19Z",
-        "symbol": "HI-001",
-        "stage": "gate",
-        "reason": "real_depth"
-      },
-      {
-        "ts": "2026-12-15T23:58:19Z",
-        "symbol": "SNDKB",
-        "stage": "gate",
-        "reason": "real_depth"
-      },
-      {
-        "ts": "2026-12-15T23:58:19Z",
-        "symbol": "ODALL",
+        "ts": "2026-12-16T23:58:26Z",
+        "symbol": "BEANIE",
         "stage": "safety",
         "reason": "goplus_timeout"
       },
       {
-        "ts": "2026-12-15T23:53:18Z",
-        "symbol": "justification",
-        "stage": "gate",
-        "reason": "real_depth"
+        "ts": "2026-12-16T23:58:26Z",
+        "symbol": "BEANIE",
+        "stage": "safety",
+        "reason": "goplus_timeout"
       },
       {
-        "ts": "2026-12-15T23:53:18Z",
-        "symbol": "SPACEX",
-        "stage": "gate",
-        "reason": "real_depth"
+        "ts": "2026-12-16T23:58:26Z",
+        "symbol": "Raven",
+        "stage": "safety",
+        "reason": "goplus_timeout"
       },
       {
-        "ts": "2026-12-15T23:53:18Z",
-        "symbol": "DMR",
-        "stage": "gate",
-        "reason": "real_depth"
+        "ts": "2026-12-16T23:58:26Z",
+        "symbol": "BEANIE",
+        "stage": "safety",
+        "reason": "goplus_timeout"
+      },
+      {
+        "ts": "2026-12-16T23:58:26Z",
+        "symbol": "BEANIE",
+        "stage": "safety",
+        "reason": "goplus_timeout"
+      },
+      {
+        "ts": "2026-12-16T23:58:26Z",
+        "symbol": "OpenNeon",
+        "stage": "safety",
+        "reason": "goplus_timeout"
       }
     ],
     "runs": {
@@ -604,106 +615,10 @@
       "rate": 100.0
     },
     "tick_secs": {
-      "median": 19.8,
-      "max": 47.8
+      "median": 20.5,
+      "max": 35.5
     },
     "ticks_per_hour": [
-      {
-        "hour": "2026-12-14T00",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T01",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T02",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T03",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T04",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T05",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T06",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T07",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T08",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T09",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T10",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T11",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T12",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T13",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T14",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T15",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T16",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T17",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T18",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T19",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T20",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T21",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T22",
-        "n": 12
-      },
-      {
-        "hour": "2026-12-14T23",
-        "n": 12
-      },
       {
         "hour": "2026-12-15T00",
         "n": 12
@@ -798,6 +713,102 @@
       },
       {
         "hour": "2026-12-15T23",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T00",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T01",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T02",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T03",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T04",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T05",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T06",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T07",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T08",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T09",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T10",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T11",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T12",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T13",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T14",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T15",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T16",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T17",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T18",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T19",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T20",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T21",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T22",
+        "n": 12
+      },
+      {
+        "hour": "2026-12-16T23",
         "n": 12
       }
     ]
