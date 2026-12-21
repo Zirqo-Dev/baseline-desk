@@ -26,7 +26,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 5472,
+        "no_quote_ticks": 5473,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -65,7 +65,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 5472,
+        "no_quote_ticks": 5473,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -75,7 +75,7 @@
     },
     "refill_week": "2026-W52",
     "refills_usd": 298.7128833556204,
-    "ticks_since_buy": 8
+    "ticks_since_buy": 9
   },
   "desk": {
     "cash": 50.0,
@@ -770,6 +770,14 @@
         "sight_qliq": 14,
         "symbol": "QUADRA"
       },
+      "0x116d1b1fa973ee7ff28bb0e62f46714d3202ab59": {
+        "done": [],
+        "first_price": 0.00124,
+        "first_seen": "2026-12-21T02:53:25Z",
+        "sight_pair": "0x85f12fc2b723b42d8af519e463db4e37e0c62bd0a1c374578fa20c5fc82643b2",
+        "sight_qliq": 7706,
+        "symbol": "National Oil Asset Fund"
+      },
       "0x1177df1c8289a0d63cabf057b25d504c911b4dff": {
         "done": [
           1,
@@ -916,7 +924,8 @@
       },
       "0x1583a14a0d3d5b621ab816ae4c6f43bc7f846cd5": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.0001595,
         "first_seen": "2026-12-20T20:53:25Z",
@@ -1849,6 +1858,14 @@
         "sight_qliq": 1406,
         "symbol": "National Banking Currency"
       },
+      "0x2f1fb9fdde655bce8d77300c643de54bbfd36d09": {
+        "done": [],
+        "first_price": 0.08926,
+        "first_seen": "2026-12-21T02:53:25Z",
+        "sight_pair": "0x43594ce8b0731d45ef6f3a40e472fe1bb1a04ed45b06b378d4d73aa2da5c9eec",
+        "sight_qliq": 1834,
+        "symbol": "Global Oil Trust Fund"
+      },
       "0x2f42f697da4a18e48b0aedebba28ec3b943eec68": {
         "done": [
           1
@@ -2560,6 +2577,14 @@
         "sight_pair": "0x2b1d4b13bc82a47434c9e0968aa0f8af3c780cb7",
         "sight_qliq": 83999,
         "symbol": "DARKELON"
+      },
+      "0x40d1c63486769e474dba20f439bd4f343bce3abe": {
+        "done": [],
+        "first_price": 0.0793,
+        "first_seen": "2026-12-21T02:53:25Z",
+        "sight_pair": "0x7dbc4be007e8848ee1d1a3d5b17843d90e9220fa38dc97397c1e3e6af9548f46",
+        "sight_qliq": 783,
+        "symbol": "United Oil Dividend Fund"
       },
       "0x40f647bf611aaee61c4c1534c7874290614511de": {
         "done": [
@@ -5945,12 +5970,6 @@
         "symbol": "DAUGHTER",
         "until": "2026-12-22T02:33:26Z"
       },
-      "0x0ea7467a9bf95a018e12b1e3d47b0c4666224438": {
-        "at": "2026-12-20T02:53:24Z",
-        "reason": "real_depth",
-        "symbol": "LOLCOIN",
-        "until": "2026-12-21T02:53:24Z"
-      },
       "0x0eb7d4ba033e585d2c004a9329d6328564b4800b": {
         "at": "2026-12-20T05:58:35Z",
         "reason": "real_depth",
@@ -6076,6 +6095,12 @@
         "reason": "real_depth",
         "symbol": "QUADRA",
         "until": "2026-12-21T15:13:23Z"
+      },
+      "0x116d1b1fa973ee7ff28bb0e62f46714d3202ab59": {
+        "at": "2026-12-21T02:53:25Z",
+        "reason": "real_depth",
+        "symbol": "National Oil Asset Fund",
+        "until": "2026-12-22T02:53:25Z"
       },
       "0x1177df1c8289a0d63cabf057b25d504c911b4dff": {
         "at": "2026-12-20T18:08:25Z",
@@ -7427,6 +7452,12 @@
         "symbol": "National Banking Currency",
         "until": "2026-12-21T15:13:23Z"
       },
+      "0x2f1fb9fdde655bce8d77300c643de54bbfd36d09": {
+        "at": "2026-12-21T02:53:25Z",
+        "reason": "real_depth",
+        "symbol": "Global Oil Trust Fund",
+        "until": "2026-12-22T02:53:25Z"
+      },
       "0x2f2508cdc4d78d80c6d959e0df4e60baea0da8a1": {
         "at": "2026-12-20T05:58:35Z",
         "reason": "goplus_timeout",
@@ -7619,23 +7650,17 @@
         "symbol": "UOF",
         "until": "2026-12-21T03:13:43Z"
       },
-      "0x3379b7e46bac8a26dfcff1c9603b254f672e0148": {
-        "at": "2026-12-20T02:53:24Z",
+      "0x33922d44d6349d530e96facee90e6f548a9cbb58": {
+        "at": "2026-12-21T02:53:25Z",
         "reason": "real_depth",
-        "symbol": "LOLCOIN",
-        "until": "2026-12-21T02:53:24Z"
+        "symbol": "DAUGHTER",
+        "until": "2026-12-22T02:53:25Z"
       },
       "0x33940ab0d9c353d7a4e87a1db4af51bd4fdbd652": {
         "at": "2026-12-20T10:23:23Z",
         "reason": "real_depth",
         "symbol": "DOGE",
         "until": "2026-12-21T10:23:23Z"
-      },
-      "0x33d0be1ebca7e07f8955ecc71e553a8cc668be47": {
-        "at": "2026-12-20T02:53:24Z",
-        "reason": "real_depth",
-        "symbol": "LOLCOIN",
-        "until": "2026-12-21T02:53:24Z"
       },
       "0x33e2e5bbe500f871fcc762fea433b69762ca8672": {
         "at": "2026-12-21T02:08:26Z",
@@ -7846,6 +7871,12 @@
         "reason": "real_depth",
         "symbol": "NBC",
         "until": "2026-12-21T10:13:24Z"
+      },
+      "0x374eb4d03caf937de7a0fb49e7521e2267d8637e": {
+        "at": "2026-12-21T02:53:25Z",
+        "reason": "real_depth",
+        "symbol": "ANTS",
+        "until": "2026-12-22T02:53:25Z"
       },
       "0x375a9d9e5cdb2700c04109ad258ec19b277fc1a0": {
         "at": "2026-12-20T07:38:26Z",
@@ -8230,6 +8261,12 @@
         "reason": "real_depth",
         "symbol": "DARKELON",
         "until": "2026-12-21T15:43:23Z"
+      },
+      "0x40d1c63486769e474dba20f439bd4f343bce3abe": {
+        "at": "2026-12-21T02:53:25Z",
+        "reason": "real_depth",
+        "symbol": "United Oil Dividend Fund",
+        "until": "2026-12-22T02:53:25Z"
       },
       "0x40f647bf611aaee61c4c1534c7874290614511de": {
         "at": "2026-12-20T16:13:25Z",
@@ -8932,6 +8969,12 @@
         "reason": "goplus_timeout",
         "symbol": "INSTAR",
         "until": "2026-12-21T08:48:25Z"
+      },
+      "0x5477dacf690b99b89a2001c87c9c0f1e6ddbbcb5": {
+        "at": "2026-12-21T02:53:25Z",
+        "reason": "goplus_timeout",
+        "symbol": "GARY",
+        "until": "2026-12-22T02:53:25Z"
       },
       "0x54848a5111897a8208ba84698e092c6b021521da": {
         "at": "2026-12-20T20:53:25Z",
@@ -14147,12 +14190,6 @@
         "symbol": "LAPTOP",
         "until": "2026-12-21T04:53:23Z"
       },
-      "0xd9343494c3bc2fdcd97d00365dc460d94908d480": {
-        "at": "2026-12-20T02:53:24Z",
-        "reason": "real_depth",
-        "symbol": "LOLCOIN",
-        "until": "2026-12-21T02:53:24Z"
-      },
       "0xd99c9f3a6c8f5e8090771882f6365262bdb8168e": {
         "at": "2026-12-20T19:18:25Z",
         "reason": "real_depth",
@@ -14602,6 +14639,12 @@
         "reason": "real_depth",
         "symbol": "INSTAR",
         "until": "2026-12-21T03:58:24Z"
+      },
+      "0xe83bddb1bef9296faee91352f6aa924ba4bb4a4a": {
+        "at": "2026-12-21T02:53:25Z",
+        "reason": "real_depth",
+        "symbol": "DAUGHTER",
+        "until": "2026-12-22T02:53:25Z"
       },
       "0xe86c3e019c4482817ddb077727cf523bb0d67875": {
         "at": "2026-12-20T19:48:24Z",
@@ -15215,6 +15258,12 @@
         "symbol": "LOLCOIN",
         "until": "2026-12-21T06:08:26Z"
       },
+      "0xfd8561a97998cecba45d8a1bb9983a6f6ceefb4b": {
+        "at": "2026-12-21T02:53:25Z",
+        "reason": "real_depth",
+        "symbol": "DAUGHTER",
+        "until": "2026-12-22T02:53:25Z"
+      },
       "0xfd9784b7da4e5ec817ce6c654692d800c80c2730": {
         "at": "2026-12-21T01:28:26Z",
         "reason": "real_depth",
@@ -15290,9 +15339,9 @@
     },
     "watch": {
       "0x033ac472a726e4c2ea78f2e941354fd8bcaab728": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-21T02:13:31Z",
-        "last_check": "2026-12-21T02:33:26Z",
+        "last_check": "2026-12-21T02:53:25Z",
         "symbol": "DAUGHTER"
       },
       "0x05f206806877c34df599d234e808360ea78cf80b": {
@@ -15302,9 +15351,9 @@
         "symbol": "Cheese"
       },
       "0x0e39872c9e1348c8baadbc7421f2d0c43b9afaf3": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-12-21T00:33:26Z",
-        "last_check": "2026-12-21T02:38:24Z",
+        "last_check": "2026-12-21T02:53:25Z",
         "symbol": "SOLC"
       },
       "0x1073183aa221a7ce8cd43c3031c8cc1bdbfd582c": {
@@ -15320,16 +15369,10 @@
         "symbol": "DAUGHTER"
       },
       "0x30132b3f380d4f01fd4a9642c0ac77871225eb17": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-21T02:08:26Z",
-        "last_check": "2026-12-21T02:28:26Z",
+        "last_check": "2026-12-21T02:53:25Z",
         "symbol": "DAUGHTER"
-      },
-      "0x374eb4d03caf937de7a0fb49e7521e2267d8637e": {
-        "checks": 2,
-        "first_seen": "2026-12-21T02:23:24Z",
-        "last_check": "2026-12-21T02:38:24Z",
-        "symbol": "ANTS"
       },
       "0x3a4628ab4d488b36960b0a0ee94d139c091b8288": {
         "checks": 1,
@@ -15350,16 +15393,10 @@
         "symbol": "GARY"
       },
       "0x4ae31406e497564debc5ea90a28bca5c279d1b43": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2026-12-21T00:03:25Z",
-        "last_check": "2026-12-21T02:38:24Z",
+        "last_check": "2026-12-21T02:53:25Z",
         "symbol": "daughter"
-      },
-      "0x5477dacf690b99b89a2001c87c9c0f1e6ddbbcb5": {
-        "checks": 9,
-        "first_seen": "2026-12-20T23:53:24Z",
-        "last_check": "2026-12-21T02:38:24Z",
-        "symbol": "GARY"
       },
       "0x7b9717fc03b26bda13b61b036e16e05cd952cb86": {
         "checks": 2,
@@ -15380,15 +15417,15 @@
         "symbol": "PROBE"
       },
       "0xb15f851c0940e8ebb8266780e7b466bcc03981ba": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-21T01:58:26Z",
-        "last_check": "2026-12-21T02:33:26Z",
+        "last_check": "2026-12-21T02:53:25Z",
         "symbol": "DAUGHTER"
       },
       "0xb2c74d8d74294d8c2b3934a2a2bfbb64e7258bfd": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-21T01:03:27Z",
-        "last_check": "2026-12-21T02:38:24Z",
+        "last_check": "2026-12-21T02:53:25Z",
         "symbol": "Cheese"
       },
       "0xb91991288f67e0fe03ed44b60aa05dd0fb40b411": {
@@ -15398,15 +15435,15 @@
         "symbol": "DAUGHTER"
       },
       "0xc24557f6763071c946c2e583acccf67e5c083692": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-21T01:03:27Z",
-        "last_check": "2026-12-21T02:38:24Z",
+        "last_check": "2026-12-21T02:53:25Z",
         "symbol": "DAUGHTER"
       },
       "0xce6d7f1b642ad253bd103465547e2683a15565c2": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-21T00:38:24Z",
-        "last_check": "2026-12-21T02:38:24Z",
+        "last_check": "2026-12-21T02:53:25Z",
         "symbol": "SOLC"
       },
       "0xce7cd09952cd6382e21c5cfbdb8014c77096fd57": {
