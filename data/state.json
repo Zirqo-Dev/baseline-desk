@@ -49,7 +49,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 6216,
+        "no_quote_ticks": 6217,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -68,7 +68,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 6216,
+        "no_quote_ticks": 6217,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -78,7 +78,7 @@
     },
     "refill_week": "2026-W52",
     "refills_usd": 298.7128833556204,
-    "ticks_since_buy": 42
+    "ticks_since_buy": 43
   },
   "desk": {
     "cash": 50.0,
@@ -3254,7 +3254,9 @@
         "symbol": "RATTLE"
       },
       "0xb20000000000000000000011659c4ad26208e6b5": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.001935,
         "first_seen": "2026-12-23T15:58:28Z",
         "sight_pair": "0x50b537b949cf974c35adb268848aed62f1eeff7525cae43187795e9e2ed4cb89",
@@ -3617,7 +3619,8 @@
       },
       "0xc26d6e6ce46f52ee166a5eb27af3a861dcd0697f": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.0001559,
         "first_seen": "2026-12-23T10:58:27Z",
@@ -5790,6 +5793,12 @@
         "symbol": "BOOTR",
         "until": "2026-12-24T16:53:27Z"
       },
+      "0x23569f6337516382a2487fb9bb737750d6f4384e": {
+        "at": "2026-12-23T16:58:29Z",
+        "reason": "goplus_timeout",
+        "symbol": "Commons",
+        "until": "2026-12-24T16:58:29Z"
+      },
       "0x236cfdef6cdc34c1e782e4be050574e4a3a15861": {
         "at": "2026-12-23T01:33:29Z",
         "reason": "missing:liq_usd",
@@ -6929,6 +6938,12 @@
         "reason": "real_depth",
         "symbol": "CRINGEBASE",
         "until": "2026-12-24T10:43:26Z"
+      },
+      "0x4076af4fa03a8257c2ab0c677b96574a33e7cccc": {
+        "at": "2026-12-23T16:58:29Z",
+        "reason": "missing:liq_usd",
+        "symbol": "BBD",
+        "until": "2026-12-24T16:58:29Z"
       },
       "0x40b1dd26e2417a77f02ab2c1290e09ff964fcf01": {
         "at": "2026-12-23T15:13:27Z",
@@ -8592,6 +8607,12 @@
         "symbol": "Blood",
         "until": "2026-12-24T09:13:26Z"
       },
+      "0x6f2f971902e9893f9a8c9dc0f2c4bca3cbcb41d1": {
+        "at": "2026-12-23T16:58:29Z",
+        "reason": "real_depth",
+        "symbol": "ANTS",
+        "until": "2026-12-24T16:58:29Z"
+      },
       "0x6f45c4aad525b9dc0fbc738997a615ff8172fe92": {
         "at": "2026-12-23T00:08:30Z",
         "reason": "goplus_timeout",
@@ -8825,6 +8846,12 @@
         "reason": "real_depth",
         "symbol": "LIANG",
         "until": "2026-12-24T13:28:28Z"
+      },
+      "0x75e17cac2b192800767c01ade2bf90653a16cccc": {
+        "at": "2026-12-23T16:58:29Z",
+        "reason": "real_depth",
+        "symbol": "KLIEO",
+        "until": "2026-12-24T16:58:29Z"
       },
       "0x7601eca0d7ce9fc4739411c479723aa388c61e07": {
         "at": "2026-12-22T20:23:44Z",
@@ -10631,6 +10658,12 @@
         "reason": "real_depth",
         "symbol": "NU8",
         "until": "2026-12-24T09:03:25Z"
+      },
+      "0xa943a3e1238481a0274788ec54ea6f8ef793d080": {
+        "at": "2026-12-23T16:58:29Z",
+        "reason": "real_depth",
+        "symbol": "noice",
+        "until": "2026-12-24T16:58:29Z"
       },
       "0xa969a70b6eb3e93c215603cc92809c97342479be": {
         "at": "2026-12-22T20:08:29Z",
@@ -12942,6 +12975,12 @@
         "symbol": "CHIRPTO",
         "until": "2026-12-24T10:18:28Z"
       },
+      "0xc46e1822dab3132a5874a0b8f2140af9e2093442": {
+        "at": "2026-12-23T16:58:29Z",
+        "reason": "goplus_timeout",
+        "symbol": "Commons",
+        "until": "2026-12-24T16:58:29Z"
+      },
       "0xc4c5f53b28f6272aa1e75184d6c28932817cb6a9": {
         "at": "2026-12-23T13:48:27Z",
         "reason": "goplus_timeout",
@@ -14907,9 +14946,9 @@
     },
     "watch": {
       "0x038214ab997ebf1e6c8fd30c23c1b91318b5e7f9": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-23T14:38:26Z",
-        "last_check": "2026-12-23T16:38:36Z",
+        "last_check": "2026-12-23T16:58:29Z",
         "symbol": "PUMPC"
       },
       "0x091b6fbff0c11e2f0a38dd33da3d2b50420d1fac": {
@@ -14942,16 +14981,10 @@
         "last_check": "2026-12-23T16:48:28Z",
         "symbol": "GAY"
       },
-      "0x23569f6337516382a2487fb9bb737750d6f4384e": {
-        "checks": 10,
-        "first_seen": "2026-12-23T13:48:27Z",
-        "last_check": "2026-12-23T16:38:36Z",
-        "symbol": "Commons"
-      },
       "0x279952744e1defbe018bdd0d3d04047d76bf95db": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-23T14:53:26Z",
-        "last_check": "2026-12-23T16:38:36Z",
+        "last_check": "2026-12-23T16:58:29Z",
         "symbol": "PUMPC"
       },
       "0x2e1eed2d7383bb0a570f503768a68860719890b7": {
@@ -14991,9 +15024,9 @@
         "symbol": "Pumpscroll"
       },
       "0x4deba8ff6cbb3fcd99f3d950477ffa8a8ab38d7c": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-23T14:38:26Z",
-        "last_check": "2026-12-23T16:38:36Z",
+        "last_check": "2026-12-23T16:58:29Z",
         "symbol": "PUMPC"
       },
       "0x5c788ae1cd015e1ff5dfe3e3c78511384da3812c": {
@@ -15021,21 +15054,15 @@
         "symbol": "AZL"
       },
       "0xac4d8c72478a0dd85b41a1cae324e9c0ead422a8": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-12-23T14:28:30Z",
-        "last_check": "2026-12-23T16:43:28Z",
+        "last_check": "2026-12-23T16:58:29Z",
         "symbol": "Shoggoth"
       },
-      "0xc46e1822dab3132a5874a0b8f2140af9e2093442": {
-        "checks": 10,
-        "first_seen": "2026-12-23T13:48:27Z",
-        "last_check": "2026-12-23T16:38:36Z",
-        "symbol": "Commons"
-      },
       "0xca6935b33d4652768e78204aa28891cdaf393046": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-23T14:53:26Z",
-        "last_check": "2026-12-23T16:38:36Z",
+        "last_check": "2026-12-23T16:58:29Z",
         "symbol": "PUMPC"
       },
       "0xd64bbf65b694ff8229574dc961023e337f2272f7": {
@@ -15045,9 +15072,9 @@
         "symbol": "PUMPC"
       },
       "0xda7ad9dea9397cffddae2f8a052b82f1484252b3": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2026-12-23T14:08:31Z",
-        "last_check": "2026-12-23T16:43:28Z",
+        "last_check": "2026-12-23T16:58:29Z",
         "symbol": "RIVER"
       },
       "0xdd0f57518af5c88f6587575a468794ffe8174bf0": {
@@ -15057,9 +15084,9 @@
         "symbol": "Pumpscroll"
       },
       "0xdd362357a6d39340ef54f30e9f4d95e582fab19c": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-23T14:43:27Z",
-        "last_check": "2026-12-23T16:38:36Z",
+        "last_check": "2026-12-23T16:58:29Z",
         "symbol": "PUMPC"
       },
       "0xef8e99aeeefb494ba76767855971b2dcceeb5730": {
