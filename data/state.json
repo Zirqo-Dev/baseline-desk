@@ -50,7 +50,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 7386,
+        "no_quote_ticks": 7387,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -69,7 +69,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 7387,
+        "no_quote_ticks": 7388,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -79,7 +79,7 @@
     },
     "refill_week": "2026-W52",
     "refills_usd": 298.7128833556204,
-    "ticks_since_buy": 928
+    "ticks_since_buy": 929
   },
   "desk": {
     "cash": 50.0,
@@ -209,7 +209,9 @@
         "symbol": "Hedwig"
       },
       "0x04e276307efc14b83d47797129472101cff20631": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 9.731e-05,
         "first_seen": "2026-12-27T17:28:30Z",
         "sight_pair": "0x2a6f68b0bf5b41d4965aef7da3ae210c2e494962578e03b1c132cbb0b93931cd",
@@ -379,7 +381,8 @@
       },
       "0x0b40e6bfe877dfc95cbee93784f8f148ca6c1da4": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 5.979e-05,
         "first_seen": "2026-12-27T12:33:27Z",
@@ -1967,17 +1970,6 @@
         "sight_qliq": 22594,
         "symbol": "IMP"
       },
-      "0x72c6bfcbb9c753d4bee24b0b56df23cb36ac6f8a": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.0002391,
-        "first_seen": "2026-12-26T18:33:26Z",
-        "sight_pair": "0xe9864d13f9c6a0aa447fa70e1c948c14fea547019a8b891ba2c712acfcc4c79f",
-        "sight_qliq": 24579,
-        "symbol": "Utopia"
-      },
       "0x731913d836e4c14537e8fe21c49100707dec1768": {
         "done": [
           1
@@ -3535,7 +3527,9 @@
         "symbol": "BRICK"
       },
       "0xc0ca2f4df577a05fdcbd558cc133f332077dcb6e": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 9.728e-05,
         "first_seen": "2026-12-27T17:28:30Z",
         "sight_pair": "0x73397677fadb967eeabd00d797125d07b6344ae358a5d937fe2d5f1e25f167a4",
@@ -3573,6 +3567,14 @@
         "sight_pair": "0xf8f3b6f79c332f772047f203eefa3c96224864acb83275d980e09eb04345e809",
         "sight_qliq": 2278,
         "symbol": "FODF"
+      },
+      "0xc2fa55258b53c2591f1743c98251b61d58117b54": {
+        "done": [],
+        "first_price": 1.193e-05,
+        "first_seen": "2026-12-27T18:33:27Z",
+        "sight_pair": "0x40521306edae7dc4457a4414d22fac6ba5e1f520",
+        "sight_qliq": 88877,
+        "symbol": "TWH"
       },
       "0xc59760bd0f328ca6c2b113e0f38323ae8e52e612": {
         "done": [
@@ -3818,7 +3820,8 @@
       },
       "0xd4807662fea065a95a8ae9a9c8be58b9839b6b54": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 5.977e-05,
         "first_seen": "2026-12-27T12:33:27Z",
@@ -5093,12 +5096,6 @@
         "symbol": "Hedwig",
         "until": "2026-12-28T04:13:27Z"
       },
-      "0x0c89d4986cceb386e925a2ac7e0db3d954d8cccc": {
-        "at": "2026-12-26T18:33:26Z",
-        "reason": "real_depth",
-        "symbol": "UTOPIA",
-        "until": "2026-12-27T18:33:26Z"
-      },
       "0x0cd4305987845eff488d92c3232c983596bdfa57": {
         "at": "2026-12-27T13:43:25Z",
         "reason": "real_depth",
@@ -5146,6 +5143,12 @@
         "reason": "goplus_timeout",
         "symbol": "BridgePad",
         "until": "2026-12-28T15:33:41Z"
+      },
+      "0x0df50b6d95e9328afea6568442b6eda4736783e2": {
+        "at": "2026-12-27T18:33:27Z",
+        "reason": "real_depth",
+        "symbol": "ANTS",
+        "until": "2026-12-28T18:33:27Z"
       },
       "0x0e4b16d1db8331b10fddaab87755bbf0882a35ce": {
         "at": "2026-12-27T08:33:27Z",
@@ -5488,12 +5491,6 @@
         "reason": "real_depth",
         "symbol": "TrumpIRA",
         "until": "2026-12-28T07:03:29Z"
-      },
-      "0x17c6c4932e3596b43f4de78a79a4a9545302f82e": {
-        "at": "2026-12-26T18:33:26Z",
-        "reason": "real_depth",
-        "symbol": "BLASTED",
-        "until": "2026-12-27T18:33:26Z"
       },
       "0x17d50ccfb2f9d7762fbedddb78f5abf8c038fb54": {
         "at": "2026-12-26T23:03:28Z",
@@ -6112,12 +6109,6 @@
         "reason": "real_depth",
         "symbol": "BIDEN",
         "until": "2026-12-27T18:43:27Z"
-      },
-      "0x2617cd4339c189f2234bac8aea6837e79064cccc": {
-        "at": "2026-12-26T18:33:26Z",
-        "reason": "real_depth",
-        "symbol": "UTOPIA",
-        "until": "2026-12-27T18:33:26Z"
       },
       "0x2623968342138eb6459f17fa079b421e04aa5bc3": {
         "at": "2026-12-27T14:38:26Z",
@@ -7715,6 +7706,12 @@
         "symbol": "GETPAID",
         "until": "2026-12-28T13:53:36Z"
       },
+      "0x4f9d9d3d31f61c7ac327ed3f4d193f43483aabe5": {
+        "at": "2026-12-27T18:33:27Z",
+        "reason": "real_depth",
+        "symbol": "Seek",
+        "until": "2026-12-28T18:33:27Z"
+      },
       "0x4facac32f75e3369f5657811b92646f1aaf3544d": {
         "at": "2026-12-27T11:58:27Z",
         "reason": "real_depth",
@@ -7816,12 +7813,6 @@
         "reason": "real_depth",
         "symbol": "KING",
         "until": "2026-12-27T22:28:26Z"
-      },
-      "0x5162ad69fe686931fa50e31aae000dbc31e05523": {
-        "at": "2026-12-26T18:33:26Z",
-        "reason": "real_depth",
-        "symbol": "UTOPIA",
-        "until": "2026-12-27T18:33:26Z"
       },
       "0x518a9f5e5641c008c99e8c71f043b1b95597ab96": {
         "at": "2026-12-27T00:28:28Z",
@@ -8573,6 +8564,12 @@
         "symbol": "XIAOMIB",
         "until": "2026-12-28T05:38:29Z"
       },
+      "0x60f82266803b682c6b4cb03046d3c24a9ffc9aee": {
+        "at": "2026-12-27T18:33:27Z",
+        "reason": "real_depth",
+        "symbol": "ALM",
+        "until": "2026-12-28T18:33:27Z"
+      },
       "0x6140a9d41ea947884fafd189790629c7f20afa57": {
         "at": "2026-12-26T22:33:27Z",
         "reason": "real_depth",
@@ -8849,6 +8846,12 @@
         "symbol": "UGR",
         "until": "2026-12-28T11:43:24Z"
       },
+      "0x673e44669268a88b84cf42da04c3f8475b466502": {
+        "at": "2026-12-27T18:33:27Z",
+        "reason": "real_depth",
+        "symbol": "SPACEX",
+        "until": "2026-12-28T18:33:27Z"
+      },
       "0x6763fd2c533b2ea0ca5b6d5868671bc38ee25e7b": {
         "at": "2026-12-27T15:43:28Z",
         "reason": "real_depth",
@@ -8974,12 +8977,6 @@
         "reason": "real_depth",
         "symbol": "EXPENDI",
         "until": "2026-12-27T20:03:26Z"
-      },
-      "0x6bc823ba0c202736331bee9b1524c85515f18014": {
-        "at": "2026-12-26T18:33:26Z",
-        "reason": "real_depth",
-        "symbol": "REBOOT",
-        "until": "2026-12-27T18:33:26Z"
       },
       "0x6be8c052a7547f70e827520b80acbfc3dc05eaf6": {
         "at": "2026-12-27T00:03:34Z",
@@ -10409,12 +10406,6 @@
         "symbol": "MINOIC",
         "until": "2026-12-28T14:43:35Z"
       },
-      "0x90ef745134bfde6d7ac0e1c9e19753fe2294cccc": {
-        "at": "2026-12-26T18:33:26Z",
-        "reason": "real_depth",
-        "symbol": "UPTOPIA",
-        "until": "2026-12-27T18:33:26Z"
-      },
       "0x910030034277737dbd5d5e8c8f811a035d8a527e": {
         "at": "2026-12-26T19:03:29Z",
         "reason": "real_depth",
@@ -10912,12 +10903,6 @@
         "reason": "real_depth",
         "symbol": "HOMIE",
         "until": "2026-12-28T18:28:28Z"
-      },
-      "0x9b04b6641bdd239d30ead1e8ddacfde4ba4d748f": {
-        "at": "2026-12-26T18:33:26Z",
-        "reason": "real_depth",
-        "symbol": "GOOSE",
-        "until": "2026-12-27T18:33:26Z"
       },
       "0x9b05364ea0f2b9f356cbbb90a998d2dcf61fa6c2": {
         "at": "2026-12-26T19:53:26Z",
@@ -12203,12 +12188,6 @@
         "symbol": "Cryptokoin",
         "until": "2026-12-28T00:53:27Z"
       },
-      "0xb2000000000000000000004284d8ac9cae971fd9": {
-        "at": "2026-12-26T18:33:26Z",
-        "reason": "missing:liq_usd",
-        "symbol": "BLASTED",
-        "until": "2026-12-27T18:33:26Z"
-      },
       "0xb20000000000000000000042dbb27eaa10e0ebfa": {
         "at": "2026-12-27T06:58:28Z",
         "reason": "real_depth",
@@ -12274,12 +12253,6 @@
         "reason": "real_depth",
         "symbol": "Hedwig",
         "until": "2026-12-28T08:48:26Z"
-      },
-      "0xb20000000000000000000053c3567d0bb469f911": {
-        "at": "2026-12-26T18:33:26Z",
-        "reason": "real_depth",
-        "symbol": "CASHCAT",
-        "until": "2026-12-27T18:33:26Z"
       },
       "0xb2000000000000000000005a293f96af794fc117": {
         "at": "2026-12-26T23:53:26Z",
@@ -12724,6 +12697,12 @@
         "reason": "real_depth",
         "symbol": "BLASTED",
         "until": "2026-12-27T19:23:26Z"
+      },
+      "0xb200000000000000000000cecce738f224274bf0": {
+        "at": "2026-12-27T18:33:27Z",
+        "reason": "real_depth",
+        "symbol": "NOTUS",
+        "until": "2026-12-28T18:33:27Z"
       },
       "0xb200000000000000000000cf6d59045c0e0fb535": {
         "at": "2026-12-27T09:53:27Z",
@@ -14147,6 +14126,12 @@
         "symbol": "SI",
         "until": "2026-12-28T16:28:28Z"
       },
+      "0xd13415ebb0da64a16c4ad511b960ca5ad6fe8ba3": {
+        "at": "2026-12-27T18:33:27Z",
+        "reason": "real_depth",
+        "symbol": "INKFI",
+        "until": "2026-12-28T18:33:27Z"
+      },
       "0xd13cd3bc9205991c782ea29fda9dcb343a5c6565": {
         "at": "2026-12-26T21:38:27Z",
         "reason": "real_depth",
@@ -14638,6 +14623,12 @@
         "reason": "real_depth",
         "symbol": "TRUMP",
         "until": "2026-12-27T19:43:40Z"
+      },
+      "0xdcf41c1a011363effa06025ec64451e3507a132c": {
+        "at": "2026-12-27T18:33:27Z",
+        "reason": "real_depth",
+        "symbol": "QUADRA",
+        "until": "2026-12-28T18:33:27Z"
       },
       "0xdcf7e88df14bc367e84a0f800e5ceefc8076fa57": {
         "at": "2026-12-26T21:13:26Z",
@@ -15653,12 +15644,6 @@
         "symbol": "GUR",
         "until": "2026-12-28T11:38:29Z"
       },
-      "0xf8093e8453c38faa5219463cc51f7fc69ce6fba3": {
-        "at": "2026-12-26T18:33:26Z",
-        "reason": "real_depth",
-        "symbol": "UTOPIA",
-        "until": "2026-12-27T18:33:26Z"
-      },
       "0xf8107eae6701b73a11b27c45c03b7f99e9a0cd31": {
         "at": "2026-12-27T08:08:27Z",
         "reason": "real_depth",
@@ -15929,6 +15914,12 @@
         "symbol": "Seek",
         "until": "2026-12-28T02:43:28Z"
       },
+      "0xfe5d166b7af1cf471df01babf8f54a01d57b2134": {
+        "at": "2026-12-27T18:33:27Z",
+        "reason": "real_depth",
+        "symbol": "BOOTR",
+        "until": "2026-12-28T18:33:27Z"
+      },
       "0xfe62133fddd34d06a117882944e47b0485251e4e": {
         "at": "2026-12-27T16:43:26Z",
         "reason": "real_depth",
@@ -16068,6 +16059,12 @@
         "first_seen": "2026-12-27T15:48:29Z",
         "last_check": "2026-12-27T18:18:28Z",
         "symbol": "clark"
+      },
+      "0xc2fa55258b53c2591f1743c98251b61d58117b54": {
+        "checks": 1,
+        "first_seen": "2026-12-27T18:33:27Z",
+        "last_check": "2026-12-27T18:33:27Z",
+        "symbol": "TWH"
       },
       "0xd64f376c873a8d0f3754f773311e2c30c84c36de": {
         "checks": 8,
