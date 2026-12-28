@@ -17,9 +17,12 @@
         "entry_qliq": 21116,
         "entry_ts": "2026-12-28T01:03:28Z",
         "ladder_done": [],
+        "last_liq_usd": 42318.71,
         "last_price": 0.0001888,
+        "last_qliq": 21116,
         "launchpad": "other",
         "no_quote_exit": true,
+        "no_quote_ticks": 0,
         "orig_qty": 25705.790333527402,
         "pair": "0x8d20e897d538119b3e38790ae59d9aa47b69190c3bbcbd7f9ed0c2645ab4f5a6",
         "peak_price": 0.0001888,
@@ -41,7 +44,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 7465,
+        "no_quote_ticks": 7466,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -60,7 +63,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 7466,
+        "no_quote_ticks": 7467,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -70,7 +73,7 @@
     },
     "refill_week": "2026-W53",
     "refills_usd": 344.52423419048097,
-    "ticks_since_buy": 0
+    "ticks_since_buy": 1
   },
   "desk": {
     "cash": 50.0,
@@ -1325,6 +1328,14 @@
         "sight_qliq": 4,
         "symbol": "USSF"
       },
+      "0x49652a90051246d86accf03fb3f2bd027b1a2931": {
+        "done": [],
+        "first_price": 8.209e-05,
+        "first_seen": "2026-12-28T01:08:28Z",
+        "sight_pair": "0x205b7aac96f0b0e22e3b9d43d2d563677459dac219902226dbc13f5180dd3061",
+        "sight_qliq": 2,
+        "symbol": "CW ZEC"
+      },
       "0x499ca7f1d1c0bc44a78c6852710ec8c3d9e7c4a2": {
         "done": [
           1
@@ -1864,7 +1875,8 @@
       },
       "0x64e2503c8cc266e5d99ef5c722eb7a3fa55d7987": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 1.097e-05,
         "first_seen": "2026-12-27T19:08:28Z",
@@ -5058,6 +5070,12 @@
         "symbol": "TESTNET",
         "until": "2026-12-28T09:38:38Z"
       },
+      "0x08873bb7e1db0bc9a7a1d1ca77fdac4ba08f6134": {
+        "at": "2026-12-28T01:08:28Z",
+        "reason": "goplus_timeout",
+        "symbol": "RUSHPAD",
+        "until": "2026-12-29T01:08:28Z"
+      },
       "0x08874b7a42799cefdb3789cad993e3eda452f0cf": {
         "at": "2026-12-27T11:18:28Z",
         "reason": "goplus_timeout",
@@ -5651,6 +5669,12 @@
         "reason": "real_depth",
         "symbol": "LIONMANE",
         "until": "2026-12-28T20:43:25Z"
+      },
+      "0x1756936c508571310e724d924c054ecebb041644": {
+        "at": "2026-12-28T01:08:28Z",
+        "reason": "goplus_timeout",
+        "symbol": "RUSHPAD",
+        "until": "2026-12-29T01:08:28Z"
       },
       "0x176dca6242860d0b62065effe189e30ca52819e4": {
         "at": "2026-12-27T09:28:28Z",
@@ -7680,6 +7704,12 @@
         "symbol": "USSF",
         "until": "2026-12-28T20:08:29Z"
       },
+      "0x49652a90051246d86accf03fb3f2bd027b1a2931": {
+        "at": "2026-12-28T01:08:28Z",
+        "reason": "real_depth",
+        "symbol": "CW ZEC",
+        "until": "2026-12-29T01:08:28Z"
+      },
       "0x496fb2f10586d0b75ed4ac5eee765169eef15af7": {
         "at": "2026-12-27T03:58:28Z",
         "reason": "real_depth",
@@ -8375,6 +8405,12 @@
         "reason": "real_depth",
         "symbol": "UGOS",
         "until": "2026-12-28T14:53:28Z"
+      },
+      "0x58c0963be582b619e623a52ddc040910a6e6ebae": {
+        "at": "2026-12-28T01:08:28Z",
+        "reason": "goplus_timeout",
+        "symbol": "RUSHPAD",
+        "until": "2026-12-29T01:08:28Z"
       },
       "0x58fc8ca03b74438a313c2efd3db26abb8f6c27ba": {
         "at": "2026-12-27T15:43:28Z",
@@ -11946,6 +11982,12 @@
         "symbol": "MIGGLES",
         "until": "2026-12-28T18:38:28Z"
       },
+      "0xadb84b30e3c5b7fae26bbeed5f584f98c06d67e2": {
+        "at": "2026-12-28T01:08:28Z",
+        "reason": "goplus_timeout",
+        "symbol": "RUSHPAD",
+        "until": "2026-12-29T01:08:28Z"
+      },
       "0xadc1d8b6a80c89049ce8340353467c311303c194": {
         "at": "2026-12-27T21:53:28Z",
         "reason": "real_depth",
@@ -13139,6 +13181,12 @@
         "reason": "real_depth",
         "symbol": "ALM",
         "until": "2026-12-28T17:38:28Z"
+      },
+      "0xb2a741d1601eed4ee3da0844443ef2f8511e6be2": {
+        "at": "2026-12-28T01:08:28Z",
+        "reason": "real_depth",
+        "symbol": "LOOKSMAX",
+        "until": "2026-12-29T01:08:28Z"
       },
       "0xb2b2872fcea1df39d8912e3ef5fa9ee38234d757": {
         "at": "2026-12-27T08:53:27Z",
@@ -15102,6 +15150,12 @@
         "symbol": "BLUECHIP",
         "until": "2026-12-28T15:28:28Z"
       },
+      "0xe785faec5463d691e27814144c43d2a103273477": {
+        "at": "2026-12-28T01:08:28Z",
+        "reason": "real_depth",
+        "symbol": "1KTO100M",
+        "until": "2026-12-29T01:08:28Z"
+      },
       "0xe793ac2554658cc45b509b1c6277df31eee6a05c": {
         "at": "2026-12-27T21:58:29Z",
         "reason": "real_depth",
@@ -16167,9 +16221,9 @@
     },
     "watch": {
       "0x016bd1c0fab3d1fc42ab79d56894bb49ed10a871": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-27T22:48:27Z",
-        "last_check": "2026-12-28T00:53:28Z",
+        "last_check": "2026-12-28T01:08:28Z",
         "symbol": "RUSHPAD"
       },
       "0x0484d4419c848ccaabfc7a82b9e24352ab5e7708": {
@@ -16184,23 +16238,11 @@
         "last_check": "2026-12-28T00:53:28Z",
         "symbol": "RUSHPAD"
       },
-      "0x08873bb7e1db0bc9a7a1d1ca77fdac4ba08f6134": {
-        "checks": 11,
-        "first_seen": "2026-12-27T21:58:29Z",
-        "last_check": "2026-12-28T00:48:43Z",
-        "symbol": "RUSHPAD"
-      },
       "0x0a2b6fb08dd7fbb0f155a8036c701d680d58cc47": {
         "checks": 3,
         "first_seen": "2026-12-28T00:18:27Z",
         "last_check": "2026-12-28T01:03:28Z",
         "symbol": "RUSH"
-      },
-      "0x1756936c508571310e724d924c054ecebb041644": {
-        "checks": 10,
-        "first_seen": "2026-12-27T22:08:28Z",
-        "last_check": "2026-12-28T00:48:43Z",
-        "symbol": "RUSHPAD"
       },
       "0x18d5a9f2570ee82808d4aa286a0a84c5b6d38ec4": {
         "checks": 9,
@@ -16227,9 +16269,9 @@
         "symbol": "RUSH"
       },
       "0x240e976829fcc3b7f90da87170d6adf183dee972": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-27T22:48:27Z",
-        "last_check": "2026-12-28T00:53:28Z",
+        "last_check": "2026-12-28T01:08:28Z",
         "symbol": "RushWorld"
       },
       "0x242cdbce584cb301f7b0747b1308eeebbbf25dd6": {
@@ -16244,16 +16286,10 @@
         "last_check": "2026-12-28T01:03:28Z",
         "symbol": "RUSH"
       },
-      "0x58c0963be582b619e623a52ddc040910a6e6ebae": {
-        "checks": 11,
-        "first_seen": "2026-12-27T21:58:29Z",
-        "last_check": "2026-12-28T00:48:43Z",
-        "symbol": "RUSHPAD"
-      },
       "0x5dcc886de8414e0876b3ecdcc5cf52b631dbc056": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-27T22:53:26Z",
-        "last_check": "2026-12-28T00:53:28Z",
+        "last_check": "2026-12-28T01:08:28Z",
         "symbol": "RUSHPAD"
       },
       "0x6c2e66c02065203680554c4591dd53506e1bef40": {
@@ -16305,21 +16341,15 @@
         "symbol": "LOOKSMAX"
       },
       "0x91480b50ef934e9454985481b68329a9f1d37bf0": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-27T22:48:27Z",
-        "last_check": "2026-12-28T00:53:28Z",
+        "last_check": "2026-12-28T01:08:28Z",
         "symbol": "RUSHPAD"
       },
       "0x98216fa59a85651e60953cf66ef1c092f532df86": {
         "checks": 6,
         "first_seen": "2026-12-27T23:13:28Z",
         "last_check": "2026-12-28T00:53:28Z",
-        "symbol": "RUSHPAD"
-      },
-      "0xadb84b30e3c5b7fae26bbeed5f584f98c06d67e2": {
-        "checks": 11,
-        "first_seen": "2026-12-27T21:53:28Z",
-        "last_check": "2026-12-28T00:48:43Z",
         "symbol": "RUSHPAD"
       },
       "0xd5825bf3bdc0540703c76c97daf37520fc0dc349": {
@@ -16353,9 +16383,9 @@
         "symbol": "RUSHPAD"
       },
       "0xfe2c76e04e1948945f55afc0efc67e10071a99a5": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-27T22:43:26Z",
-        "last_check": "2026-12-28T00:48:43Z",
+        "last_check": "2026-12-28T01:08:28Z",
         "symbol": "RushWorld"
       }
     }
