@@ -43,12 +43,15 @@
         "entry_qliq": 34925,
         "entry_ts": "2026-12-28T00:03:28Z",
         "ladder_done": [],
-        "last_price": 0.0001628,
+        "last_liq_usd": 86735.19,
+        "last_price": 0.0001666,
+        "last_qliq": 36073,
         "launchpad": "other",
         "no_quote_exit": true,
+        "no_quote_ticks": 0,
         "orig_qty": 29813.8470342124,
         "pair": "0x825e4ac4cbc2394b673701dc72af05c708b8ef60d1efca8cb63aadb72fd7bc11",
-        "peak_price": 0.0001628,
+        "peak_price": 0.0001666,
         "qty": 29813.8470342124,
         "symbol": "USOV"
       },
@@ -67,7 +70,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 7453,
+        "no_quote_ticks": 7454,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -86,7 +89,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 7454,
+        "no_quote_ticks": 7455,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -96,7 +99,7 @@
     },
     "refill_week": "2026-W53",
     "refills_usd": 344.52423419048097,
-    "ticks_since_buy": 0
+    "ticks_since_buy": 1
   },
   "desk": {
     "cash": 50.0,
@@ -540,7 +543,9 @@
         "symbol": "WLFI"
       },
       "0x168cb3da42f4a5a56f6a9dc17ac5185923e5c44b": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.0001287,
         "first_seen": "2026-12-27T23:08:28Z",
         "sight_pair": "0xb056f577a47eb7c32bc2935c1e0573791ec29ba5ef1125e5956443eda8c6fec4",
@@ -4954,12 +4959,6 @@
         "symbol": "IF",
         "until": "2026-12-28T04:18:28Z"
       },
-      "0x0557c6497f494748c3de67f95f2352d3f6c0d49e": {
-        "at": "2026-12-27T00:08:29Z",
-        "reason": "real_depth",
-        "symbol": "LAPTOP",
-        "until": "2026-12-28T00:08:29Z"
-      },
       "0x055b09898f8df7261b540aa4dcf32eff498f64ef": {
         "at": "2026-12-27T16:53:39Z",
         "reason": "real_depth",
@@ -5235,12 +5234,6 @@
         "reason": "missing:liq_usd",
         "symbol": "MINO",
         "until": "2026-12-28T18:18:28Z"
-      },
-      "0x0a879d5c37a8cbe95d808bb11d0835a5d912858d": {
-        "at": "2026-12-27T00:08:29Z",
-        "reason": "real_depth",
-        "symbol": "Seek",
-        "until": "2026-12-28T00:08:29Z"
       },
       "0x0aa53c00656f88ede458e83f581462e73682cae5": {
         "at": "2026-12-27T01:58:25Z",
@@ -8062,12 +8055,6 @@
         "symbol": "FAT",
         "until": "2026-12-28T11:28:28Z"
       },
-      "0x509c485ce5daf17782a91564bb417d411e464a96": {
-        "at": "2026-12-27T00:08:29Z",
-        "reason": "real_depth",
-        "symbol": "BOOTR",
-        "until": "2026-12-28T00:08:29Z"
-      },
       "0x50b5e9de88c3c6851ba64068f300ecd2bc66c545": {
         "at": "2026-12-27T20:03:29Z",
         "reason": "real_depth",
@@ -9274,12 +9261,6 @@
         "symbol": "FOTF",
         "until": "2026-12-28T14:43:35Z"
       },
-      "0x6be8c052a7547f70e827520b80acbfc3dc05eaf6": {
-        "at": "2026-12-27T00:03:34Z",
-        "reason": "real_depth",
-        "symbol": "Cryptokoin",
-        "until": "2026-12-28T00:03:34Z"
-      },
       "0x6bef861f0ecde24f5a7a733e50be39e02c1f5abb": {
         "at": "2026-12-27T00:18:30Z",
         "reason": "real_depth",
@@ -10209,6 +10190,12 @@
         "reason": "real_depth",
         "symbol": "BUGSHOESAI",
         "until": "2026-12-28T02:58:29Z"
+      },
+      "0x81068ed38319207e041ae9b910ace5fa272f1f00": {
+        "at": "2026-12-28T00:08:29Z",
+        "reason": "real_depth",
+        "symbol": "XCHAT",
+        "until": "2026-12-29T00:08:29Z"
       },
       "0x814c1976a7ade724ce5d56bc8dd3cd1ff091222a": {
         "at": "2026-12-27T23:33:25Z",
@@ -13072,12 +13059,6 @@
         "symbol": "MINO",
         "until": "2026-12-28T18:48:28Z"
       },
-      "0xb200000000000000000000c9d708e84e3fbdb630": {
-        "at": "2026-12-27T00:08:29Z",
-        "reason": "real_depth",
-        "symbol": "Cryptokoin",
-        "until": "2026-12-28T00:08:29Z"
-      },
       "0xb200000000000000000000c9e8f686b058930e8e": {
         "at": "2026-12-27T15:13:28Z",
         "reason": "real_depth",
@@ -13437,6 +13418,12 @@
         "reason": "real_depth",
         "symbol": "ANTHROPIC",
         "until": "2026-12-28T01:58:25Z"
+      },
+      "0xb528d29244b729f0362e50c63c96e24ae4684475": {
+        "at": "2026-12-28T00:08:29Z",
+        "reason": "real_depth",
+        "symbol": "RUSH",
+        "until": "2026-12-29T00:08:29Z"
       },
       "0xb558947e42b764927fbb6b24fc2f050beda7e86b": {
         "at": "2026-12-27T01:38:28Z",
@@ -13966,12 +13953,6 @@
         "symbol": "BIDEN",
         "until": "2026-12-28T21:48:28Z"
       },
-      "0xbfef4b120a2a3f4525250c6ffb55774ec2dad8fd": {
-        "at": "2026-12-27T00:08:29Z",
-        "reason": "real_depth",
-        "symbol": "Cryptokoin",
-        "until": "2026-12-28T00:08:29Z"
-      },
       "0xc05fe949f5d537345ff8cd8628777ff1b309a202": {
         "at": "2026-12-27T20:43:25Z",
         "reason": "real_depth",
@@ -14157,6 +14138,12 @@
         "reason": "real_depth",
         "symbol": "USVO",
         "until": "2026-12-28T19:53:27Z"
+      },
+      "0xc7bb870e7b437f79754168b2265aa7e3e83f5635": {
+        "at": "2026-12-28T00:08:29Z",
+        "reason": "missing:liq_usd",
+        "symbol": "RUSH",
+        "until": "2026-12-29T00:08:29Z"
       },
       "0xc80fb66acc5939bfc8d6bfbe174f32da4cddfa57": {
         "at": "2026-12-27T03:13:27Z",
@@ -15016,12 +15003,6 @@
         "symbol": "STAFFA",
         "until": "2026-12-28T11:53:26Z"
       },
-      "0xdfcef0a83d0d80be93d1808d367fea9e3dcf41c1": {
-        "at": "2026-12-27T00:03:34Z",
-        "reason": "real_depth",
-        "symbol": "Cryptokoin",
-        "until": "2026-12-28T00:03:34Z"
-      },
       "0xdfebb601a9e4843c72f5a6dabe5b99b39feadaf2": {
         "at": "2026-12-27T21:33:28Z",
         "reason": "real_depth",
@@ -15628,12 +15609,6 @@
         "symbol": "TrumpIRA",
         "until": "2026-12-28T06:58:28Z"
       },
-      "0xf032ecca9c2d497fcbdd897beb08d2a1baabf1e6": {
-        "at": "2026-12-27T00:08:29Z",
-        "reason": "real_depth",
-        "symbol": "2027",
-        "until": "2026-12-28T00:08:29Z"
-      },
       "0xf081e679d82ade8ae4d2e8c6c679d0a5c414f987": {
         "at": "2026-12-27T20:23:41Z",
         "reason": "real_depth",
@@ -16132,12 +16107,6 @@
         "symbol": "PASSCAVE",
         "until": "2026-12-28T01:08:37Z"
       },
-      "0xfbd6f6018d9d6d0b1d9dfada0799706db1b5e2bf": {
-        "at": "2026-12-27T00:03:34Z",
-        "reason": "real_depth",
-        "symbol": "Seek",
-        "until": "2026-12-28T00:03:34Z"
-      },
       "0xfbde56deff99dd5a20e303bbc00756fe9811fc92": {
         "at": "2026-12-27T20:33:26Z",
         "reason": "real_depth",
@@ -16351,9 +16320,9 @@
     },
     "watch": {
       "0x016bd1c0fab3d1fc42ab79d56894bb49ed10a871": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-27T22:48:27Z",
-        "last_check": "2026-12-27T23:48:29Z",
+        "last_check": "2026-12-28T00:08:29Z",
         "symbol": "RUSHPAD"
       },
       "0x0484d4419c848ccaabfc7a82b9e24352ab5e7708": {
@@ -16363,9 +16332,9 @@
         "symbol": "USOV"
       },
       "0x06113971407fa3bf828cc68ab81ce99360728b38": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-27T23:33:25Z",
-        "last_check": "2026-12-27T23:48:29Z",
+        "last_check": "2026-12-28T00:08:29Z",
         "symbol": "RUSHPAD"
       },
       "0x08873bb7e1db0bc9a7a1d1ca77fdac4ba08f6134": {
@@ -16399,9 +16368,9 @@
         "symbol": "RUSHPAD"
       },
       "0x240e976829fcc3b7f90da87170d6adf183dee972": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-27T22:48:27Z",
-        "last_check": "2026-12-27T23:48:29Z",
+        "last_check": "2026-12-28T00:08:29Z",
         "symbol": "RushWorld"
       },
       "0x242cdbce584cb301f7b0747b1308eeebbbf25dd6": {
@@ -16423,15 +16392,15 @@
         "symbol": "RUSHPAD"
       },
       "0x5dcc886de8414e0876b3ecdcc5cf52b631dbc056": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-27T22:53:26Z",
-        "last_check": "2026-12-27T23:48:29Z",
+        "last_check": "2026-12-28T00:08:29Z",
         "symbol": "RUSHPAD"
       },
       "0x6c2e66c02065203680554c4591dd53506e1bef40": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-27T23:03:27Z",
-        "last_check": "2026-12-27T23:48:29Z",
+        "last_check": "2026-12-28T00:08:29Z",
         "symbol": "RUSHPAD"
       },
       "0x6e4f9885fcc3db0d1770d0f9c7cacf60b50d9954": {
@@ -16471,15 +16440,15 @@
         "symbol": "RUSHPAD"
       },
       "0x91480b50ef934e9454985481b68329a9f1d37bf0": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-27T22:48:27Z",
-        "last_check": "2026-12-27T23:48:29Z",
+        "last_check": "2026-12-28T00:08:29Z",
         "symbol": "RUSHPAD"
       },
       "0x98216fa59a85651e60953cf66ef1c092f532df86": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-27T23:13:28Z",
-        "last_check": "2026-12-27T23:48:29Z",
+        "last_check": "2026-12-28T00:08:29Z",
         "symbol": "RUSHPAD"
       },
       "0xa7c904d664deb4b57ecd877a43b67a9bd938c5a5": {
@@ -16499,12 +16468,6 @@
         "first_seen": "2026-12-27T23:53:24Z",
         "last_check": "2026-12-27T23:53:24Z",
         "symbol": "MARA"
-      },
-      "0xc7bb870e7b437f79754168b2265aa7e3e83f5635": {
-        "checks": 1,
-        "first_seen": "2026-12-27T23:53:24Z",
-        "last_check": "2026-12-27T23:53:24Z",
-        "symbol": "RUSH"
       },
       "0xd364482954174857eb098f00ee3978a5ccda04b1": {
         "checks": 9,
@@ -16543,15 +16506,15 @@
         "symbol": "RUSHPAD"
       },
       "0xfc0e8c1bca3b1901b5cfa4af511cf70f1d1f5574": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-27T23:18:26Z",
-        "last_check": "2026-12-27T23:48:29Z",
+        "last_check": "2026-12-28T00:08:29Z",
         "symbol": "RUSHPAD"
       },
       "0xfe2c76e04e1948945f55afc0efc67e10071a99a5": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-27T22:43:26Z",
-        "last_check": "2026-12-27T23:48:29Z",
+        "last_check": "2026-12-28T00:08:29Z",
         "symbol": "RushWorld"
       }
     }
