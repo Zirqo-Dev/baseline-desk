@@ -30,7 +30,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 7501,
+        "no_quote_ticks": 7502,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -49,7 +49,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 7502,
+        "no_quote_ticks": 7503,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -64,9 +64,12 @@
         "entry_qliq": 22889,
         "entry_ts": "2026-12-28T04:03:29Z",
         "ladder_done": [],
+        "last_liq_usd": 45769.82,
         "last_price": 0.0002234,
+        "last_qliq": 22889,
         "launchpad": "other",
         "no_quote_exit": true,
+        "no_quote_ticks": 0,
         "orig_qty": 21724.886396460202,
         "pair": "0x433e3c63bcf3a084d66ea11785f2e5d930de257093a9687cff3374e4cc8a756d",
         "peak_price": 0.0002234,
@@ -76,7 +79,7 @@
     },
     "refill_week": "2026-W53",
     "refills_usd": 344.52423419048097,
-    "ticks_since_buy": 0
+    "ticks_since_buy": 1
   },
   "desk": {
     "cash": 50.0,
@@ -4442,6 +4445,12 @@
   "leads": {
     "retry": {},
     "skips": {
+      "0x001283e3a7c3c4d165450a9f7e07106c95aff2fb": {
+        "at": "2026-12-28T04:08:27Z",
+        "reason": "missing:liq_usd",
+        "symbol": "BT",
+        "until": "2026-12-29T04:08:27Z"
+      },
       "0x002478ffd08d5db4d0c4ea09ceb7a1ee0501eb07": {
         "at": "2026-12-28T01:48:44Z",
         "reason": "real_depth",
@@ -7243,6 +7252,12 @@
         "reason": "real_depth",
         "symbol": "LADDERHOLE",
         "until": "2026-12-28T20:48:30Z"
+      },
+      "0x442a7e6a9dfb9f53686ff0f4867ace8c95965fe9": {
+        "at": "2026-12-28T04:08:27Z",
+        "reason": "real_depth",
+        "symbol": "Eidos",
+        "until": "2026-12-29T04:08:27Z"
       },
       "0x445d125703c8b6589de495f971734eb83d299eba": {
         "at": "2026-12-27T22:43:26Z",
@@ -15779,21 +15794,21 @@
     },
     "watch": {
       "0x209b058587ba7d4bdbac784c0ef4e15c998bb87e": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-28T02:03:28Z",
-        "last_check": "2026-12-28T03:48:30Z",
+        "last_check": "2026-12-28T04:08:27Z",
         "symbol": "\u2205"
       },
       "0x21afd2883b39e3633945c30b31b01da1e4648a68": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-28T02:23:27Z",
-        "last_check": "2026-12-28T03:48:30Z",
+        "last_check": "2026-12-28T04:08:27Z",
         "symbol": "Snape"
       },
       "0x23e14af74db80378610bfe98fae39903529cf4ed": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-12-28T01:33:27Z",
-        "last_check": "2026-12-28T03:48:30Z",
+        "last_check": "2026-12-28T04:08:27Z",
         "symbol": "PCT"
       },
       "0x266836bef9f27565b2b444665c5df16b49404ec9": {
@@ -15815,9 +15830,9 @@
         "symbol": "2027"
       },
       "0x2da56acb9ea78330f947bd57c54119debda7af71": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-28T02:03:28Z",
-        "last_check": "2026-12-28T03:48:30Z",
+        "last_check": "2026-12-28T04:08:27Z",
         "symbol": "Mog"
       },
       "0x32c3d97f5c3b59230618888107a128d2d94ca741": {
@@ -15827,9 +15842,9 @@
         "symbol": "eCash2.0"
       },
       "0x3a2c33e292f4d8cd381e1a043141644287276317": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-28T02:03:28Z",
-        "last_check": "2026-12-28T03:48:30Z",
+        "last_check": "2026-12-28T04:08:27Z",
         "symbol": "\u2205"
       },
       "0x3d758c62da9c39bdf7e0de15921ab70c3496f5c2": {
@@ -15845,9 +15860,9 @@
         "symbol": "PCT"
       },
       "0x423454cd02ec2719c57a6f02b6169474b277fd73": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-28T02:03:28Z",
-        "last_check": "2026-12-28T03:48:30Z",
+        "last_check": "2026-12-28T04:08:27Z",
         "symbol": "\u2205"
       },
       "0x4297f1643b16099fe8bb448bfbe263c6428243c3": {
@@ -15869,9 +15884,9 @@
         "symbol": "PCT"
       },
       "0x615fbb4ea1e55b6f351cb2861cd84ea1457dd1a9": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-28T02:03:28Z",
-        "last_check": "2026-12-28T03:48:30Z",
+        "last_check": "2026-12-28T04:08:27Z",
         "symbol": "ZOMX"
       },
       "0x650bfef3bae8672da11eaca615186a608cf1bc33": {
@@ -15941,9 +15956,9 @@
         "symbol": "eCash 2.0"
       },
       "0xd705ebf447768736332ab1e5f098e76416b1882e": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2026-12-28T01:23:27Z",
-        "last_check": "2026-12-28T03:48:30Z",
+        "last_check": "2026-12-28T04:08:27Z",
         "symbol": "PCT"
       },
       "0xde76071f15f61ab47e2873fead8eaaf463061208": {
@@ -15959,9 +15974,9 @@
         "symbol": "ALP"
       },
       "0xfe2f5a8510ef1c0ce5febd1270adc03494f2de9b": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-28T02:03:28Z",
-        "last_check": "2026-12-28T03:48:30Z",
+        "last_check": "2026-12-28T04:08:27Z",
         "symbol": "ZOMX"
       },
       "0xffed0af778cf54f016e1ebbc203bc22b0d96a9f0": {
