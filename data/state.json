@@ -1,9 +1,9 @@
 {
   "baseline": {
-    "cash": 5.099743804506597,
+    "cash": 9.805164641748938,
     "cooldown": {
       "a:0x3d1de8320a795ecceae70405e6f2a1482471a68f": "2027-01-01T00:53:28Z",
-      "a:0x407223158ac4ea9e24ad4d70a74e50b70491329e": "2026-12-31T03:53:25Z",
+      "a:0x53acd2fdae6efac3a850b2d06f5111dc820a5d6d": "2027-01-01T04:53:26Z",
       "a:0x698f40cced462ead98ef5a7c0a85466afbbf132c": "2026-12-31T10:13:32Z",
       "a:0x854fbbf0af791af226c41c278322f41ce4bfe49c": "2026-12-31T09:13:30Z",
       "a:0x9fd5e0f60554053d010c075c21ba46f77c09b89d": "2026-12-31T05:48:40Z",
@@ -21,9 +21,9 @@
       "s:DITTMANN": "2026-12-31T04:53:40Z",
       "s:ELON": "2027-01-01T03:48:30Z",
       "s:LORIA": "2027-01-01T02:48:29Z",
-      "s:RWA": "2026-12-31T03:53:25Z",
       "s:WORTHLESS": "2026-12-31T10:13:32Z",
-      "s:WRS": "2026-12-31T09:13:30Z"
+      "s:WRS": "2026-12-31T09:13:30Z",
+      "s:YUTO": "2027-01-01T04:53:26Z"
     },
     "day": "2026-12-31",
     "day_start_value": 22.17849029809556,
@@ -44,32 +44,12 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 8370,
+        "no_quote_ticks": 8371,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
         "qty": 22491.761282341395,
         "symbol": "MARSBASE"
-      },
-      "0x53acd2fdae6efac3a850b2d06f5111dc820a5d6d": {
-        "cost_usd": 5.0,
-        "entry_fill": 8.177947074635401e-05,
-        "entry_intended": 7.937e-05,
-        "entry_liq_usd": 27973.54,
-        "entry_qliq": 13988,
-        "entry_ts": "2026-12-31T04:03:29Z",
-        "ladder_done": [],
-        "last_liq_usd": 27973.54,
-        "last_price": 7.937e-05,
-        "last_qliq": 13988,
-        "launchpad": "other",
-        "no_quote_exit": true,
-        "no_quote_ticks": 0,
-        "orig_qty": 61140.03862299287,
-        "pair": "0xb63b888fbc52b77742b3ea0ffa675d0c0435cd5515d4cc44ad209dbcfc5bc4f2",
-        "peak_price": 7.937e-05,
-        "qty": 61140.03862299287,
-        "symbol": "YUTO"
       },
       "0xa97d8577fef865b9717b7bc4102df9a24c940080": {
         "cost_usd": 5.0,
@@ -83,7 +63,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 8371,
+        "no_quote_ticks": 8372,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -93,7 +73,7 @@
     },
     "refill_week": "2026-W53",
     "refills_usd": 344.52423419048097,
-    "ticks_since_buy": 9
+    "ticks_since_buy": 10
   },
   "desk": {
     "cash": 50.0,
@@ -777,6 +757,14 @@
         "sight_pair": "0x38eef5f1e1a78bc310f3ccf28e310eb19ac7a6bf06a1827fc06b9fc2760dfb7c",
         "sight_qliq": 17903,
         "symbol": "WRS"
+      },
+      "0x2677510064b832da142d211b193410104c00e642": {
+        "done": [],
+        "first_price": 0.2144,
+        "first_seen": "2026-12-31T04:53:26Z",
+        "sight_pair": "0x9922058475f3eb6a673a9f0273e390a63d083cae",
+        "sight_qliq": 0,
+        "symbol": "NOVAAI"
       },
       "0x2688f49c3638164077f1238579465a2385c9cfc6": {
         "done": [
@@ -1741,6 +1729,14 @@
         "sight_pair": "0x6a530a8e80de1d52a64121e4a3c61f5fc8f353226d1705febab443de6522a654",
         "sight_qliq": 12346,
         "symbol": "LUDLOW"
+      },
+      "0x5ec94127149657baee364a70e61e038d7e814982": {
+        "done": [],
+        "first_price": 43.84,
+        "first_seen": "2026-12-31T04:53:26Z",
+        "sight_pair": "0x5556e4e0bde0370e32a1229de489f5bfefe45285",
+        "sight_qliq": 0,
+        "symbol": "CRCL"
       },
       "0x5f42d3844ce288e12ec2ee5ee990d2ff3702e284": {
         "done": [
@@ -4388,7 +4384,8 @@
       },
       "0xe110f541d46fefe0c1136b8eb1ab421da7031727": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 1.01,
         "first_seen": "2026-12-30T22:48:44Z",
@@ -5290,6 +5287,12 @@
         "symbol": "LIQUIDBGT",
         "until": "2026-12-31T22:28:38Z"
       },
+      "0x0a571716d5b714b0aa850a60d12257c87dae35b2": {
+        "at": "2026-12-31T04:53:26Z",
+        "reason": "goplus_timeout",
+        "symbol": "NEETOPIA",
+        "until": "2027-01-01T04:53:26Z"
+      },
       "0x0a6774e6f70168d3631b7df45a736278627ddf7f": {
         "at": "2026-12-30T19:33:26Z",
         "reason": "real_depth",
@@ -5985,6 +5988,12 @@
         "reason": "missing:symbol",
         "symbol": "",
         "until": "2026-12-31T09:18:29Z"
+      },
+      "0x2677510064b832da142d211b193410104c00e642": {
+        "at": "2026-12-31T04:53:26Z",
+        "reason": "real_depth",
+        "symbol": "NOVAAI",
+        "until": "2027-01-01T04:53:26Z"
       },
       "0x2688f49c3638164077f1238579465a2385c9cfc6": {
         "at": "2026-12-31T02:08:33Z",
@@ -7359,6 +7368,12 @@
         "reason": "real_depth",
         "symbol": "EDENAGENTS",
         "until": "2026-12-31T17:08:31Z"
+      },
+      "0x5ec94127149657baee364a70e61e038d7e814982": {
+        "at": "2026-12-31T04:53:26Z",
+        "reason": "real_depth",
+        "symbol": "CRCL",
+        "until": "2027-01-01T04:53:26Z"
       },
       "0x5ec9b4d596b9d427675c7c217e088196ec33e928": {
         "at": "2026-12-30T05:03:26Z",
@@ -12738,16 +12753,10 @@
       }
     },
     "watch": {
-      "0x0a571716d5b714b0aa850a60d12257c87dae35b2": {
-        "checks": 9,
-        "first_seen": "2026-12-31T01:48:30Z",
-        "last_check": "2026-12-31T04:33:31Z",
-        "symbol": "NEETOPIA"
-      },
       "0x17ba3782fc0de3a452c81f37a2f6f5e0f39526c8": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-31T02:33:24Z",
-        "last_check": "2026-12-31T04:33:31Z",
+        "last_check": "2026-12-31T04:53:26Z",
         "symbol": "LUDLOW"
       },
       "0x1f5ce9c86fd951fa46f353046179a232a431293d": {
@@ -12763,9 +12772,9 @@
         "symbol": "READER"
       },
       "0x42aa007b0efa876040f453bd07f913ff09b28c96": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-31T03:43:28Z",
-        "last_check": "2026-12-31T04:33:31Z",
+        "last_check": "2026-12-31T04:53:26Z",
         "symbol": "YUTO"
       },
       "0x461a321c9445a80583e5ca419876495e54b82683": {
@@ -12781,9 +12790,9 @@
         "symbol": "POPCAT"
       },
       "0x47bab43368ffebce10edc8735bf560f34eac8a78": {
-        "checks": 4,
+        "checks": 5,
         "first_seen": "2026-12-31T03:33:23Z",
-        "last_check": "2026-12-31T04:33:31Z",
+        "last_check": "2026-12-31T04:53:26Z",
         "symbol": "YUTO"
       },
       "0x53acd2fdae6efac3a850b2d06f5111dc820a5d6d": {
@@ -12793,15 +12802,15 @@
         "symbol": "YUTO"
       },
       "0x5dc6a43cb1c160e6e02e34c56fd62072c59949b8": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-31T02:38:28Z",
-        "last_check": "2026-12-31T04:33:31Z",
+        "last_check": "2026-12-31T04:53:26Z",
         "symbol": "LUDLOW"
       },
       "0x6570dd8e04526570e0dcee388f2ec93243f6e6d9": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-12-31T02:18:26Z",
-        "last_check": "2026-12-31T04:33:31Z",
+        "last_check": "2026-12-31T04:53:26Z",
         "symbol": "LORIA"
       },
       "0x740f0448fbdd9ecaf3811931bd7dedf4d5da209c": {
@@ -12817,9 +12826,9 @@
         "symbol": "YUTO"
       },
       "0x9a43ef90a3cda1fac69edfa7ad7d1ed983c2bb13": {
-        "checks": 5,
+        "checks": 6,
         "first_seen": "2026-12-31T03:08:27Z",
-        "last_check": "2026-12-31T04:33:31Z",
+        "last_check": "2026-12-31T04:53:26Z",
         "symbol": "YUTO"
       },
       "0xa46e125c5eb29c7772e2dc7e8e8723aed60ee94e": {
@@ -12847,9 +12856,9 @@
         "symbol": "YUTO"
       },
       "0xc9c6012a46d67f03c5648966666ab5657836fab0": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-31T03:53:28Z",
-        "last_check": "2026-12-31T04:33:31Z",
+        "last_check": "2026-12-31T04:53:26Z",
         "symbol": "YUTO"
       },
       "0xcd3aa5cd06ef6e317388e8684e7ca5a3433d4176": {
@@ -12865,9 +12874,9 @@
         "symbol": "LUDLOW"
       },
       "0xd8294edab39adac49bb53ddae4fd614fa440a658": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-31T02:33:24Z",
-        "last_check": "2026-12-31T04:33:31Z",
+        "last_check": "2026-12-31T04:53:26Z",
         "symbol": "ELON"
       },
       "0xdb75abd2e90b82d52901c9025052a7f6fd8c1414": {
