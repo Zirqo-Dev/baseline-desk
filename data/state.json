@@ -46,7 +46,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 8427,
+        "no_quote_ticks": 8428,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -65,7 +65,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 8428,
+        "no_quote_ticks": 8429,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -75,7 +75,7 @@
     },
     "refill_week": "2026-W53",
     "refills_usd": 344.52423419048097,
-    "ticks_since_buy": 18
+    "ticks_since_buy": 19
   },
   "desk": {
     "cash": 50.0,
@@ -2139,7 +2139,8 @@
       },
       "0x668aa8d2ecad196a3a81ac4a9caf4ce956d40542": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 7.44,
         "first_seen": "2026-12-31T03:38:29Z",
@@ -2503,7 +2504,9 @@
         "symbol": "RAT"
       },
       "0x7749a8b082079e299f60828745d1784a92c363c4": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.01859,
         "first_seen": "2026-12-31T08:38:29Z",
         "sight_pair": "0x6700278dbbdab9ef0938264823047487a61f1f32",
@@ -5137,7 +5140,9 @@
         "symbol": "DARKELON"
       },
       "0xeb644e91569b6c0268446b9343e604cfb59cde11": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.001877,
         "first_seen": "2026-12-31T08:38:29Z",
         "sight_pair": "0x856534005307d8558b0004f6290833193bcec372",
@@ -5439,6 +5444,14 @@
         "sight_pair": "0x094d3b9af282139f3e66e7b63f0b3e3494d64662eea78c28588886046a97334e",
         "sight_qliq": 15162,
         "symbol": "2027"
+      },
+      "0xf7df190d9ce18f0dad3dd87f43f633656ea6d381": {
+        "done": [],
+        "first_price": 0.001809,
+        "first_seen": "2026-12-31T09:38:29Z",
+        "sight_pair": "0x98e405a17911c9d5e7fde0b1f3c95c063ab1f101",
+        "sight_qliq": 0,
+        "symbol": "RETAIL"
       },
       "0xf8a99521947516144aa3512097d7fd6fe1316e48": {
         "done": [
@@ -6630,6 +6643,12 @@
         "reason": "real_depth",
         "symbol": "Seek",
         "until": "2026-12-31T10:08:32Z"
+      },
+      "0x2ba168a9d4f76dc1e095b92982a39f538345a953": {
+        "at": "2026-12-31T09:38:29Z",
+        "reason": "goplus_timeout",
+        "symbol": "faucet",
+        "until": "2027-01-01T09:38:29Z"
       },
       "0x2bf1a4006968ea5e5d9fd1fde17a30969e41ea36": {
         "at": "2026-12-31T06:23:26Z",
@@ -12607,6 +12626,12 @@
         "symbol": "AINN",
         "until": "2026-12-31T14:23:28Z"
       },
+      "0xe94ac66bfb00d87209c6633ef9d0938cc07a540a": {
+        "at": "2026-12-31T09:38:29Z",
+        "reason": "real_depth",
+        "symbol": "GOAT",
+        "until": "2027-01-01T09:38:29Z"
+      },
       "0xe94f1f77927dd915c99e58a2909f6f51241285b4": {
         "at": "2026-12-31T04:58:29Z",
         "reason": "real_depth",
@@ -12943,6 +12968,12 @@
         "symbol": "ERC20",
         "until": "2026-12-31T10:13:32Z"
       },
+      "0xf60442f71859a30b870abcfd579cfb390cd66362": {
+        "at": "2026-12-31T09:38:29Z",
+        "reason": "goplus_timeout",
+        "symbol": "faucet",
+        "until": "2027-01-01T09:38:29Z"
+      },
       "0xf65ac91ae39ec479dda4887cde7158c53bcb75ff": {
         "at": "2026-12-30T17:03:43Z",
         "reason": "goplus_timeout",
@@ -12996,6 +13027,12 @@
         "reason": "real_depth",
         "symbol": "OMNI",
         "until": "2026-12-31T17:28:37Z"
+      },
+      "0xf7df190d9ce18f0dad3dd87f43f633656ea6d381": {
+        "at": "2026-12-31T09:38:29Z",
+        "reason": "real_depth",
+        "symbol": "RETAIL",
+        "until": "2027-01-01T09:38:29Z"
       },
       "0xf810bb4bdc2686ed5e0faac68e15eafbe15a6bfe": {
         "at": "2026-12-30T10:23:29Z",
@@ -13174,27 +13211,21 @@
         "symbol": "faucet"
       },
       "0x1442ee0be01a3ea6dc6e31a486b2d42215eb6f2d": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-31T07:38:28Z",
-        "last_check": "2026-12-31T09:18:39Z",
+        "last_check": "2026-12-31T09:38:29Z",
         "symbol": "SIR"
       },
       "0x18d7554f1d86e10ed748815d226794e4c66a6481": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2026-12-31T06:43:27Z",
-        "last_check": "2026-12-31T09:18:39Z",
+        "last_check": "2026-12-31T09:38:29Z",
         "symbol": "faucet"
       },
       "0x23da0d33b03c8ee71aac090affc8671e3ab5d9ea": {
         "checks": 5,
         "first_seen": "2026-12-31T08:03:27Z",
         "last_check": "2026-12-31T09:23:29Z",
-        "symbol": "faucet"
-      },
-      "0x2ba168a9d4f76dc1e095b92982a39f538345a953": {
-        "checks": 10,
-        "first_seen": "2026-12-31T06:28:29Z",
-        "last_check": "2026-12-31T09:18:39Z",
         "symbol": "faucet"
       },
       "0x3f8c2c757c94e2b828ba1be45a9b5a6b75c84f3c": {
@@ -13252,21 +13283,21 @@
         "symbol": "faucet"
       },
       "0x80ce8407c1fe7276074dc3ccfc809fcc5f96b85f": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-31T07:43:27Z",
-        "last_check": "2026-12-31T09:18:39Z",
+        "last_check": "2026-12-31T09:38:29Z",
         "symbol": "MARI"
       },
       "0x86df589057e68abd1aa5c05df6920a14d35b889d": {
-        "checks": 5,
+        "checks": 6,
         "first_seen": "2026-12-31T07:48:30Z",
-        "last_check": "2026-12-31T09:18:39Z",
+        "last_check": "2026-12-31T09:38:29Z",
         "symbol": "GENUARY"
       },
       "0xa2757f0f231e8bf3400ff23262b563ca5828b2aa": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-31T07:38:28Z",
-        "last_check": "2026-12-31T09:18:39Z",
+        "last_check": "2026-12-31T09:38:29Z",
         "symbol": "faucet"
       },
       "0xb01ea143ad6349e968040922e12612651249f661": {
@@ -13354,21 +13385,15 @@
         "symbol": "faucet"
       },
       "0xf4b4f849a03994ee983cdaf4dd914cbb95dc9f1f": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-31T07:38:28Z",
-        "last_check": "2026-12-31T09:18:39Z",
+        "last_check": "2026-12-31T09:38:29Z",
         "symbol": "VIRUS"
       },
-      "0xf60442f71859a30b870abcfd579cfb390cd66362": {
-        "checks": 10,
-        "first_seen": "2026-12-31T06:28:29Z",
-        "last_check": "2026-12-31T09:18:39Z",
-        "symbol": "faucet"
-      },
       "0xfdf7ecd5e3801a57950280c96f16aebc57a564b9": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2026-12-31T07:38:28Z",
-        "last_check": "2026-12-31T09:18:39Z",
+        "last_check": "2026-12-31T09:38:29Z",
         "symbol": "VIRUS"
       },
       "0xffecfa95f6f158869c435e7c5f3c7c79df3c9f52": {
