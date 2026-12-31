@@ -46,7 +46,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 8425,
+        "no_quote_ticks": 8426,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -65,7 +65,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 8426,
+        "no_quote_ticks": 8427,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -75,7 +75,7 @@
     },
     "refill_week": "2026-W53",
     "refills_usd": 344.52423419048097,
-    "ticks_since_buy": 16
+    "ticks_since_buy": 17
   },
   "desk": {
     "cash": 50.0,
@@ -409,6 +409,14 @@
         "sight_pair": "0xa80bbea92f1135948289b8e938414a7df7a5af8c78ee2a4c7d8c224e0f625b81",
         "sight_qliq": 16341,
         "symbol": "SLASH"
+      },
+      "0x12df4a592c60a8cf777218e9e5fb5aaed6e821eb": {
+        "done": [],
+        "first_price": 0.001822,
+        "first_seen": "2026-12-31T09:28:30Z",
+        "sight_pair": "0x046c0f134b8a0f5477aac5da9be3753c3df04c44",
+        "sight_qliq": 0,
+        "symbol": "CAR"
       },
       "0x1442ee0be01a3ea6dc6e31a486b2d42215eb6f2d": {
         "done": [
@@ -2655,7 +2663,9 @@
         "symbol": "N\u016a"
       },
       "0x864fda9ab3015bd9a6bdf33061f2f23b6a79b72c": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.002503,
         "first_seen": "2026-12-31T08:28:28Z",
         "sight_pair": "0xfc51c78cec7078c0d35b6681946d3d1e3a1ff95c",
@@ -3040,6 +3050,14 @@
         "sight_pair": "0xc52755d9a385eef4bcd966781f95589d1da7573c",
         "sight_qliq": 90233,
         "symbol": "ANTS"
+      },
+      "0x97b9faa7058a05f916278df44a93a798720575aa": {
+        "done": [],
+        "first_price": 0.001789,
+        "first_seen": "2026-12-31T09:28:30Z",
+        "sight_pair": "0x2168b7e694edabf36891e25ff14dc4f416b3e147",
+        "sight_qliq": 0,
+        "symbol": "GOA"
       },
       "0x985cbbc037de9a065933e4dc68ed4bb5f884655f": {
         "done": [
@@ -3890,7 +3908,8 @@
       },
       "0xbddcce6ee093dd8757ae8b58af67b58c28ed901e": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.008312,
         "first_seen": "2026-12-31T03:28:30Z",
@@ -4419,17 +4438,6 @@
         "sight_pair": "0xdb310da83f38b76b92aa5770ececaf5ebcc4a8bf",
         "sight_qliq": 2,
         "symbol": "AINN"
-      },
-      "0xd4d09d99c8b5d161b11c0f0cb29e3c2ab16b1e18": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 1.696e-05,
-        "first_seen": "2026-12-30T09:28:28Z",
-        "sight_pair": "0x6dd73bbf62c972e8e91d018807d43bfe158b14e3",
-        "sight_qliq": 99841,
-        "symbol": "QUADRA"
       },
       "0xd61d03cc19a4c34cc30460b80e2d93ac9f8fc067": {
         "done": [
@@ -5968,6 +5976,12 @@
         "symbol": "faucet",
         "until": "2027-01-01T07:23:29Z"
       },
+      "0x12df4a592c60a8cf777218e9e5fb5aaed6e821eb": {
+        "at": "2026-12-31T09:28:30Z",
+        "reason": "real_depth",
+        "symbol": "CAR",
+        "until": "2027-01-01T09:28:30Z"
+      },
       "0x12e9a666ed70e2c3502a4f2ec354c9129046251c": {
         "at": "2026-12-31T05:13:29Z",
         "reason": "real_depth",
@@ -5979,12 +5993,6 @@
         "reason": "real_depth",
         "symbol": "nUSDB",
         "until": "2026-12-31T19:23:26Z"
-      },
-      "0x134cf73bc6afb4c509250deb08fccb8de11bcccc": {
-        "at": "2026-12-30T09:28:28Z",
-        "reason": "missing:symbol",
-        "symbol": "",
-        "until": "2026-12-31T09:28:28Z"
       },
       "0x13fc9a29900b33a64f2f587ce413c2a25d1a8435": {
         "at": "2026-12-30T15:28:26Z",
@@ -6003,12 +6011,6 @@
         "reason": "real_depth",
         "symbol": "DESTRIER",
         "until": "2026-12-31T15:13:29Z"
-      },
-      "0x143e19a1e98c48c2262bd72e63943668001b5e0b": {
-        "at": "2026-12-30T09:28:28Z",
-        "reason": "missing:symbol",
-        "symbol": "",
-        "until": "2026-12-31T09:28:28Z"
       },
       "0x14ca896762977a0d91a413fb9059ba20071d7b32": {
         "at": "2026-12-31T03:38:29Z",
@@ -6303,6 +6305,12 @@
         "reason": "real_depth",
         "symbol": "faucet",
         "until": "2027-01-01T07:13:29Z"
+      },
+      "0x1fa5ac1079ab8be2c94a4cfb6fed818f3e799279": {
+        "at": "2026-12-31T09:28:30Z",
+        "reason": "goplus_timeout",
+        "symbol": "MMA",
+        "until": "2027-01-01T09:28:30Z"
       },
       "0x1fcb4701c885900593a2a9b2f6d807cf283a0dc7": {
         "at": "2026-12-30T11:08:29Z",
@@ -7635,12 +7643,6 @@
         "reason": "missing:liq_usd",
         "symbol": "QTM",
         "until": "2026-12-31T10:58:29Z"
-      },
-      "0x53f466513be2661f329f874e40b4146b86c36b00": {
-        "at": "2026-12-30T09:28:28Z",
-        "reason": "missing:symbol",
-        "symbol": "",
-        "until": "2026-12-31T09:28:28Z"
       },
       "0x541fdaa008f0dbcbece073c61d4dc6037e7c0a6f": {
         "at": "2026-12-31T01:18:26Z",
@@ -9028,12 +9030,6 @@
         "symbol": "GULD",
         "until": "2026-12-31T20:13:29Z"
       },
-      "0x8a66e72c6cac77ef3b600cc06966fea86472fd7f": {
-        "at": "2026-12-30T09:28:28Z",
-        "reason": "missing:symbol",
-        "symbol": "",
-        "until": "2026-12-31T09:28:28Z"
-      },
       "0x8a78defaef2a65816196f0bc578db27f9f86cce0": {
         "at": "2026-12-30T12:48:28Z",
         "reason": "real_depth",
@@ -9369,6 +9365,12 @@
         "reason": "real_depth",
         "symbol": "CLONK",
         "until": "2026-12-31T14:03:47Z"
+      },
+      "0x97b9faa7058a05f916278df44a93a798720575aa": {
+        "at": "2026-12-31T09:28:30Z",
+        "reason": "real_depth",
+        "symbol": "GOA",
+        "until": "2027-01-01T09:28:30Z"
       },
       "0x982408d2447a10a560469ab31ef680d35fc2e1f7": {
         "at": "2026-12-30T19:13:32Z",
@@ -13153,9 +13155,9 @@
     },
     "watch": {
       "0x109e0bc68d681c7a7656e1d12a1422413c7cbeca": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-31T07:23:29Z",
-        "last_check": "2026-12-31T09:13:26Z",
+        "last_check": "2026-12-31T09:28:30Z",
         "symbol": "faucet"
       },
       "0x1442ee0be01a3ea6dc6e31a486b2d42215eb6f2d": {
@@ -13169,12 +13171,6 @@
         "first_seen": "2026-12-31T06:43:27Z",
         "last_check": "2026-12-31T09:18:39Z",
         "symbol": "faucet"
-      },
-      "0x1fa5ac1079ab8be2c94a4cfb6fed818f3e799279": {
-        "checks": 10,
-        "first_seen": "2026-12-31T06:18:29Z",
-        "last_check": "2026-12-31T09:13:26Z",
-        "symbol": "MMA"
       },
       "0x23da0d33b03c8ee71aac090affc8671e3ab5d9ea": {
         "checks": 5,
@@ -13195,15 +13191,15 @@
         "symbol": "bob"
       },
       "0x4787c4415b554128f2e0451a02177a05a02d94dd": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-31T07:18:26Z",
-        "last_check": "2026-12-31T09:13:26Z",
+        "last_check": "2026-12-31T09:28:30Z",
         "symbol": "faucet"
       },
       "0x4d3d891788db0ccfd9330b3b0f9014ccad5111ef": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-31T07:18:26Z",
-        "last_check": "2026-12-31T09:13:26Z",
+        "last_check": "2026-12-31T09:28:30Z",
         "symbol": "faucet"
       },
       "0x4de097b5ce1a6c2725ae95361a67b0f1e85d0f55": {
@@ -13219,9 +13215,9 @@
         "symbol": "faucet"
       },
       "0x5590c3ecf126de7ad83539fab3cfbb0b2621a77c": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2026-12-31T06:43:27Z",
-        "last_check": "2026-12-31T09:13:26Z",
+        "last_check": "2026-12-31T09:28:30Z",
         "symbol": "faucet"
       },
       "0x601bc532dd723bdcbb95c0836a17973b505d69d7": {
@@ -13255,9 +13251,9 @@
         "symbol": "faucet"
       },
       "0xbc0e1064de0f2eb83ab8a0344a83b14bff468884": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-12-31T06:53:24Z",
-        "last_check": "2026-12-31T09:13:26Z",
+        "last_check": "2026-12-31T09:28:30Z",
         "symbol": "CL"
       },
       "0xc33e7f652f30a7e5b7915003699ff673ed812427": {
@@ -13279,9 +13275,9 @@
         "symbol": "faucet"
       },
       "0xdba563313b6dea46237c9d846404cdf882e7dc6b": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-12-31T06:43:27Z",
-        "last_check": "2026-12-31T09:13:26Z",
+        "last_check": "2026-12-31T09:28:30Z",
         "symbol": "faucet"
       },
       "0xddfe4502f5ad77f66600ccd2cafc4ce9a03d5ddd": {
@@ -13297,15 +13293,15 @@
         "symbol": "New year"
       },
       "0xe0f77ac02433edf858ec9d01d4a31c38cace1989": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2026-12-31T07:18:26Z",
-        "last_check": "2026-12-31T09:13:26Z",
+        "last_check": "2026-12-31T09:28:30Z",
         "symbol": "22M"
       },
       "0xe82b3a4d03847abc66466549705a1347277d69dd": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-31T08:48:28Z",
-        "last_check": "2026-12-31T09:08:24Z",
+        "last_check": "2026-12-31T09:28:30Z",
         "symbol": "ZOLO"
       },
       "0xee9d4e9599e0ad3e599e72ae2347ea0891217d98": {
