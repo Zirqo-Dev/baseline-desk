@@ -46,7 +46,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 8447,
+        "no_quote_ticks": 8448,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -65,7 +65,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 8448,
+        "no_quote_ticks": 8449,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -75,7 +75,7 @@
     },
     "refill_week": "2026-W53",
     "refills_usd": 344.52423419048097,
-    "ticks_since_buy": 38
+    "ticks_since_buy": 39
   },
   "desk": {
     "cash": 50.0,
@@ -7390,6 +7390,12 @@
         "symbol": "Seek",
         "until": "2026-12-31T23:38:28Z"
       },
+      "0x4de097b5ce1a6c2725ae95361a67b0f1e85d0f55": {
+        "at": "2026-12-31T11:18:26Z",
+        "reason": "goplus_timeout",
+        "symbol": "bob",
+        "until": "2027-01-01T11:18:26Z"
+      },
       "0x4df6ac22b119528e871e0c5e260c0e1be93a75fc": {
         "at": "2026-12-30T17:33:29Z",
         "reason": "real_depth",
@@ -8331,6 +8337,12 @@
         "reason": "real_depth",
         "symbol": "cbXRP",
         "until": "2026-12-31T19:43:29Z"
+      },
+      "0x6eb853af1ab8f53604c48dfdf7c9d87b3debdc5c": {
+        "at": "2026-12-31T11:18:26Z",
+        "reason": "goplus_timeout",
+        "symbol": "faucet",
+        "until": "2027-01-01T11:18:26Z"
       },
       "0x6ee98ca2be8a23f6616ad9dd44a789eeafe906ea": {
         "at": "2026-12-30T15:38:30Z",
@@ -9460,6 +9472,12 @@
         "symbol": "MONERO",
         "until": "2026-12-31T12:18:29Z"
       },
+      "0x9eade89d583ce2e4194d3d8a7eb66f6b3c695e88": {
+        "at": "2026-12-31T11:18:26Z",
+        "reason": "real_depth",
+        "symbol": "MORPHO",
+        "until": "2027-01-01T11:18:26Z"
+      },
       "0x9eb334d181666484c529d4112d1828f9c500f591": {
         "at": "2026-12-31T11:03:26Z",
         "reason": "missing:symbol",
@@ -10119,6 +10137,12 @@
         "reason": "real_depth",
         "symbol": "CorHealth",
         "until": "2026-12-31T13:13:28Z"
+      },
+      "0xb20000000000000000000024f0b6aed56bce06fc": {
+        "at": "2026-12-31T11:18:26Z",
+        "reason": "missing:liq_usd",
+        "symbol": "XDC",
+        "until": "2027-01-01T11:18:26Z"
       },
       "0xb20000000000000000000026b6c6e7a40d1ee1d2": {
         "at": "2026-12-30T15:28:26Z",
@@ -13080,16 +13104,10 @@
         "last_check": "2026-12-31T11:03:26Z",
         "symbol": "Katniss"
       },
-      "0x4de097b5ce1a6c2725ae95361a67b0f1e85d0f55": {
-        "checks": 9,
-        "first_seen": "2026-12-31T08:13:27Z",
-        "last_check": "2026-12-31T10:58:38Z",
-        "symbol": "bob"
-      },
       "0x5d3b1c8ba673601b912939a37c1d5654628190f6": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-31T10:23:28Z",
-        "last_check": "2026-12-31T10:58:38Z",
+        "last_check": "2026-12-31T11:18:26Z",
         "symbol": "Katniss"
       },
       "0x67163a6c4c57524cdae98f4456ef16c3907e15db": {
@@ -13098,23 +13116,11 @@
         "last_check": "2026-12-31T11:03:26Z",
         "symbol": "Katniss"
       },
-      "0x6eb853af1ab8f53604c48dfdf7c9d87b3debdc5c": {
-        "checks": 9,
-        "first_seen": "2026-12-31T08:13:27Z",
-        "last_check": "2026-12-31T10:58:38Z",
-        "symbol": "faucet"
-      },
       "0x95bfdd593a8a8a7279441c98f2e891ea819541b8": {
         "checks": 4,
         "first_seen": "2026-12-31T10:13:27Z",
         "last_check": "2026-12-31T11:13:31Z",
         "symbol": "2027"
-      },
-      "0x9eade89d583ce2e4194d3d8a7eb66f6b3c695e88": {
-        "checks": 2,
-        "first_seen": "2026-12-31T10:43:23Z",
-        "last_check": "2026-12-31T11:03:26Z",
-        "symbol": "MORPHO"
       },
       "0xa8e0914c12fe8a4317c657847a57a8023ff7ccd8": {
         "checks": 1,
@@ -13141,9 +13147,9 @@
         "symbol": "GTFS"
       },
       "0xc33e7f652f30a7e5b7915003699ff673ed812427": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-12-31T08:43:27Z",
-        "last_check": "2026-12-31T10:58:38Z",
+        "last_check": "2026-12-31T11:18:26Z",
         "symbol": "ZOLO"
       },
       "0xce3b98148d6844b0a4c8db6aeb793fd4f6a46f01": {
@@ -13153,9 +13159,9 @@
         "symbol": "FIRST"
       },
       "0xce8bdecb7b0f872585a4f687d7fadce3db8c88f8": {
-        "checks": 3,
+        "checks": 4,
         "first_seen": "2026-12-31T10:23:28Z",
-        "last_check": "2026-12-31T10:58:38Z",
+        "last_check": "2026-12-31T11:18:26Z",
         "symbol": "Katniss"
       },
       "0xce8c422b96e0cfe2f3743b5056a5bf250c5b3260": {
@@ -13171,21 +13177,21 @@
         "symbol": "SAM"
       },
       "0xdb9bc0f90f5d489e8ab7889f0ffea84e9758934d": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2026-12-31T08:23:27Z",
-        "last_check": "2026-12-31T10:58:38Z",
+        "last_check": "2026-12-31T11:18:26Z",
         "symbol": "faucet"
       },
       "0xdc1b6021fcd21e8c553f3e00b76db74bc00751d9": {
-        "checks": 2,
+        "checks": 3,
         "first_seen": "2026-12-31T10:33:27Z",
-        "last_check": "2026-12-31T10:58:38Z",
+        "last_check": "2026-12-31T11:18:26Z",
         "symbol": "SIR"
       },
       "0xddfe4502f5ad77f66600ccd2cafc4ce9a03d5ddd": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2026-12-31T08:43:27Z",
-        "last_check": "2026-12-31T10:58:38Z",
+        "last_check": "2026-12-31T11:18:26Z",
         "symbol": "ZOLO"
       },
       "0xe0ab513c0b00337de265e2395b8eb6384c14f5b7": {
@@ -13231,9 +13237,9 @@
         "symbol": "FCR"
       },
       "0xf2baa70fbeadf49098aae7d25fa44c4de6a9c173": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2026-12-31T08:23:27Z",
-        "last_check": "2026-12-31T10:58:38Z",
+        "last_check": "2026-12-31T11:18:26Z",
         "symbol": "faucet"
       },
       "0xffecfa95f6f158869c435e7c5f3c7c79df3c9f52": {
