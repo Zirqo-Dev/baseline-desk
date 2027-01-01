@@ -46,7 +46,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 8775,
+        "no_quote_ticks": 8776,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -65,7 +65,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 8776,
+        "no_quote_ticks": 8777,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -75,10 +75,10 @@
     },
     "refill_week": "2026-W53",
     "refills_usd": 344.52423419048097,
-    "ticks_since_buy": 366
+    "ticks_since_buy": 367
   },
   "desk": {
-    "cash": 45.0,
+    "cash": 40.0,
     "cooldown": {
       "a:0x62809f3c340e42e7c5069fa3fd82aa15a95c86c2": "2027-01-01T13:33:27Z",
       "s:BASEDUCK": "2027-01-01T13:33:27Z"
@@ -86,7 +86,25 @@
     "day": "2027-01-01",
     "day_start_value": 45.0,
     "halted_day": "",
-    "positions": {},
+    "positions": {
+      "0x80fe26d070cd84cf0d944376bbb652595362d51c": {
+        "cost_usd": 5.0,
+        "entry_fill": 2.5514244660714614e-05,
+        "entry_intended": 2.477e-05,
+        "entry_liq_usd": 216373.11,
+        "entry_qliq": 108198,
+        "entry_ts": "2027-01-01T14:38:25Z",
+        "ladder_done": [],
+        "last_price": 2.477e-05,
+        "launchpad": "other",
+        "no_quote_exit": true,
+        "orig_qty": 195968.96033919108,
+        "pair": "0x77a9d742724aefc9f9efef8e58fd6d2016f91ace",
+        "peak_price": 2.477e-05,
+        "qty": 195968.96033919108,
+        "symbol": "GITLAWB"
+      }
+    },
     "refill_week": "2026-W53",
     "refills_usd": 2.3922314211277893
   },
@@ -1182,7 +1200,9 @@
         "symbol": "DRB"
       },
       "0x3edb3c8cf3eba792267aac5e1248d80d50f40346": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.05417,
         "first_seen": "2027-01-01T13:38:25Z",
         "sight_pair": "0xaaf617ecbe901371a49f332a6fe4148658cad7b7",
@@ -2353,7 +2373,9 @@
         "symbol": "RUSH"
       },
       "0x7fe59343e54b5e7c35d734f6736bc0b37dfb274a": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.02542,
         "first_seen": "2027-01-01T13:38:25Z",
         "sight_pair": "0x5db78b2c9cfb4bb2f0216bfdf3297b80580ff916",
@@ -4067,6 +4089,14 @@
         "sight_pair": "0xa003bcc1b969dce7e0d174b2879ae91073e0f19b",
         "sight_qliq": 0,
         "symbol": "QRL"
+      },
+      "0xcd8f41b5daae35175024aa7b9561a45d70a750ff": {
+        "done": [],
+        "first_price": 8.826e-05,
+        "first_seen": "2027-01-01T14:38:25Z",
+        "sight_pair": "0x1d6eed6ec28f0bc28abd2d529e1754809e5972cdd3701595feb9451c16e112eb",
+        "sight_qliq": 12,
+        "symbol": "USPR"
       },
       "0xcdc3d41af74b5b4c769055336d7843aa91abc525": {
         "done": [
@@ -6012,6 +6042,12 @@
         "symbol": "MARGARET",
         "until": "2027-01-02T06:28:24Z"
       },
+      "0x192299440594966dcc2b19cc211464732818518a": {
+        "at": "2027-01-01T14:38:25Z",
+        "reason": "goplus_timeout",
+        "symbol": "\u9f50\u590f",
+        "until": "2027-01-02T14:38:25Z"
+      },
       "0x192bdefe5b044f7c0c0bc4b24f6fd43ad996d749": {
         "at": "2027-01-01T07:03:22Z",
         "reason": "real_depth",
@@ -7361,6 +7397,12 @@
         "reason": "real_depth",
         "symbol": "PAYBACK",
         "until": "2027-01-02T02:43:23Z"
+      },
+      "0x400284c5cd91292eb1f1221b4a47a4fea601e894": {
+        "at": "2027-01-01T14:38:25Z",
+        "reason": "goplus_timeout",
+        "symbol": "\u9f50\u590f",
+        "until": "2027-01-02T14:38:25Z"
       },
       "0x405e5882b0f213d6419b8e7106d866ba9f4911fe": {
         "at": "2027-01-01T06:33:23Z",
@@ -12870,6 +12912,12 @@
         "symbol": "VGBP",
         "until": "2027-01-01T21:48:27Z"
       },
+      "0xba8aa2cf934270cbb6570ce84826ce3971230266": {
+        "at": "2027-01-01T14:38:25Z",
+        "reason": "real_depth",
+        "symbol": "Grandpa",
+        "until": "2027-01-02T14:38:25Z"
+      },
       "0xbaa2fa4be91328a702990782ed881958badbd9d7": {
         "at": "2026-12-31T19:58:24Z",
         "reason": "real_depth",
@@ -13506,6 +13554,12 @@
         "symbol": "Agentastic",
         "until": "2027-01-01T23:18:24Z"
       },
+      "0xc9ffc2bf3f05ce12bc96ea85ac2256b61f5548b5": {
+        "at": "2027-01-01T14:38:25Z",
+        "reason": "real_depth",
+        "symbol": "Grandpa",
+        "until": "2027-01-02T14:38:25Z"
+      },
       "0xca24d1f770561f360c5232638056d12ca88c71fd": {
         "at": "2026-12-31T18:58:26Z",
         "reason": "real_depth",
@@ -13637,6 +13691,12 @@
         "reason": "real_depth",
         "symbol": "QRL",
         "until": "2027-01-01T22:38:25Z"
+      },
+      "0xcd8f41b5daae35175024aa7b9561a45d70a750ff": {
+        "at": "2027-01-01T14:38:25Z",
+        "reason": "real_depth",
+        "symbol": "USPR",
+        "until": "2027-01-02T14:38:25Z"
       },
       "0xcdc3d41af74b5b4c769055336d7843aa91abc525": {
         "at": "2027-01-01T09:48:29Z",
@@ -13823,6 +13883,12 @@
         "reason": "goplus_timeout",
         "symbol": "EVE",
         "until": "2027-01-01T20:18:33Z"
+      },
+      "0xd268757e8b09360cdd01524b664142935f3d24ac": {
+        "at": "2027-01-01T14:38:25Z",
+        "reason": "real_depth",
+        "symbol": "Grandpa",
+        "until": "2027-01-02T14:38:25Z"
       },
       "0xd35a370b030a3cffaca3465eae524f4d304a9b17": {
         "at": "2026-12-31T23:53:24Z",
@@ -14453,6 +14519,12 @@
         "reason": "real_depth",
         "symbol": "$LEANBOY",
         "until": "2027-01-01T21:03:25Z"
+      },
+      "0xe459001062a411f9ef0030f033847f73993bafd2": {
+        "at": "2027-01-01T14:38:25Z",
+        "reason": "real_depth",
+        "symbol": "Grandpa",
+        "until": "2027-01-02T14:38:25Z"
       },
       "0xe467d02529d94fec41fb9f146f4e640d9e8910ad": {
         "at": "2027-01-01T04:38:42Z",
@@ -15626,12 +15698,6 @@
         "last_check": "2027-01-01T14:23:24Z",
         "symbol": "AgenC"
       },
-      "0x192299440594966dcc2b19cc211464732818518a": {
-        "checks": 11,
-        "first_seen": "2027-01-01T11:23:22Z",
-        "last_check": "2027-01-01T14:18:28Z",
-        "symbol": "\u9f50\u590f"
-      },
       "0x1ad51fffd2aea2f37a257db4885a9a15ade44050": {
         "checks": 2,
         "first_seen": "2027-01-01T14:08:25Z",
@@ -15645,9 +15711,9 @@
         "symbol": "SRF"
       },
       "0x213e6f23f0143fdc1b6653371fda857ca3cc18aa": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2027-01-01T11:43:23Z",
-        "last_check": "2027-01-01T14:18:28Z",
+        "last_check": "2027-01-01T14:38:25Z",
         "symbol": "BELIEF"
       },
       "0x24c10bac8976aa353e32df9db06ba5168c3d624f": {
@@ -15657,9 +15723,9 @@
         "symbol": "Grandpa"
       },
       "0x2918d57158e88a9284fd1a72420c8bebd50e6b5f": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2027-01-01T12:13:22Z",
-        "last_check": "2027-01-01T14:23:24Z",
+        "last_check": "2027-01-01T14:38:25Z",
         "symbol": "Opium"
       },
       "0x3a2393a2814b1dc7d56c35c2cf8604e069eeae95": {
@@ -15667,12 +15733,6 @@
         "first_seen": "2027-01-01T14:13:24Z",
         "last_check": "2027-01-01T14:33:24Z",
         "symbol": "Rig"
-      },
-      "0x400284c5cd91292eb1f1221b4a47a4fea601e894": {
-        "checks": 11,
-        "first_seen": "2027-01-01T11:23:22Z",
-        "last_check": "2027-01-01T14:18:28Z",
-        "symbol": "\u9f50\u590f"
       },
       "0x4b45c47346da0c9182f6c21c965e397bc23fd2dd": {
         "checks": 3,
@@ -15704,12 +15764,6 @@
         "last_check": "2027-01-01T14:33:24Z",
         "symbol": "AgenC"
       },
-      "0x80fe26d070cd84cf0d944376bbb652595362d51c": {
-        "checks": 5,
-        "first_seen": "2027-01-01T12:58:25Z",
-        "last_check": "2027-01-01T14:23:24Z",
-        "symbol": "GITLAWB"
-      },
       "0x8656063e5858de3b5fdcc79cc23999cb665f8119": {
         "checks": 3,
         "first_seen": "2027-01-01T13:48:26Z",
@@ -15723,15 +15777,15 @@
         "symbol": "DIABLO"
       },
       "0x9707267cf626e665f2364ea654b432c6528e2e5e": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2027-01-01T12:13:22Z",
-        "last_check": "2027-01-01T14:23:24Z",
+        "last_check": "2027-01-01T14:38:25Z",
         "symbol": "Opium"
       },
       "0x9977610279d40c96d9c3aacbdf23bb19932a18cc": {
-        "checks": 6,
+        "checks": 7,
         "first_seen": "2027-01-01T12:38:24Z",
-        "last_check": "2027-01-01T14:23:24Z",
+        "last_check": "2027-01-01T14:38:25Z",
         "symbol": "OBLIT"
       },
       "0x9c46f4eb432e0f6c79f488c6c4aa2ad0be3c572e": {
@@ -15753,9 +15807,9 @@
         "symbol": "Zero"
       },
       "0xb293f5c3a7887631989a4ccdfcd018f8c82e6ac6": {
-        "checks": 5,
+        "checks": 6,
         "first_seen": "2027-01-01T12:58:25Z",
-        "last_check": "2027-01-01T14:23:24Z",
+        "last_check": "2027-01-01T14:38:25Z",
         "symbol": "AgenC"
       },
       "0xb39c78f745b56da2e471713e577fde524f4328a5": {
@@ -15771,9 +15825,9 @@
         "symbol": "Rig"
       },
       "0xcbd833fd4722c9c2e3c7ff4ef5373baed59af942": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2027-01-01T11:43:23Z",
-        "last_check": "2027-01-01T14:18:28Z",
+        "last_check": "2027-01-01T14:38:25Z",
         "symbol": "Opium"
       },
       "0xedb40e6ef64ee12ce0d5deebbadd25991d421759": {
@@ -16694,7 +16748,7 @@
     "machine_due": "",
     "max_dd_pct": {
       "baseline": 670.5408201565325,
-      "desk": 19.28319874695116
+      "desk": 19.835782895212752
     },
     "peak": {
       "baseline": 59.698257040488365,
