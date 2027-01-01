@@ -46,7 +46,7 @@
         "last_price": 0.0001806,
         "last_qliq": 30789,
         "launchpad": "other",
-        "no_quote_ticks": 8802,
+        "no_quote_ticks": 8803,
         "orig_qty": 66152.23906570999,
         "pair": "0x4062991708f05e76ce7ed89bd82a03bcf482e21ccd4ef48b6dd886d8c73ea8f6",
         "peak_price": 0.0002323,
@@ -65,7 +65,7 @@
         "last_price": 7.723e-05,
         "last_qliq": 18326,
         "launchpad": "other",
-        "no_quote_ticks": 8803,
+        "no_quote_ticks": 8804,
         "orig_qty": 88523.24468567828,
         "pair": "0x9f7d851340acb6ead4a2b447da529b09e7ee7ff49c73cfbc014efff0056b27c8",
         "peak_price": 7.723e-05,
@@ -75,7 +75,7 @@
     },
     "refill_week": "2026-W53",
     "refills_usd": 344.52423419048097,
-    "ticks_since_buy": 393
+    "ticks_since_buy": 394
   },
   "desk": {
     "cash": 40.0,
@@ -269,17 +269,6 @@
         "sight_pair": "0x317297dc6d607af03179f4f42b6a3587804e07bad4517593d117a1ff3d4d37ef",
         "sight_qliq": 15042,
         "symbol": "MARGARET"
-      },
-      "0x09762d7c9d5b0aec23ab4a34756b714d44754ce2": {
-        "done": [
-          1,
-          6
-        ],
-        "first_price": 0.001411,
-        "first_seen": "2026-12-31T16:53:30Z",
-        "sight_pair": "0xb31d0acc1cb06c9b62a6245560bee2fb404a9ed5",
-        "sight_qliq": 0,
-        "symbol": "CHINIFY"
       },
       "0x0a26105024fef87a537dbb190554045829632944": {
         "done": [
@@ -884,7 +873,8 @@
       },
       "0x2a122122a0a4a517f497079d30e91c3d4eecfcaf": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 6.073e-05,
         "first_seen": "2027-01-01T10:53:24Z",
@@ -1373,7 +1363,9 @@
         "symbol": "osETH"
       },
       "0x484b0996c25c36379721d6ab987684df7f4ff85e": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.0001096,
         "first_seen": "2027-01-01T15:53:23Z",
         "sight_pair": "0xebefd74d4040846560338d65de3829e0bb35dbdba59fecf2805c2fa96e0ce3ff",
@@ -2660,7 +2652,9 @@
         "symbol": "CINDERWAKE"
       },
       "0x87b53e14e1028cec91c58f38d523b4428b6ab473": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.0001056,
         "first_seen": "2027-01-01T15:53:23Z",
         "sight_pair": "0xcd29299253d6bd0d8e7a1f3fe0b074449f34ac5f86a68d50ef19bb4c812e5f22",
@@ -3303,7 +3297,9 @@
         "symbol": "GI"
       },
       "0xa742ddb81df40560294b4087469474d2b42f744a": {
-        "done": [],
+        "done": [
+          1
+        ],
         "first_price": 0.0149,
         "first_seen": "2027-01-01T15:53:23Z",
         "sight_pair": "0x683ba8c036232795094fdbb8d7bac94f75ca19f8",
@@ -3333,7 +3329,8 @@
       },
       "0xa871829eb22bc107f59de02700f787ed1b0f6367": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 6.086e-05,
         "first_seen": "2027-01-01T10:53:24Z",
@@ -4092,7 +4089,8 @@
       },
       "0xcd6f8cc74148a39de50c59e2f4dd713e59f6fc41": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 2.43,
         "first_seen": "2027-01-01T10:53:24Z",
@@ -4589,7 +4587,8 @@
       },
       "0xe7d437a0aa6dfd06320a4cd2d415ba44b887ac1a": {
         "done": [
-          1
+          1,
+          6
         ],
         "first_price": 0.00113,
         "first_seen": "2027-01-01T10:53:24Z",
@@ -5067,7 +5066,12 @@
     }
   },
   "leads": {
-    "retry": {},
+    "retry": {
+      "0xf45b7ae33a25545c76206d8cba4c7343eebc2f4a": {
+        "last": "2027-01-01T16:53:38Z",
+        "tries": 1
+      }
+    },
     "skips": {
       "0x0040d1dc3c223b0fee67ff433d911d83b5938d44": {
         "at": "2027-01-01T03:33:24Z",
@@ -5380,12 +5384,6 @@
         "reason": "goplus_timeout",
         "symbol": "MARGARET",
         "until": "2027-01-02T09:48:29Z"
-      },
-      "0x09762d7c9d5b0aec23ab4a34756b714d44754ce2": {
-        "at": "2026-12-31T16:53:30Z",
-        "reason": "real_depth",
-        "symbol": "CHINIFY",
-        "until": "2027-01-01T16:53:30Z"
       },
       "0x09a4841c3e5816486d45eb119b65dbdecbcceac2": {
         "at": "2027-01-01T02:53:24Z",
@@ -7943,6 +7941,12 @@
         "symbol": "SYDNEY",
         "until": "2027-01-02T08:18:25Z"
       },
+      "0x4b45c47346da0c9182f6c21c965e397bc23fd2dd": {
+        "at": "2027-01-01T16:53:38Z",
+        "reason": "goplus_timeout",
+        "symbol": "DIABLO",
+        "until": "2027-01-02T16:53:38Z"
+      },
       "0x4b83de9ecc803d3347cae9db21340fcdbd161cad": {
         "at": "2027-01-01T02:53:24Z",
         "reason": "real_depth",
@@ -8752,12 +8756,6 @@
         "reason": "goplus_timeout",
         "symbol": "Surplus",
         "until": "2027-01-01T17:28:47Z"
-      },
-      "0x5f40b8d6285cc0a87c56d538c63447049bc4f691": {
-        "at": "2026-12-31T16:53:30Z",
-        "reason": "missing:liq_usd",
-        "symbol": "HUH",
-        "until": "2027-01-01T16:53:30Z"
       },
       "0x5f9fceb8948883d2f0ae408d3448798a3e0ddab2": {
         "at": "2027-01-01T00:18:25Z",
@@ -10403,6 +10401,12 @@
         "symbol": "free",
         "until": "2027-01-02T02:23:23Z"
       },
+      "0x8656063e5858de3b5fdcc79cc23999cb665f8119": {
+        "at": "2027-01-01T16:53:38Z",
+        "reason": "goplus_timeout",
+        "symbol": "CINDERWAKE",
+        "until": "2027-01-02T16:53:38Z"
+      },
       "0x8673ec5710caab885e0b53347df1c59e312b87fe": {
         "at": "2027-01-01T11:03:25Z",
         "reason": "real_depth",
@@ -10655,12 +10659,6 @@
         "symbol": "HUMA",
         "until": "2027-01-02T01:48:25Z"
       },
-      "0x8d2c2d8c04b70f9daab221ca4d494ee43d6188c1": {
-        "at": "2026-12-31T16:53:30Z",
-        "reason": "real_depth",
-        "symbol": "OPENAI",
-        "until": "2027-01-01T16:53:30Z"
-      },
       "0x8d6184842484df72552274ee34afd1f7833389c6": {
         "at": "2027-01-01T13:33:23Z",
         "reason": "real_depth",
@@ -10864,6 +10862,12 @@
         "reason": "real_depth",
         "symbol": "FP",
         "until": "2027-01-02T15:33:24Z"
+      },
+      "0x92f9272c734bd8d34cea76fec588c05eb8f040dd": {
+        "at": "2027-01-01T16:53:38Z",
+        "reason": "goplus_timeout",
+        "symbol": "DIABLO",
+        "until": "2027-01-02T16:53:38Z"
       },
       "0x933dba980b38b232f5e494ebb46c35fa6efce62f": {
         "at": "2026-12-31T23:53:24Z",
@@ -11248,6 +11252,12 @@
         "reason": "real_depth",
         "symbol": "SYDNEY",
         "until": "2027-01-02T08:13:22Z"
+      },
+      "0x9c46f4eb432e0f6c79f488c6c4aa2ad0be3c572e": {
+        "at": "2027-01-01T16:53:38Z",
+        "reason": "goplus_timeout",
+        "symbol": "CINDERWAKE",
+        "until": "2027-01-02T16:53:38Z"
       },
       "0x9c57695125949a3f421830072bb8d8b4ada1b0ea": {
         "at": "2027-01-01T07:38:48Z",
@@ -13769,12 +13779,6 @@
         "symbol": "Ban",
         "until": "2027-01-02T02:53:24Z"
       },
-      "0xd08a0abb2ffba6162905e7aab865a60754e79403": {
-        "at": "2026-12-31T16:53:30Z",
-        "reason": "real_depth",
-        "symbol": "CHUBBY",
-        "until": "2027-01-01T16:53:30Z"
-      },
       "0xd125082323510bf38c8576d16eb3cac00b5e4042": {
         "at": "2027-01-01T12:43:22Z",
         "reason": "real_depth",
@@ -14849,6 +14853,12 @@
         "symbol": "TURTLE",
         "until": "2027-01-02T15:18:26Z"
       },
+      "0xedb40e6ef64ee12ce0d5deebbadd25991d421759": {
+        "at": "2027-01-01T16:53:38Z",
+        "reason": "goplus_timeout",
+        "symbol": "CINDERWAKE",
+        "until": "2027-01-02T16:53:38Z"
+      },
       "0xedbd86e73e96d186c1e62a6a12dc4ffa67a276af": {
         "at": "2027-01-01T07:03:22Z",
         "reason": "real_depth",
@@ -15668,9 +15678,9 @@
         "symbol": "Quake"
       },
       "0x0c79fe98137dcc5b0b2883adb35ba5336b7a8b3e": {
-        "checks": 7,
+        "checks": 8,
         "first_seen": "2027-01-01T14:43:24Z",
-        "last_check": "2027-01-01T16:38:26Z",
+        "last_check": "2027-01-01T16:53:38Z",
         "symbol": "RONALDO"
       },
       "0x112c22ae62e3302e3856925ea5af2497f008e8a5": {
@@ -15680,9 +15690,9 @@
         "symbol": "L&D"
       },
       "0x1ad51fffd2aea2f37a257db4885a9a15ade44050": {
-        "checks": 9,
+        "checks": 10,
         "first_seen": "2027-01-01T14:08:25Z",
-        "last_check": "2027-01-01T16:38:26Z",
+        "last_check": "2027-01-01T16:53:38Z",
         "symbol": "UNUM"
       },
       "0x24c10bac8976aa353e32df9db06ba5168c3d624f": {
@@ -15725,12 +15735,6 @@
         "checks": 3,
         "first_seen": "2027-01-01T15:53:23Z",
         "last_check": "2027-01-01T16:33:24Z",
-        "symbol": "DIABLO"
-      },
-      "0x4b45c47346da0c9182f6c21c965e397bc23fd2dd": {
-        "checks": 10,
-        "first_seen": "2027-01-01T13:53:23Z",
-        "last_check": "2027-01-01T16:38:26Z",
         "symbol": "DIABLO"
       },
       "0x4d3cbbc4e24ad59204d7e694fda8f0fc59e10441": {
@@ -15781,29 +15785,11 @@
         "last_check": "2027-01-01T16:48:25Z",
         "symbol": "AgenC"
       },
-      "0x8656063e5858de3b5fdcc79cc23999cb665f8119": {
-        "checks": 10,
-        "first_seen": "2027-01-01T13:48:26Z",
-        "last_check": "2027-01-01T16:38:26Z",
-        "symbol": "CINDERWAKE"
-      },
       "0x87b53e14e1028cec91c58f38d523b4428b6ab473": {
         "checks": 3,
         "first_seen": "2027-01-01T15:53:23Z",
         "last_check": "2027-01-01T16:33:24Z",
         "symbol": "w98"
-      },
-      "0x92f9272c734bd8d34cea76fec588c05eb8f040dd": {
-        "checks": 10,
-        "first_seen": "2027-01-01T13:53:23Z",
-        "last_check": "2027-01-01T16:38:26Z",
-        "symbol": "DIABLO"
-      },
-      "0x9c46f4eb432e0f6c79f488c6c4aa2ad0be3c572e": {
-        "checks": 10,
-        "first_seen": "2027-01-01T13:53:23Z",
-        "last_check": "2027-01-01T16:38:26Z",
-        "symbol": "CINDERWAKE"
       },
       "0x9e70d60c6f750e7aa8b10478530bdc2c999d48ec": {
         "checks": 8,
@@ -15829,16 +15815,10 @@
         "last_check": "2027-01-01T16:33:24Z",
         "symbol": "TERMINUS"
       },
-      "0xedb40e6ef64ee12ce0d5deebbadd25991d421759": {
-        "checks": 10,
-        "first_seen": "2027-01-01T13:48:26Z",
-        "last_check": "2027-01-01T16:38:26Z",
-        "symbol": "CINDERWAKE"
-      },
       "0xf24c8612307daee79cfe087b0f1cc51da9fb1013": {
-        "checks": 8,
+        "checks": 9,
         "first_seen": "2027-01-01T14:18:28Z",
-        "last_check": "2027-01-01T16:38:26Z",
+        "last_check": "2027-01-01T16:53:38Z",
         "symbol": "Rig"
       },
       "0xf439788a83aaa40154bb2b1dac28514672523521": {
