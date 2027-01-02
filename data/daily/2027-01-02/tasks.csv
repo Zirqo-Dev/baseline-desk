@@ -1914,3 +1914,12 @@ ts,book,stage,symbol,address,action,reason,detail
 2027-01-02T10:33:39Z,desk,VERIFY,MONSTEAD,0xb200000000000000000000ca8c9fd05f358134d6,SKIP,real_depth,goplus=skipped until=2027-01-03T10:33:39Z
 2027-01-02T10:33:39Z,baseline,EXECUTE,LEANBOY,0x828dd47f7037308dad2cb4153b9379904b247f6d,SKIP,size,"seed=202701021033 eligible=2 pick=0 pool=828dd4,f9f628 desk=WATCH launchpad=other"
 2027-01-02T10:33:39Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=16 rechecks=5 new=4 checked=9 passed=0 bought=0 held=0 deferred=0 dex_only=4 goplus=5 requests=22 secs=11.3 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=8 labels_done=8 labels_calls=1 live=ok alerts=none alerts_sent=0
+2027-01-02T10:38:25Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=9016
+2027-01-02T10:38:25Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=9015
+2027-01-02T10:38:25Z,desk,VERIFY,LIQ,0x20edb82ecf4bf8f779e2fae03e2bf4258c7163a2,PASS,,first_seen=2027-01-02T09:13:23Z checks=6 goplus_ready_at=2027-01-02T10:38:25Z lp_unknown b1=103 s1=1 b24=160 s24=1 liq=200122 dex=uniswap:v2 qliq=100051 pair_age=91 token_age=91
+2027-01-02T10:38:25Z,desk,EXECUTE,LIQ,0x20edb82ecf4bf8f779e2fae03e2bf4258c7163a2,SKIP,reentry_cooldown,
+2027-01-02T10:38:25Z,desk,VERIFY,TACR,0x8366b8a3df279b5c0026695557c76fe3a0e5b931,WATCH,goplus_not_ready,"first_seen=2027-01-02T10:23:24Z checks=2 pending=honeypot,buy_tax_pct,sell_tax_pct,dev_pct,top10_pct,lp_locked_pct b1=19 s1=1 b24=19 s24=1 liq=66400 dex=uniswap:v2 qliq=33199 pair_age=18 token_age=18"
+2027-01-02T10:38:25Z,desk,VERIFY,GREG,0xfb42650589ec1b17b1d898449d7d99e7bdfffc23,SKIP,real_depth,goplus=skipped until=2027-01-03T10:38:25Z
+2027-01-02T10:38:25Z,desk,VERIFY,LIQUIDBGT,0xa78a30b2c17f4c934c9ed3a7cbc6fe6713d8ad76,SKIP,real_depth,goplus=skipped until=2027-01-03T10:38:25Z
+2027-01-02T10:38:25Z,baseline,EXECUTE,LIQ,0x20edb82ecf4bf8f779e2fae03e2bf4258c7163a2,SKIP,size,"seed=202701021038 eligible=2 pick=0 pool=20edb8,8366b8 desk=PASS launchpad=other"
+2027-01-02T10:38:25Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=16 rechecks=2 new=2 checked=4 passed=1 bought=0 held=0 deferred=0 dex_only=2 goplus=2 requests=14 secs=4.6 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=3 labels_done=3 labels_calls=1 live=ok alerts=none alerts_sent=0
