@@ -1979,3 +1979,19 @@ ts,book,stage,symbol,address,action,reason,detail
 2027-01-02T11:03:24Z,desk,VERIFY,TEEESSTT,0x1394b5d754fdd7575fe18c5932b7c5d70c0da214,SKIP,real_depth,goplus=skipped until=2027-01-03T11:03:24Z
 2027-01-02T11:03:24Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2027-01-02T11:03:24Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=14 rechecks=0 new=5 checked=5 passed=0 bought=0 held=0 deferred=0 dex_only=3 goplus=2 requests=15 secs=4.8 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=9 labels_done=9 labels_calls=1 live=ok alerts=none alerts_sent=0
+2027-01-02T11:08:25Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=9022
+2027-01-02T11:08:25Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=9021
+2027-01-02T11:08:25Z,desk,VERIFY,AF,0xd9662b5bf20a0d12f2631cf6b6926c48a8570702,WATCH,goplus_not_ready,"first_seen=2027-01-02T08:13:23Z checks=11 pending=honeypot,buy_tax_pct,sell_tax_pct,lp_locked_pct b1=0 s1=0 b24=74 s24=70 liq=21629 dex=uniswap:v4 qliq=10809 pair_age=179 token_age=179"
+2027-01-02T11:08:25Z,desk,VERIFY,Greg,0x6722bea3a89208d5cd94101e6aadf9a73c448f27,WATCH,goplus_not_ready,"first_seen=2027-01-02T08:18:24Z checks=10 pending=honeypot,buy_tax_pct,sell_tax_pct,lp_locked_pct b1=0 s1=0 b24=53 s24=47 liq=20033 dex=uniswap:v4 qliq=10018 pair_age=172 token_age=172"
+2027-01-02T11:08:25Z,desk,VERIFY,VVVC,0xf9f628049805193d8f950943aaa6bec241453b1c,WATCH,goplus_not_ready,"first_seen=2027-01-02T08:43:23Z checks=9 pending=mint_open,freeze_or_blacklist,honeypot,lp_locked_pct,risk_flags b1=52 s1=40 b24=369 s24=205 liq=61521 dex=uniswap:v4 qliq=26954 pair_age=147 token_age=147"
+2027-01-02T11:08:25Z,desk,VERIFY,LEANBOY,0x828dd47f7037308dad2cb4153b9379904b247f6d,WATCH,goplus_not_ready,"first_seen=2027-01-02T10:18:39Z checks=4 pending=mint_open,freeze_or_blacklist,honeypot,dev_pct,top10_pct,lp_locked_pct,risk_flags b1=29 s1=17 b24=29 s24=17 liq=31202 dex=uniswap:v2 qliq=15597 pair_age=56 token_age=56"
+2027-01-02T11:08:25Z,desk,VERIFY,Bool,0xf046058831d0bf4d995fd3bf25f9402a4c5f0de2,SKIP,real_depth,goplus=skipped until=2027-01-03T11:08:25Z
+2027-01-02T11:08:25Z,desk,VERIFY,CHUBBY,0x38c817a41f62ab8377a9a7b8c664d224fbe20d4b,SKIP,real_depth,goplus=skipped until=2027-01-03T11:08:25Z
+2027-01-02T11:08:25Z,desk,VERIFY,XMM,0x701dc499e16e48134b4541fd420ef1b92df4ea0b,SKIP,real_depth,goplus=skipped until=2027-01-03T11:08:25Z b1=1 s1=0 b24=1 s24=0 liq=73359 dex=uniswap:v4 qliq=10 pair_age=1 token_age=1
+2027-01-02T11:08:25Z,desk,VERIFY,TRC20 ,0xdbf7e8596e6c02239bbe3c4ef9c0a407a2fd0192,WATCH,goplus_not_ready,"first_seen=2027-01-02T11:08:25Z checks=1 pending=honeypot,buy_tax_pct,sell_tax_pct,top10_pct,lp_locked_pct b1=6 s1=2 b24=6 s24=2 liq=152331838 dex=uniswap:v4 qliq=77953 pair_age=2 token_age=2"
+2027-01-02T11:08:25Z,desk,VERIFY,OPENAI,0xf376745c37db1302dfbd32a509cc50fdde28333a,SKIP,real_depth,goplus=skipped until=2027-01-03T11:08:25Z
+2027-01-02T11:08:25Z,desk,VERIFY,Greg,0xd3ae0609c51c81dda7dbb238d15717044830c4fc,SKIP,real_depth,goplus=skipped until=2027-01-03T11:08:25Z
+2027-01-02T11:08:25Z,desk,VERIFY,Greg,0x023bcf410e58a4649663add0eb7c0b6995c103f3,SKIP,real_depth,goplus=skipped until=2027-01-03T11:08:25Z
+2027-01-02T11:08:25Z,desk,VERIFY,VGHA,0x4a2c9c270963ea8ab5ed79c36b2b0f18b7b4d47d,SKIP,missing:liq_usd,goplus=skipped until=2027-01-03T11:08:25Z
+2027-01-02T11:08:25Z,baseline,EXECUTE,VVVC,0xf9f628049805193d8f950943aaa6bec241453b1c,SKIP,size,"seed=202701021108 eligible=2 pick=1 pool=828dd4,f9f628 desk=WATCH launchpad=other"
+2027-01-02T11:08:25Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=11 rechecks=4 new=8 checked=12 passed=0 bought=0 held=0 deferred=0 dex_only=7 goplus=5 requests=25 secs=11.1 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=4 labels_done=4 labels_calls=1 live=ok alerts=none alerts_sent=0
