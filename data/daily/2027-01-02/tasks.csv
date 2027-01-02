@@ -2254,3 +2254,14 @@ ts,book,stage,symbol,address,action,reason,detail
 2027-01-02T12:53:24Z,desk,VERIFY,AINN,0x42cd55d0e2ae3fbf83b89c3f0e9865501549a6bc,SKIP,real_depth,goplus=skipped until=2027-01-03T12:53:24Z
 2027-01-02T12:53:24Z,baseline,EXECUTE,,,SKIP,no_eligible,eligible=0
 2027-01-02T12:53:24Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=11 rechecks=0 new=4 checked=4 passed=0 bought=0 held=0 deferred=0 dex_only=4 goplus=0 requests=12 secs=2.9 bl_positions=2 bl_due=1 bl_eligible=0 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=2 labels_done=2 labels_calls=1 live=ok alerts=none alerts_sent=0
+2027-01-02T12:58:25Z,baseline,EXIT,MARSBASE,0x0b455a80139f9642bb47f2cb5afabbd8809a24af,HOLD,no_quote,no_quote_ticks=9044
+2027-01-02T12:58:25Z,baseline,EXIT,Zelleinu,0xa97d8577fef865b9717b7bc4102df9a24c940080,HOLD,no_quote,no_quote_ticks=9043
+2027-01-02T12:58:25Z,desk,VERIFY,LEANBOY,0x828dd47f7037308dad2cb4153b9379904b247f6d,WATCH,goplus_not_ready,"first_seen=2027-01-02T10:18:39Z checks=10 pending=mint_open,freeze_or_blacklist,honeypot,lp_locked_pct,risk_flags b1=16 s1=11 b24=64 s24=38 liq=35578 dex=uniswap:v2 qliq=17796 pair_age=166 token_age=166"
+2027-01-02T12:58:25Z,desk,VERIFY,SANCTUARY,0xeadf8cb6f0e36d7fc1618cc8e0be63ecc8f7787d,WATCH,goplus_not_ready,"first_seen=2027-01-02T12:38:27Z checks=2 pending=honeypot,buy_tax_pct,sell_tax_pct,top10_pct,lp_locked_pct b1=23 s1=1 b24=23 s24=1 liq=67122 dex=uniswap:v2 qliq=33557 pair_age=21 token_age=21"
+2027-01-02T12:58:25Z,desk,VERIFY,Greg,0x06f230864a87dc235a0bda805d52bcf68d16a3cb,SKIP,real_depth,goplus=skipped until=2027-01-03T12:58:25Z
+2027-01-02T12:58:25Z,desk,VERIFY,NOCHA,0x7540c2e9e3f10f1be1434935dc5fb5878dfbab79,SKIP,real_depth,goplus=skipped until=2027-01-03T12:58:25Z
+2027-01-02T12:58:25Z,desk,VERIFY,CINDERWAKE,0x70797847bfd897d2b5329871166df65f54799545,SKIP,real_depth,goplus=skipped until=2027-01-03T12:58:25Z
+2027-01-02T12:58:25Z,desk,VERIFY,Greg,0xb0e9c64b37bc5e45db8007f9658508ac49d3246f,SKIP,real_depth,goplus=skipped until=2027-01-03T12:58:25Z
+2027-01-02T12:58:25Z,desk,VERIFY,Greg,0xb200000000000000000000aa12f2782b0ffb1207,SKIP,real_depth,goplus=skipped until=2027-01-03T12:58:25Z
+2027-01-02T12:58:25Z,baseline,EXECUTE,LEANBOY,0x828dd47f7037308dad2cb4153b9379904b247f6d,SKIP,size,"seed=202701021258 eligible=2 pick=0 pool=828dd4,eadf8c desk=WATCH launchpad=other"
+2027-01-02T12:58:25Z,desk,TICK,,,HEARTBEAT,,positions=0 seen=11 rechecks=2 new=5 checked=7 passed=0 bought=0 held=0 deferred=0 dex_only=5 goplus=2 requests=17 secs=5.3 bl_positions=2 bl_due=1 bl_eligible=2 bl_bought=0 report=none machine=none bl_error=none labels=ok labels_due=8 labels_done=8 labels_calls=1 live=ok alerts=none alerts_sent=0
